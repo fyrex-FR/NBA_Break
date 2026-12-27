@@ -1,0 +1,5522 @@
+{
+ "version": 1,
+ "sport": "nfl",
+ "checklist_id": "2026-topps-bowman-football-checklist",
+ "product_label": "2026 Bowman Football",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "fdi",
+   "label": "FDI",
+   "channel": "hobby",
+   "group": "fdi",
+   "packs_per_box": 20
+  },
+  {
+   "key": "breaker",
+   "label": "Breaker",
+   "channel": "hobby",
+   "group": "delight",
+   "packs_per_box": 1
+  },
+  {
+   "key": "jumbo",
+   "label": "Jumbo",
+   "channel": "hobby",
+   "group": "jumbo",
+   "packs_per_box": 12
+  },
+  {
+   "key": "mega",
+   "label": "Mega",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 6
+  },
+  {
+   "key": "value",
+   "label": "Value",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base NFL Base",
+   "set": "Base",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 1,
+    "fdi": 1,
+    "jumbo": 1,
+    "mega": 1,
+    "value": 1
+   }
+  },
+  {
+   "label": "Base NFL Yellow",
+   "set": "Base",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 354,
+    "fdi": 283,
+    "breaker": 71,
+    "jumbo": 134,
+    "value": 425
+   }
+  },
+  {
+   "label": "Base NFL Pink",
+   "set": "Base",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 389,
+    "fdi": 311,
+    "breaker": 78,
+    "jumbo": 148,
+    "value": 467
+   }
+  },
+  {
+   "label": "Base NFL Aqua",
+   "set": "Base",
+   "parallel": "Aqua",
+   "odds": {
+    "hobby": 489,
+    "fdi": 391,
+    "breaker": 98,
+    "jumbo": 185,
+    "value": 587
+   }
+  },
+  {
+   "label": "Base NFL Blue",
+   "set": "Base",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Base NFL Green",
+   "set": "Base",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Base NFL Purple",
+   "set": "Base",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 1297,
+    "fdi": 1037,
+    "breaker": 260,
+    "jumbo": 491,
+    "value": 1558
+   }
+  },
+  {
+   "label": "Base NFL Gold",
+   "set": "Base",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Base NFL Orange",
+   "set": "Base",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Base NFL Black",
+   "set": "Base",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 9718,
+    "fdi": 7774,
+    "breaker": 1944,
+    "jumbo": 3680,
+    "value": 11676
+   }
+  },
+  {
+   "label": "Base NFL Red",
+   "set": "Base",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Base NFL Platinum",
+   "set": "Base",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 93809,
+    "fdi": 75019,
+    "breaker": 18755,
+    "jumbo": 35499,
+    "value": 112613
+   }
+  },
+  {
+   "label": "Base Rookie",
+   "set": "Base Rookies",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "fdi": 1,
+    "jumbo": 1,
+    "mega": 1,
+    "value": 1
+   }
+  },
+  {
+   "label": "Base Rookie Yellow",
+   "set": "Base Rookies",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 354,
+    "fdi": 283,
+    "breaker": 71,
+    "jumbo": 134,
+    "value": 425
+   }
+  },
+  {
+   "label": "Base Rookie Pink",
+   "set": "Base Rookies",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 389,
+    "fdi": 311,
+    "breaker": 78,
+    "jumbo": 148,
+    "value": 467
+   }
+  },
+  {
+   "label": "Base Rookie Aqua",
+   "set": "Base Rookies",
+   "parallel": "Aqua",
+   "odds": {
+    "hobby": 489,
+    "fdi": 391,
+    "breaker": 98,
+    "jumbo": 185,
+    "value": 587
+   }
+  },
+  {
+   "label": "Base Rookie Blue",
+   "set": "Base Rookies",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Base Rookie Green",
+   "set": "Base Rookies",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Base Rookie Purple",
+   "set": "Base Rookies",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 1297,
+    "fdi": 1037,
+    "breaker": 260,
+    "jumbo": 491,
+    "value": 1558
+   }
+  },
+  {
+   "label": "Base Rookie Gold",
+   "set": "Base Rookies",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Base Rookie Orange",
+   "set": "Base Rookies",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Base Rookie Black",
+   "set": "Base Rookies",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 9718,
+    "fdi": 7774,
+    "breaker": 1944,
+    "jumbo": 3680,
+    "value": 11676
+   }
+  },
+  {
+   "label": "Base Rookie Red",
+   "set": "Base Rookies",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Base Rookie Platinum",
+   "set": "Base Rookies",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 93809,
+    "fdi": 75019,
+    "breaker": 18755,
+    "jumbo": 35499,
+    "value": 112613
+   }
+  },
+  {
+   "label": "Paper Prospects Base",
+   "set": "Base - Prospects",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 1,
+    "fdi": 2,
+    "jumbo": 1,
+    "mega": 2,
+    "value": 1
+   }
+  },
+  {
+   "label": "Paper Prospects Yellow",
+   "set": "Base - Prospects",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 546,
+    "fdi": 365,
+    "breaker": 55,
+    "jumbo": 241,
+    "value": 328
+   }
+  },
+  {
+   "label": "Paper Prospects Pink",
+   "set": "Base - Prospects",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 601,
+    "fdi": 401,
+    "breaker": 61,
+    "jumbo": 266,
+    "value": 361
+   }
+  },
+  {
+   "label": "Paper Prospects Aqua",
+   "set": "Base - Prospects",
+   "parallel": "Aqua",
+   "odds": {
+    "hobby": 756,
+    "fdi": 504,
+    "breaker": 76,
+    "jumbo": 334,
+    "value": 454
+   }
+  },
+  {
+   "label": "Paper Prospects Blue",
+   "set": "Base - Prospects",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1006,
+    "fdi": 672,
+    "breaker": 101,
+    "jumbo": 444,
+    "value": 604
+   }
+  },
+  {
+   "label": "Paper Prospects Green",
+   "set": "Base - Prospects",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 1523,
+    "fdi": 1008,
+    "breaker": 153,
+    "jumbo": 673,
+    "value": 915
+   }
+  },
+  {
+   "label": "Paper Prospects Purple",
+   "set": "Base - Prospects",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 2010,
+    "fdi": 1344,
+    "breaker": 201,
+    "jumbo": 888,
+    "value": 1208
+   }
+  },
+  {
+   "label": "Paper Prospects Gold",
+   "set": "Base - Prospects",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 3016,
+    "fdi": 2016,
+    "breaker": 302,
+    "jumbo": 1331,
+    "value": 1812
+   }
+  },
+  {
+   "label": "Paper Prospects Orange",
+   "set": "Base - Prospects",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 6022,
+    "fdi": 4033,
+    "breaker": 603,
+    "jumbo": 2661,
+    "value": 3623
+   }
+  },
+  {
+   "label": "Paper Prospects Black",
+   "set": "Base - Prospects",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 15164,
+    "fdi": 10081,
+    "breaker": 1454,
+    "jumbo": 6625,
+    "value": 9061
+   }
+  },
+  {
+   "label": "Paper Prospects Red",
+   "set": "Base - Prospects",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 30112,
+    "fdi": 20160,
+    "breaker": 3089,
+    "jumbo": 13248,
+    "value": 18095
+   }
+  },
+  {
+   "label": "Paper Prospects Platinum",
+   "set": "Base - Prospects",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 150603,
+    "fdi": 60478,
+    "breaker": 12353,
+    "jumbo": 61426,
+    "value": 88223
+   }
+  },
+  {
+   "label": "Chrome NFL Base Base",
+   "set": "Base - Chrome",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 2,
+    "fdi": 2,
+    "breaker": 2,
+    "jumbo": 1,
+    "value": 2
+   }
+  },
+  {
+   "label": "Chrome NFL Base Speckle Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Speckle Refractor",
+   "odds": {
+    "hobby": 18,
+    "fdi": 15,
+    "breaker": 4,
+    "jumbo": 6,
+    "value": 22
+   }
+  },
+  {
+   "label": "Chrome NFL Base Mini-Diamond Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 81
+   }
+  },
+  {
+   "label": "Chrome NFL Base Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 194,
+    "fdi": 156,
+    "breaker": 39,
+    "jumbo": 74,
+    "value": 234
+   }
+  },
+  {
+   "label": "Chrome NFL Base Neon Green Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Neon Green Refractor",
+   "odds": {
+    "hobby": 243,
+    "fdi": 195,
+    "breaker": 49,
+    "jumbo": 92,
+    "value": 292
+   }
+  },
+  {
+   "label": "Chrome NFL Base Fuchsia Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Fuchsia Refractor",
+   "odds": {
+    "hobby": 326,
+    "fdi": 261,
+    "breaker": 66,
+    "jumbo": 124,
+    "value": 391
+   }
+  },
+  {
+   "label": "Chrome NFL Base Yellow Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 354,
+    "fdi": 283,
+    "breaker": 71,
+    "jumbo": 134,
+    "value": 425
+   }
+  },
+  {
+   "label": "Chrome NFL Base Pink Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 389,
+    "fdi": 311,
+    "breaker": 78,
+    "jumbo": 148,
+    "value": 467
+   }
+  },
+  {
+   "label": "Chrome NFL Base Aqua Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 489,
+    "fdi": 391,
+    "breaker": 98,
+    "jumbo": 185,
+    "value": 587
+   }
+  },
+  {
+   "label": "Chrome NFL Base Blue Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Chrome NFL Base Blue Reptilian Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Blue Reptilian Refractor",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Chrome NFL Base Blue Shimmer Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Blue Shimmer Refractor",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Chrome NFL Base Gridiron Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Gridiron Refractor",
+   "odds": {
+    "jumbo": 57
+   }
+  },
+  {
+   "label": "Chrome NFL Base Steel Metal Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Steel Metal Refractor",
+   "odds": {
+    "hobby": 972,
+    "fdi": 778,
+    "breaker": 195,
+    "jumbo": 368,
+    "value": 1168
+   }
+  },
+  {
+   "label": "Chrome NFL Base Green Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Chrome NFL Base Green Reptilian Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Green Reptilian Refractor",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Chrome NFL Base Green Shimmer Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Green Shimmer Refractor",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Chrome NFL Base Purple Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 1297,
+    "fdi": 1037,
+    "breaker": 260,
+    "jumbo": 491,
+    "value": 1558
+   }
+  },
+  {
+   "label": "Chrome NFL Base Purple X-Fractor",
+   "set": "Base - Chrome",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "jumbo": 94
+   }
+  },
+  {
+   "label": "Chrome NFL Base Purple Wave Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Purple Wave Refractor",
+   "odds": {
+    "hobby": 1297,
+    "fdi": 1037,
+    "breaker": 260,
+    "jumbo": 491,
+    "value": 1558
+   }
+  },
+  {
+   "label": "Chrome NFL Base Gold Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Chrome NFL Base Gold Reptilian Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Gold Reptilian Refractor",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Chrome NFL Base Gold Shimmer Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Gold Shimmer Refractor",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Chrome NFL Base Orange Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Chrome NFL Base Orange Reptilian Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Orange Reptilian Refractor",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Chrome NFL Base Orange Shimmer Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Orange Shimmer Refractor",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Chrome NFL Base Black Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 9718,
+    "fdi": 7774,
+    "breaker": 1944,
+    "jumbo": 3680,
+    "value": 11676
+   }
+  },
+  {
+   "label": "Chrome NFL Base Black X-Fractor",
+   "set": "Base - Chrome",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "jumbo": 701
+   }
+  },
+  {
+   "label": "Chrome NFL Base FDI Refractor",
+   "set": "Base - Chrome",
+   "parallel": "FDI Refractor",
+   "odds": {
+    "fdi": 79
+   }
+  },
+  {
+   "label": "Chrome NFL Base Red Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Chrome NFL Base Red Lava Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Red Lava Refractor",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Chrome NFL Base Red Reptilian Refractor",
+   "set": "Base - Chrome",
+   "parallel": "Red Reptilian Refractor",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Chrome NFL Base Red X-Fractor",
+   "set": "Base - Chrome",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "jumbo": 1408
+   }
+  },
+  {
+   "label": "Chrome NFL Base FireFractor",
+   "set": "Base - Chrome",
+   "parallel": "FireFractor",
+   "odds": {
+    "mega": 12303,
+    "value": 52928
+   }
+  },
+  {
+   "label": "Chrome NFL Base SuperFractor",
+   "set": "Base - Chrome",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 93809,
+    "fdi": 75019,
+    "breaker": 18755,
+    "jumbo": 35499,
+    "value": 112613
+   }
+  },
+  {
+   "label": "Chrome NFL Base Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Mojo",
+   "odds": {
+    "mega": 3
+   }
+  },
+  {
+   "label": "Chrome NFL Base Yellow Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Yellow Mojo",
+   "odds": {
+    "mega": 84
+   }
+  },
+  {
+   "label": "Chrome NFL Base Blue Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 153
+   }
+  },
+  {
+   "label": "Chrome NFL Base Aqua Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Aqua Mojo",
+   "odds": {
+    "mega": 116
+   }
+  },
+  {
+   "label": "Chrome NFL Base Green Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 232
+   }
+  },
+  {
+   "label": "Chrome NFL Base Purple Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Purple Mojo",
+   "odds": {
+    "mega": 307
+   }
+  },
+  {
+   "label": "Chrome NFL Base Gold Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 459
+   }
+  },
+  {
+   "label": "Chrome NFL Base Orange Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 919
+   }
+  },
+  {
+   "label": "Chrome NFL Base Black Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 2295
+   }
+  },
+  {
+   "label": "Chrome NFL Base Red Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 4614
+   }
+  },
+  {
+   "label": "Chrome NFL Base Rose Gold Mojo",
+   "set": "Base - Chrome",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 23558
+   }
+  },
+  {
+   "label": "Chrome NFL Base Geometric",
+   "set": "Base - Chrome",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome NFL Base Orange Geometric",
+   "set": "Base - Chrome",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome NFL Base Black Geometric",
+   "set": "Base - Chrome",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 26
+   }
+  },
+  {
+   "label": "Chrome NFL Base Red Geometric",
+   "set": "Base - Chrome",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 52
+   }
+  },
+  {
+   "label": "Chrome Rookie Base",
+   "set": "Base - Chrome Rookies",
+   "parallel": "",
+   "odds": {
+    "hobby": 2,
+    "fdi": 2,
+    "breaker": 2,
+    "jumbo": 1,
+    "value": 2
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Speckle Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Speckle Refractor",
+   "odds": {
+    "hobby": 18,
+    "fdi": 15,
+    "breaker": 4,
+    "jumbo": 6,
+    "value": 22
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Mini-Diamond Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 81
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 194,
+    "fdi": 156,
+    "breaker": 39,
+    "jumbo": 74,
+    "value": 234
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Neon Green Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Neon Green Refractor",
+   "odds": {
+    "hobby": 243,
+    "fdi": 195,
+    "breaker": 49,
+    "jumbo": 92,
+    "value": 292
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Fuchsia Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Fuchsia Refractor",
+   "odds": {
+    "hobby": 326,
+    "fdi": 261,
+    "breaker": 66,
+    "jumbo": 124,
+    "value": 391
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Yellow Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 354,
+    "fdi": 283,
+    "breaker": 71,
+    "jumbo": 134,
+    "value": 425
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Pink Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 389,
+    "fdi": 311,
+    "breaker": 78,
+    "jumbo": 148,
+    "value": 467
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Aqua Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 489,
+    "fdi": 391,
+    "breaker": 98,
+    "jumbo": 185,
+    "value": 587
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Blue Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Blue Reptilian Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Blue Reptilian Refractor",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Blue Shimmer Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Blue Shimmer Refractor",
+   "odds": {
+    "hobby": 648,
+    "fdi": 519,
+    "breaker": 130,
+    "jumbo": 246,
+    "value": 779
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Gridiron Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Gridiron Refractor",
+   "odds": {
+    "jumbo": 57
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Steel Metal Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Steel Metal Refractor",
+   "odds": {
+    "hobby": 972,
+    "fdi": 778,
+    "breaker": 195,
+    "jumbo": 368,
+    "value": 1168
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Green Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Green Reptilian Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Green Reptilian Refractor",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Green Shimmer Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Green Shimmer Refractor",
+   "odds": {
+    "hobby": 982,
+    "fdi": 786,
+    "breaker": 197,
+    "jumbo": 372,
+    "value": 1180
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Purple Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 1297,
+    "fdi": 1037,
+    "breaker": 260,
+    "jumbo": 491,
+    "value": 1558
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Purple X-Fractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "jumbo": 94
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Purple Wave Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Purple Wave Refractor",
+   "odds": {
+    "hobby": 1297,
+    "fdi": 1037,
+    "breaker": 260,
+    "jumbo": 491,
+    "value": 1558
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Gold Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Gold Shimmer Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Gold Shimmer Refractor",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Gold Reptilian Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Gold Reptilian Refractor",
+   "odds": {
+    "hobby": 1944,
+    "fdi": 1555,
+    "breaker": 389,
+    "jumbo": 736,
+    "value": 2335
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Orange Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Orange Reptilian Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Orange Reptilian Refractor",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Orange Shimmer Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Orange Shimmer Refractor",
+   "odds": {
+    "hobby": 3891,
+    "fdi": 3113,
+    "breaker": 779,
+    "jumbo": 1474,
+    "value": 4675
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Black Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 9718,
+    "fdi": 7774,
+    "breaker": 1944,
+    "jumbo": 3680,
+    "value": 11676
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Black X-Fractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "jumbo": 701
+   }
+  },
+  {
+   "label": "Chrome Rookie Base FDI Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "FDI Refractor",
+   "odds": {
+    "fdi": 79
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Red Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Red Reptilian Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Red Reptilian Refractor",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Red Lava Refractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Red Lava Refractor",
+   "odds": {
+    "hobby": 19536,
+    "fdi": 15628,
+    "breaker": 3908,
+    "jumbo": 7397,
+    "value": 23475
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Red X-Fractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "jumbo": 1408
+   }
+  },
+  {
+   "label": "Chrome Rookie Base FireFractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "FireFractor",
+   "odds": {
+    "mega": 12303,
+    "value": 52928
+   }
+  },
+  {
+   "label": "Chrome Rookie Base SuperFractor",
+   "set": "Base - Chrome Rookies",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 93809,
+    "fdi": 75019,
+    "breaker": 18755,
+    "jumbo": 35499,
+    "value": 112613
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Mojo",
+   "odds": {
+    "mega": 3
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Yellow Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Yellow Mojo",
+   "odds": {
+    "mega": 84
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Blue Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 153
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Aqua Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Aqua Mojo",
+   "odds": {
+    "mega": 116
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Green Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 232
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Purple Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Purple Mojo",
+   "odds": {
+    "mega": 307
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Gold Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 459
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Orange Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 919
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Black Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 2295
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Red Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 4614
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Rose Gold Mojo",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 23558
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Geometric",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Orange Geometric",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Black Geometric",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 26
+   }
+  },
+  {
+   "label": "Chrome Rookie Base Red Geometric",
+   "set": "Base - Chrome Rookies",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 52
+   }
+  },
+  {
+   "label": "Rookie Red RC Variation Base",
+   "set": "Base - Red Rookie Variations",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 14,
+    "fdi": 14,
+    "breaker": 1,
+    "jumbo": 5,
+    "mega": 18,
+    "value": 40
+   }
+  },
+  {
+   "label": "Chrome Prospects Base",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 2,
+    "fdi": 2,
+    "breaker": 2,
+    "jumbo": 1,
+    "value": 2
+   }
+  },
+  {
+   "label": "Chrome Prospects Speckle Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Speckle Refractor",
+   "odds": {
+    "hobby": 48,
+    "fdi": 32,
+    "breaker": 5,
+    "jumbo": 15,
+    "value": 29
+   }
+  },
+  {
+   "label": "Chrome Prospects Base Mini-Diamond Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Base Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 80
+   }
+  },
+  {
+   "label": "Chrome Prospects Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 300,
+    "fdi": 200,
+    "breaker": 30,
+    "jumbo": 133,
+    "value": 180
+   }
+  },
+  {
+   "label": "Chrome Prospects Neon Green Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Neon Green Refractor",
+   "odds": {
+    "hobby": 376,
+    "fdi": 250,
+    "breaker": 38,
+    "jumbo": 166,
+    "value": 226
+   }
+  },
+  {
+   "label": "Chrome Prospects Fuchsia Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Fuchsia Refractor",
+   "odds": {
+    "hobby": 502,
+    "fdi": 335,
+    "breaker": 51,
+    "jumbo": 222,
+    "value": 302
+   }
+  },
+  {
+   "label": "Chrome Prospects Yellow Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 546,
+    "fdi": 365,
+    "breaker": 55,
+    "jumbo": 241,
+    "value": 328
+   }
+  },
+  {
+   "label": "Chrome Prospects Pink Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 601,
+    "fdi": 401,
+    "breaker": 61,
+    "jumbo": 266,
+    "value": 361
+   }
+  },
+  {
+   "label": "Chrome Prospects Aqua Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 756,
+    "fdi": 504,
+    "breaker": 76,
+    "jumbo": 334,
+    "value": 454
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 1006,
+    "fdi": 672,
+    "breaker": 101,
+    "jumbo": 444,
+    "value": 604
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Reptilian Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Reptilian Refractor",
+   "odds": {
+    "hobby": 1006,
+    "fdi": 672,
+    "breaker": 101,
+    "jumbo": 444,
+    "value": 604
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Shimmer Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Shimmer Refractor",
+   "odds": {
+    "hobby": 1006,
+    "fdi": 672,
+    "breaker": 101,
+    "jumbo": 444,
+    "value": 604
+   }
+  },
+  {
+   "label": "Chrome Prospects Gridiron Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gridiron Refractor",
+   "odds": {
+    "jumbo": 57
+   }
+  },
+  {
+   "label": "Chrome Prospects Steel Metal Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Steel Metal Refractor",
+   "odds": {
+    "hobby": 1508,
+    "fdi": 1008,
+    "breaker": 151,
+    "jumbo": 666,
+    "value": 906
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 1523,
+    "fdi": 1008,
+    "breaker": 153,
+    "jumbo": 673,
+    "value": 915
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Reptilian Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Reptilian Refractor",
+   "odds": {
+    "hobby": 1523,
+    "fdi": 1008,
+    "breaker": 153,
+    "jumbo": 673,
+    "value": 915
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Shimmer Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Shimmer Refractor",
+   "odds": {
+    "hobby": 1523,
+    "fdi": 1008,
+    "breaker": 153,
+    "jumbo": 673,
+    "value": 915
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 2010,
+    "fdi": 1344,
+    "breaker": 201,
+    "jumbo": 888,
+    "value": 1208
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "jumbo": 94
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple Wave Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple Wave Refractor",
+   "odds": {
+    "hobby": 2010,
+    "fdi": 1344,
+    "breaker": 201,
+    "jumbo": 888,
+    "value": 1208
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 3016,
+    "fdi": 2016,
+    "breaker": 302,
+    "jumbo": 1331,
+    "value": 1812
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Reptilian Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Reptilian Refractor",
+   "odds": {
+    "hobby": 3016,
+    "fdi": 2016,
+    "breaker": 302,
+    "jumbo": 1331,
+    "value": 1812
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Shimmer Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Shimmer Refractor",
+   "odds": {
+    "hobby": 3016,
+    "fdi": 2016,
+    "breaker": 302,
+    "jumbo": 1331,
+    "value": 1812
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 6022,
+    "fdi": 4033,
+    "breaker": 603,
+    "jumbo": 2661,
+    "value": 3623
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Reptilian Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Reptilian Refractor",
+   "odds": {
+    "hobby": 6022,
+    "fdi": 4033,
+    "breaker": 603,
+    "jumbo": 2661,
+    "value": 3623
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Shimmer Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Shimmer Refractor",
+   "odds": {
+    "hobby": 6022,
+    "fdi": 4033,
+    "breaker": 603,
+    "jumbo": 2661,
+    "value": 3623
+   }
+  },
+  {
+   "label": "Chrome Prospects Black Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 15164,
+    "fdi": 10081,
+    "breaker": 1454,
+    "jumbo": 6625,
+    "value": 9061
+   }
+  },
+  {
+   "label": "Chrome Prospects Black X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "jumbo": 701
+   }
+  },
+  {
+   "label": "Chrome Prospects FDI Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "FDI Refractor",
+   "odds": {
+    "fdi": 79
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 30112,
+    "fdi": 20160,
+    "breaker": 3089,
+    "jumbo": 13248,
+    "value": 18095
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Reptilian Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Reptilian Refractor",
+   "odds": {
+    "hobby": 30112,
+    "fdi": 20160,
+    "breaker": 3089,
+    "jumbo": 13248,
+    "value": 18095
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Lava Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Lava Refractor",
+   "odds": {
+    "hobby": 30112,
+    "fdi": 20160,
+    "breaker": 3089,
+    "jumbo": 13248,
+    "value": 18095
+   }
+  },
+  {
+   "label": "Chrome Prospects Red X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "jumbo": 1401
+   }
+  },
+  {
+   "label": "Chrome Prospects FireFractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "FireFractor",
+   "odds": {
+    "value": 21940
+   }
+  },
+  {
+   "label": "Chrome Prospects SuperFractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 150603,
+    "fdi": 60478,
+    "breaker": 12353,
+    "jumbo": 61426,
+    "value": 88223
+   }
+  },
+  {
+   "label": "Chrome Prospects Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Mojo",
+   "odds": {
+    "mega": 3
+   }
+  },
+  {
+   "label": "Chrome Prospects Yellow Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Yellow Mojo",
+   "odds": {
+    "mega": 84
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 153
+   }
+  },
+  {
+   "label": "Chrome Prospects Aqua Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Aqua Mojo",
+   "odds": {
+    "mega": 116
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 232
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple Mojo",
+   "odds": {
+    "mega": 306
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 459
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 918
+   }
+  },
+  {
+   "label": "Chrome Prospects Black Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 2295
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 4590
+   }
+  },
+  {
+   "label": "Chrome Prospects Rose Gold Mojo",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 22949
+   }
+  },
+  {
+   "label": "Chrome Prospects Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome Prospects Black Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 26
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 52
+   }
+  },
+  {
+   "label": "Talent Tracker Base",
+   "set": "Talent Tracker",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 20,
+    "fdi": 20,
+    "jumbo": 7,
+    "value": 15
+   }
+  },
+  {
+   "label": "Gen Next Base",
+   "set": "Gen Next",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 20,
+    "fdi": 20,
+    "jumbo": 7,
+    "value": 15
+   }
+  },
+  {
+   "label": "Very Important Prospects Base",
+   "set": "Very Important Prospects",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 20,
+    "fdi": 20,
+    "jumbo": 7,
+    "value": 15
+   }
+  },
+  {
+   "label": "Bowman Verified Base",
+   "set": "Bowman Verified",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 20,
+    "fdi": 20,
+    "jumbo": 7,
+    "value": 15
+   }
+  },
+  {
+   "label": "Talent Tracker Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 104,
+    "fdi": 104,
+    "jumbo": 35,
+    "value": 78
+   }
+  },
+  {
+   "label": "Gen Next Refractor",
+   "set": "Gen Next",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 104,
+    "fdi": 104,
+    "jumbo": 35,
+    "value": 78
+   }
+  },
+  {
+   "label": "Very Important Prospects Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 104,
+    "fdi": 104,
+    "jumbo": 35,
+    "value": 78
+   }
+  },
+  {
+   "label": "Bowman Verified Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 104,
+    "fdi": 104,
+    "jumbo": 35,
+    "value": 78
+   }
+  },
+  {
+   "label": "Talent Tracker Purple Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 7004,
+    "fdi": 7004,
+    "jumbo": 2335,
+    "value": 5253
+   }
+  },
+  {
+   "label": "Gen Next Purple Refractor",
+   "set": "Gen Next",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 7004,
+    "fdi": 7004,
+    "jumbo": 2335,
+    "value": 5253
+   }
+  },
+  {
+   "label": "Very Important Prospects Purple Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 7004,
+    "fdi": 7004,
+    "jumbo": 2335,
+    "value": 5253
+   }
+  },
+  {
+   "label": "Bowman Verified Purple Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 7004,
+    "fdi": 7004,
+    "jumbo": 2335,
+    "value": 5253
+   }
+  },
+  {
+   "label": "Talent Tracker Pink Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2101,
+    "fdi": 2101,
+    "jumbo": 701,
+    "value": 1576
+   }
+  },
+  {
+   "label": "Gen Next Pink Refractor",
+   "set": "Gen Next",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2101,
+    "fdi": 2101,
+    "jumbo": 701,
+    "value": 1576
+   }
+  },
+  {
+   "label": "Very Important Prospects Pink Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2101,
+    "fdi": 2101,
+    "jumbo": 701,
+    "value": 1576
+   }
+  },
+  {
+   "label": "Bowman Verified Pink Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2101,
+    "fdi": 2101,
+    "jumbo": 701,
+    "value": 1576
+   }
+  },
+  {
+   "label": "Talent Tracker Blue Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 3502,
+    "fdi": 3502,
+    "jumbo": 1167,
+    "value": 2626
+   }
+  },
+  {
+   "label": "Gen Next Blue Refractor",
+   "set": "Gen Next",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 3502,
+    "fdi": 3502,
+    "jumbo": 1167,
+    "value": 2626
+   }
+  },
+  {
+   "label": "Very Important Prospects Blue Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 3502,
+    "fdi": 3502,
+    "jumbo": 1167,
+    "value": 2626
+   }
+  },
+  {
+   "label": "Bowman Verified Blue Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 3502,
+    "fdi": 3502,
+    "jumbo": 1167,
+    "value": 2626
+   }
+  },
+  {
+   "label": "Talent Tracker Aqua Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 2639,
+    "fdi": 2639,
+    "jumbo": 880,
+    "value": 1979
+   }
+  },
+  {
+   "label": "Gen Next Aqua Refractor",
+   "set": "Gen Next",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 2639,
+    "fdi": 2639,
+    "jumbo": 880,
+    "value": 1979
+   }
+  },
+  {
+   "label": "Very Important Prospects Aqua Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 2639,
+    "fdi": 2639,
+    "jumbo": 880,
+    "value": 1979
+   }
+  },
+  {
+   "label": "Bowman Verified Aqua Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 2639,
+    "fdi": 2639,
+    "jumbo": 880,
+    "value": 1979
+   }
+  },
+  {
+   "label": "Talent Tracker Green Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 5306,
+    "fdi": 5306,
+    "jumbo": 1769,
+    "value": 3979
+   }
+  },
+  {
+   "label": "Gen Next Green Refractor",
+   "set": "Gen Next",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 5306,
+    "fdi": 5306,
+    "jumbo": 1769,
+    "value": 3979
+   }
+  },
+  {
+   "label": "Very Important Prospects Green Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 5306,
+    "fdi": 5306,
+    "jumbo": 1769,
+    "value": 3979
+   }
+  },
+  {
+   "label": "Bowman Verified Green Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 5306,
+    "fdi": 5306,
+    "jumbo": 1769,
+    "value": 3979
+   }
+  },
+  {
+   "label": "Talent Tracker Gold Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10518,
+    "fdi": 10518,
+    "jumbo": 3506,
+    "value": 7889
+   }
+  },
+  {
+   "label": "Gen Next Gold Refractor",
+   "set": "Gen Next",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10518,
+    "fdi": 10518,
+    "jumbo": 3506,
+    "value": 7889
+   }
+  },
+  {
+   "label": "Very Important Prospects Gold Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10518,
+    "fdi": 10518,
+    "jumbo": 3506,
+    "value": 7889
+   }
+  },
+  {
+   "label": "Bowman Verified Gold Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10518,
+    "fdi": 10518,
+    "jumbo": 3506,
+    "value": 7889
+   }
+  },
+  {
+   "label": "Talent Tracker Orange Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 21071,
+    "fdi": 21071,
+    "jumbo": 7024,
+    "value": 15803
+   }
+  },
+  {
+   "label": "Gen Next Orange Refractor",
+   "set": "Gen Next",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 21071,
+    "fdi": 21071,
+    "jumbo": 7024,
+    "value": 15803
+   }
+  },
+  {
+   "label": "Very Important Prospects Orange Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 21071,
+    "fdi": 21071,
+    "jumbo": 7024,
+    "value": 15803
+   }
+  },
+  {
+   "label": "Bowman Verified Orange Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 21071,
+    "fdi": 21071,
+    "jumbo": 7024,
+    "value": 15803
+   }
+  },
+  {
+   "label": "Talent Tracker Red Refractor",
+   "set": "Talent Tracker",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 106383,
+    "fdi": 106383,
+    "jumbo": 35474,
+    "value": 79809
+   }
+  },
+  {
+   "label": "Gen Next Red Refractor",
+   "set": "Gen Next",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 106383,
+    "fdi": 106383,
+    "jumbo": 35474,
+    "value": 79809
+   }
+  },
+  {
+   "label": "Very Important Prospects Red Refractor",
+   "set": "Very Important Prospects",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 106383,
+    "fdi": 106383,
+    "jumbo": 35474,
+    "value": 79809
+   }
+  },
+  {
+   "label": "Bowman Verified Red Refractor",
+   "set": "Bowman Verified",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 106383,
+    "fdi": 106383,
+    "jumbo": 35474,
+    "value": 79809
+   }
+  },
+  {
+   "label": "Talent Tracker SuperFractor",
+   "set": "Talent Tracker",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 507615,
+    "fdi": 507615,
+    "jumbo": 168919,
+    "value": 380229
+   }
+  },
+  {
+   "label": "Gen Next SuperFractor",
+   "set": "Gen Next",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 507615,
+    "fdi": 507615,
+    "jumbo": 168919,
+    "value": 380229
+   }
+  },
+  {
+   "label": "Very Important Prospects SuperFractor",
+   "set": "Very Important Prospects",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 507615,
+    "fdi": 507615,
+    "jumbo": 168919,
+    "value": 380229
+   }
+  },
+  {
+   "label": "Bowman Verified SuperFractor",
+   "set": "Bowman Verified",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 507615,
+    "fdi": 507615,
+    "jumbo": 168919,
+    "value": 380229
+   }
+  },
+  {
+   "label": "Talent Tracker Geometric",
+   "set": "Talent Tracker",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 12
+   }
+  },
+  {
+   "label": "Gen Next Geometric",
+   "set": "Gen Next",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 12
+   }
+  },
+  {
+   "label": "Very Important Prospects Geometric",
+   "set": "Very Important Prospects",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 12
+   }
+  },
+  {
+   "label": "Bowman Verified Geometric",
+   "set": "Bowman Verified",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 12
+   }
+  },
+  {
+   "label": "Talent Tracker Orange Geometric",
+   "set": "Talent Tracker",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 42
+   }
+  },
+  {
+   "label": "Gen Next Orange Geometric",
+   "set": "Gen Next",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 42
+   }
+  },
+  {
+   "label": "Very Important Prospects Orange Geometric",
+   "set": "Very Important Prospects",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 42
+   }
+  },
+  {
+   "label": "Bowman Verified Orange Geometric",
+   "set": "Bowman Verified",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 42
+   }
+  },
+  {
+   "label": "Talent Tracker Black Geometric",
+   "set": "Talent Tracker",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 104
+   }
+  },
+  {
+   "label": "Gen Next Black Geometric",
+   "set": "Gen Next",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 104
+   }
+  },
+  {
+   "label": "Very Important Prospects Black Geometric",
+   "set": "Very Important Prospects",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 104
+   }
+  },
+  {
+   "label": "Bowman Verified Black Geometric",
+   "set": "Bowman Verified",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 104
+   }
+  },
+  {
+   "label": "Talent Tracker Red Geometric",
+   "set": "Talent Tracker",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 208
+   }
+  },
+  {
+   "label": "Gen Next Red Geometric",
+   "set": "Gen Next",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 208
+   }
+  },
+  {
+   "label": "Very Important Prospects Red Geometric",
+   "set": "Very Important Prospects",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 208
+   }
+  },
+  {
+   "label": "Bowman Verified Red Geometric",
+   "set": "Bowman Verified",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 208
+   }
+  },
+  {
+   "label": "ROY Favorites Base",
+   "set": "ROY Favorites",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 25,
+    "fdi": 25,
+    "jumbo": 9,
+    "value": 19
+   }
+  },
+  {
+   "label": "Hobby Stars Base",
+   "set": "Hobby Stars",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 33,
+    "fdi": 33,
+    "jumbo": 11,
+    "value": 25
+   }
+  },
+  {
+   "label": "Young Kings Base",
+   "set": "Young Kings",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 20,
+    "fdi": 20,
+    "jumbo": 7,
+    "value": 15
+   }
+  },
+  {
+   "label": "Rockstar Rookies Base",
+   "set": "Rockstar Rookies",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 25,
+    "fdi": 25,
+    "jumbo": 9,
+    "value": 19
+   }
+  },
+  {
+   "label": "Greatness Loading Base",
+   "set": "Greatness Loading",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 25,
+    "fdi": 25,
+    "jumbo": 9,
+    "value": 19
+   }
+  },
+  {
+   "label": "ROY Favorites Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 131,
+    "fdi": 131,
+    "jumbo": 44,
+    "value": 98
+   }
+  },
+  {
+   "label": "Hobby Stars Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 174,
+    "fdi": 174,
+    "jumbo": 58,
+    "value": 131
+   }
+  },
+  {
+   "label": "Young Kings Refractor",
+   "set": "Young Kings",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 104,
+    "fdi": 104,
+    "jumbo": 35,
+    "value": 78
+   }
+  },
+  {
+   "label": "Rockstar Rookies Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 131,
+    "fdi": 131,
+    "jumbo": 44,
+    "value": 98
+   }
+  },
+  {
+   "label": "Greatness Loading Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 131,
+    "fdi": 131,
+    "jumbo": 44,
+    "value": 98
+   }
+  },
+  {
+   "label": "ROY Favorites Purple Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 8764,
+    "fdi": 8764,
+    "jumbo": 2922,
+    "value": 6573
+   }
+  },
+  {
+   "label": "Hobby Stars Purple Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 11683,
+    "fdi": 11683,
+    "jumbo": 3894,
+    "value": 8762
+   }
+  },
+  {
+   "label": "Young Kings Purple Refractor",
+   "set": "Young Kings",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 7004,
+    "fdi": 7004,
+    "jumbo": 2335,
+    "value": 5253
+   }
+  },
+  {
+   "label": "Rockstar Rookies Purple Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 8764,
+    "fdi": 8764,
+    "jumbo": 2922,
+    "value": 6573
+   }
+  },
+  {
+   "label": "Greatness Loading Purple Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 8764,
+    "fdi": 8764,
+    "jumbo": 2922,
+    "value": 6573
+   }
+  },
+  {
+   "label": "ROY Favorites Pink Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2625,
+    "fdi": 2625,
+    "jumbo": 875,
+    "value": 1969
+   }
+  },
+  {
+   "label": "Hobby Stars Pink Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 3502,
+    "fdi": 3502,
+    "jumbo": 1167,
+    "value": 2626
+   }
+  },
+  {
+   "label": "Young Kings Pink Refractor",
+   "set": "Young Kings",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2101,
+    "fdi": 2101,
+    "jumbo": 701,
+    "value": 1576
+   }
+  },
+  {
+   "label": "Rockstar Rookies Pink Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2625,
+    "fdi": 2625,
+    "jumbo": 875,
+    "value": 1969
+   }
+  },
+  {
+   "label": "Greatness Loading Pink Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 2625,
+    "fdi": 2625,
+    "jumbo": 875,
+    "value": 1969
+   }
+  },
+  {
+   "label": "ROY Favorites Blue Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 4375,
+    "fdi": 4375,
+    "jumbo": 1459,
+    "value": 3281
+   }
+  },
+  {
+   "label": "Hobby Stars Blue Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 5839,
+    "fdi": 5839,
+    "jumbo": 1947,
+    "value": 4379
+   }
+  },
+  {
+   "label": "Young Kings Blue Refractor",
+   "set": "Young Kings",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 3502,
+    "fdi": 3502,
+    "jumbo": 1167,
+    "value": 2626
+   }
+  },
+  {
+   "label": "Rockstar Rookies Blue Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 4375,
+    "fdi": 4375,
+    "jumbo": 1459,
+    "value": 3281
+   }
+  },
+  {
+   "label": "Greatness Loading Blue Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 4375,
+    "fdi": 4375,
+    "jumbo": 1459,
+    "value": 3281
+   }
+  },
+  {
+   "label": "ROY Favorites Aqua Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 3298,
+    "fdi": 3298,
+    "jumbo": 1100,
+    "value": 2474
+   }
+  },
+  {
+   "label": "Hobby Stars Aqua Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 4397,
+    "fdi": 4397,
+    "jumbo": 1466,
+    "value": 3298
+   }
+  },
+  {
+   "label": "Young Kings Aqua Refractor",
+   "set": "Young Kings",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 2639,
+    "fdi": 2639,
+    "jumbo": 880,
+    "value": 1979
+   }
+  },
+  {
+   "label": "Rockstar Rookies Aqua Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 3298,
+    "fdi": 3298,
+    "jumbo": 1100,
+    "value": 2474
+   }
+  },
+  {
+   "label": "Greatness Loading Aqua Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 3298,
+    "fdi": 3298,
+    "jumbo": 1100,
+    "value": 2474
+   }
+  },
+  {
+   "label": "ROY Favorites Green Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 6630,
+    "fdi": 6630,
+    "jumbo": 2210,
+    "value": 4973
+   }
+  },
+  {
+   "label": "Hobby Stars Green Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 8844,
+    "fdi": 8844,
+    "jumbo": 2948,
+    "value": 6633
+   }
+  },
+  {
+   "label": "Young Kings Green Refractor",
+   "set": "Young Kings",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 5306,
+    "fdi": 5306,
+    "jumbo": 1769,
+    "value": 3979
+   }
+  },
+  {
+   "label": "Rockstar Rookies Green Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 6630,
+    "fdi": 6630,
+    "jumbo": 2210,
+    "value": 4973
+   }
+  },
+  {
+   "label": "Greatness Loading Green Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 6630,
+    "fdi": 6630,
+    "jumbo": 2210,
+    "value": 4973
+   }
+  },
+  {
+   "label": "ROY Favorites Gold Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 13122,
+    "fdi": 13122,
+    "jumbo": 4375,
+    "value": 9842
+   }
+  },
+  {
+   "label": "Hobby Stars Gold Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 17538,
+    "fdi": 17538,
+    "jumbo": 5847,
+    "value": 13155
+   }
+  },
+  {
+   "label": "Young Kings Gold Refractor",
+   "set": "Young Kings",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10518,
+    "fdi": 10518,
+    "jumbo": 3506,
+    "value": 7889
+   }
+  },
+  {
+   "label": "Rockstar Rookies Gold Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 13122,
+    "fdi": 13122,
+    "jumbo": 4375,
+    "value": 9842
+   }
+  },
+  {
+   "label": "Greatness Loading Gold Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 13122,
+    "fdi": 13122,
+    "jumbo": 4375,
+    "value": 9842
+   }
+  },
+  {
+   "label": "ROY Favorites Orange Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 26379,
+    "fdi": 26379,
+    "jumbo": 8794,
+    "value": 19787
+   }
+  },
+  {
+   "label": "Hobby Stars Orange Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 35076,
+    "fdi": 35076,
+    "jumbo": 11694,
+    "value": 26309
+   }
+  },
+  {
+   "label": "Young Kings Orange Refractor",
+   "set": "Young Kings",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 21071,
+    "fdi": 21071,
+    "jumbo": 7024,
+    "value": 15803
+   }
+  },
+  {
+   "label": "Rockstar Rookies Orange Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 26379,
+    "fdi": 26379,
+    "jumbo": 8794,
+    "value": 19787
+   }
+  },
+  {
+   "label": "Greatness Loading Orange Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 26379,
+    "fdi": 26379,
+    "jumbo": 8794,
+    "value": 19787
+   }
+  },
+  {
+   "label": "ROY Favorites Red Refractor",
+   "set": "ROY Favorites",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 134771,
+    "fdi": 134771,
+    "jumbo": 44904,
+    "value": 101011
+   }
+  },
+  {
+   "label": "Hobby Stars Red Refractor",
+   "set": "Hobby Stars",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 178254,
+    "fdi": 178254,
+    "jumbo": 59454,
+    "value": 133690
+   }
+  },
+  {
+   "label": "Young Kings Red Refractor",
+   "set": "Young Kings",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 106383,
+    "fdi": 106383,
+    "jumbo": 35474,
+    "value": 79809
+   }
+  },
+  {
+   "label": "Rockstar Rookies Red Refractor",
+   "set": "Rockstar Rookies",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 134771,
+    "fdi": 134771,
+    "jumbo": 44904,
+    "value": 101011
+   }
+  },
+  {
+   "label": "Greatness Loading Red Refractor",
+   "set": "Greatness Loading",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 134771,
+    "fdi": 134771,
+    "jumbo": 44904,
+    "value": 101011
+   }
+  },
+  {
+   "label": "ROY Favorites SuperFractor",
+   "set": "ROY Favorites",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 632912,
+    "fdi": 632912,
+    "jumbo": 210971,
+    "value": 473934
+   }
+  },
+  {
+   "label": "Hobby Stars SuperFractor",
+   "set": "Hobby Stars",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 847458,
+    "fdi": 847458,
+    "jumbo": 281691,
+    "value": 632912
+   }
+  },
+  {
+   "label": "Young Kings SuperFractor",
+   "set": "Young Kings",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 507615,
+    "fdi": 507615,
+    "jumbo": 168919,
+    "value": 380229
+   }
+  },
+  {
+   "label": "Rockstar Rookies SuperFractor",
+   "set": "Rockstar Rookies",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 632912,
+    "fdi": 632912,
+    "jumbo": 210971,
+    "value": 473934
+   }
+  },
+  {
+   "label": "Greatness Loading SuperFractor",
+   "set": "Greatness Loading",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 632912,
+    "fdi": 632912,
+    "jumbo": 210971,
+    "value": 473934
+   }
+  },
+  {
+   "label": "ROY Favorites Geometric",
+   "set": "ROY Favorites",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 15
+   }
+  },
+  {
+   "label": "Hobby Stars Geometric",
+   "set": "Hobby Stars",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 20
+   }
+  },
+  {
+   "label": "Young Kings Geometric",
+   "set": "Young Kings",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 12
+   }
+  },
+  {
+   "label": "Rockstar Rookies Geometric",
+   "set": "Rockstar Rookies",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 15
+   }
+  },
+  {
+   "label": "Greatness Loading Geometric",
+   "set": "Greatness Loading",
+   "parallel": "Geometric",
+   "odds": {
+    "breaker": 15
+   }
+  },
+  {
+   "label": "ROY Favorites Orange Geometric",
+   "set": "ROY Favorites",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 52
+   }
+  },
+  {
+   "label": "Hobby Stars Orange Geometric",
+   "set": "Hobby Stars",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 69
+   }
+  },
+  {
+   "label": "Young Kings Orange Geometric",
+   "set": "Young Kings",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 42
+   }
+  },
+  {
+   "label": "Rockstar Rookies Orange Geometric",
+   "set": "Rockstar Rookies",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 52
+   }
+  },
+  {
+   "label": "Greatness Loading Orange Geometric",
+   "set": "Greatness Loading",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 52
+   }
+  },
+  {
+   "label": "ROY Favorites Black Geometric",
+   "set": "ROY Favorites",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 128
+   }
+  },
+  {
+   "label": "Hobby Stars Black Geometric",
+   "set": "Hobby Stars",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 173
+   }
+  },
+  {
+   "label": "Young Kings Black Geometric",
+   "set": "Young Kings",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 104
+   }
+  },
+  {
+   "label": "Rockstar Rookies Black Geometric",
+   "set": "Rockstar Rookies",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 128
+   }
+  },
+  {
+   "label": "Greatness Loading Black Geometric",
+   "set": "Greatness Loading",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 128
+   }
+  },
+  {
+   "label": "ROY Favorites Red Geometric",
+   "set": "ROY Favorites",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 263
+   }
+  },
+  {
+   "label": "Hobby Stars Red Geometric",
+   "set": "Hobby Stars",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 348
+   }
+  },
+  {
+   "label": "Young Kings Red Geometric",
+   "set": "Young Kings",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 208
+   }
+  },
+  {
+   "label": "Rockstar Rookies Red Geometric",
+   "set": "Rockstar Rookies",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 263
+   }
+  },
+  {
+   "label": "Greatness Loading Red Geometric",
+   "set": "Greatness Loading",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 263
+   }
+  },
+  {
+   "label": "Mega Rookies Base",
+   "set": "Mega Rookies",
+   "parallel": "Base",
+   "odds": {
+    "mega": 13
+   }
+  },
+  {
+   "label": "Mega Prospects Base",
+   "set": "Mega Prospects",
+   "parallel": "Base",
+   "odds": {
+    "mega": 13
+   }
+  },
+  {
+   "label": "Mega Rookies Blue Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 613
+   }
+  },
+  {
+   "label": "Mega Prospects Blue Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 613
+   }
+  },
+  {
+   "label": "Mega Rookies Green Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 928
+   }
+  },
+  {
+   "label": "Mega Prospects Green Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 928
+   }
+  },
+  {
+   "label": "Mega Rookies Purple Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Purple Mojo",
+   "odds": {
+    "mega": 1225
+   }
+  },
+  {
+   "label": "Mega Prospects Purple Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Purple Mojo",
+   "odds": {
+    "mega": 1225
+   }
+  },
+  {
+   "label": "Mega Rookies Gold Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 1840
+   }
+  },
+  {
+   "label": "Mega Prospects Gold Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 1840
+   }
+  },
+  {
+   "label": "Mega Rookies Orange Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 3685
+   }
+  },
+  {
+   "label": "Mega Prospects Orange Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 3685
+   }
+  },
+  {
+   "label": "Mega Rookies Black Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 9267
+   }
+  },
+  {
+   "label": "Mega Prospects Black Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 9267
+   }
+  },
+  {
+   "label": "Mega Rookies Red Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 18612
+   }
+  },
+  {
+   "label": "Mega Prospects Red Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 18612
+   }
+  },
+  {
+   "label": "Mega Rookies Rose Gold Mojo",
+   "set": "Mega Rookies",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 100705
+   }
+  },
+  {
+   "label": "Mega Prospects Rose Gold Mojo",
+   "set": "Mega Prospects",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 100705
+   }
+  },
+  {
+   "label": "1955 All American Stars",
+   "set": "1955 All American",
+   "parallel": "Stars",
+   "odds": {
+    "hobby": 30313,
+    "fdi": 20211,
+    "breaker": 3033,
+    "jumbo": 13389,
+    "value": 18205
+   }
+  },
+  {
+   "label": "1955 All American Red, White & Blue",
+   "set": "1955 All American",
+   "parallel": "Red, White & Blue",
+   "odds": {
+    "hobby": 39762,
+    "fdi": 26505,
+    "breaker": 3977,
+    "jumbo": 17560,
+    "value": 23873
+   }
+  },
+  {
+   "label": "1955 All American Gold",
+   "set": "1955 All American",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 55127,
+    "fdi": 36738,
+    "breaker": 5514,
+    "jumbo": 24343,
+    "value": 33102
+   }
+  },
+  {
+   "label": "1955 All American SuperFractor",
+   "set": "1955 All American",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 2941177,
+    "fdi": 1923077,
+    "breaker": 290698,
+    "jumbo": 1282052,
+    "value": 1754386
+   }
+  },
+  {
+   "label": "Anime NFL Refractor",
+   "set": "Anime - NFL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 3621,
+    "fdi": 3620,
+    "breaker": 181,
+    "jumbo": 1448,
+    "mega": 2715,
+    "value": 7240
+   }
+  },
+  {
+   "label": "Anime NIL Refractor",
+   "set": "Anime - NIL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 6790,
+    "fdi": 6787,
+    "breaker": 340,
+    "jumbo": 2715,
+    "mega": 5090,
+    "value": 13573
+   }
+  },
+  {
+   "label": "Bowman GPK NFL Refractor",
+   "set": "Bowman GPK - NFL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 5371,
+    "fdi": 5368,
+    "breaker": 269,
+    "jumbo": 2148,
+    "mega": 4026,
+    "value": 10737
+   }
+  },
+  {
+   "label": "Bowman GPK NIL Refractor",
+   "set": "Bowman GPK - NIL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 8058,
+    "fdi": 8055,
+    "breaker": 403,
+    "jumbo": 3222,
+    "mega": 6041,
+    "value": 16109
+   }
+  },
+  {
+   "label": "Bowman Spotlights NFL Refractor",
+   "set": "Bowman Spotlights - NFL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 4834,
+    "fdi": 4831,
+    "breaker": 242,
+    "jumbo": 1933,
+    "mega": 3624,
+    "value": 9662
+   }
+  },
+  {
+   "label": "Bowman Spotlights NIL Refractor",
+   "set": "Bowman Spotlights - NIL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 4834,
+    "fdi": 4831,
+    "breaker": 242,
+    "jumbo": 1933,
+    "mega": 3624,
+    "value": 9662
+   }
+  },
+  {
+   "label": "Base Chrome NFL Etched In Glass Variation Refractor",
+   "set": "Base - Etched In Glass Variations",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 3621,
+    "fdi": 3620,
+    "breaker": 181,
+    "jumbo": 1448,
+    "mega": 2715,
+    "value": 7240
+   }
+  },
+  {
+   "label": "Base Chrome NIL Etched In Glass Variation Refractor",
+   "set": "Base - Chrome Prospects - Etched In Glass Variations",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 3621,
+    "fdi": 3620,
+    "breaker": 181,
+    "jumbo": 1448,
+    "mega": 2715,
+    "value": 7240
+   }
+  },
+  {
+   "label": "Anime NFL Black Refractor",
+   "set": "Anime - NFL",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 73314,
+    "fdi": 73261,
+    "breaker": 3664,
+    "jumbo": 29309,
+    "mega": 54946,
+    "value": 146628
+   }
+  },
+  {
+   "label": "Anime NIL Black Refractor",
+   "set": "Anime - NIL",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 137932,
+    "fdi": 137932,
+    "breaker": 6894,
+    "jumbo": 55158,
+    "mega": 103413,
+    "value": 275483
+   }
+  },
+  {
+   "label": "Bowman GPK NFL Black Refractor",
+   "set": "Bowman GPK - NFL",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 124844,
+    "fdi": 124689,
+    "breaker": 6238,
+    "jumbo": 49901,
+    "mega": 93546,
+    "value": 249377
+   }
+  },
+  {
+   "label": "Bowman GPK NIL Black Refractor",
+   "set": "Bowman GPK - NIL",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 187266,
+    "fdi": 187266,
+    "breaker": 9356,
+    "jumbo": 74851,
+    "mega": 140253,
+    "value": 374532
+   }
+  },
+  {
+   "label": "Anime NFL Red Refractor",
+   "set": "Anime - NFL",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 147711,
+    "fdi": 147493,
+    "breaker": 7379,
+    "jumbo": 59032,
+    "mega": 110742,
+    "value": 294986
+   }
+  },
+  {
+   "label": "Anime NIL Red Refractor",
+   "set": "Anime - NIL",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 291546,
+    "fdi": 290698,
+    "breaker": 14554,
+    "jumbo": 116415,
+    "mega": 218341,
+    "value": 581396
+   }
+  },
+  {
+   "label": "Bowman GPK NFL Red Refractor",
+   "set": "Bowman GPK - NFL",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 255755,
+    "fdi": 255755,
+    "breaker": 12778,
+    "jumbo": 102250,
+    "mega": 191571,
+    "value": 510205
+   }
+  },
+  {
+   "label": "Bowman GPK NIL Red Refractor",
+   "set": "Bowman GPK - NIL",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 403226,
+    "fdi": 403226,
+    "breaker": 20150,
+    "jumbo": 161291,
+    "mega": 302115,
+    "value": 806452
+   }
+  },
+  {
+   "label": "Bowman Spotlights NFL Red Refractor",
+   "set": "Bowman Spotlights - NFL",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 147711,
+    "fdi": 147493,
+    "breaker": 7379,
+    "jumbo": 59032,
+    "mega": 110742,
+    "value": 294986
+   }
+  },
+  {
+   "label": "Bowman Spotlights NIL Red Refractor",
+   "set": "Bowman Spotlights - NIL",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 147711,
+    "fdi": 147493,
+    "breaker": 7379,
+    "jumbo": 59032,
+    "mega": 110742,
+    "value": 294986
+   }
+  },
+  {
+   "label": "Anime NFL SuperFractor",
+   "set": "Anime - NFL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 699301,
+    "fdi": 699301,
+    "breaker": 34929,
+    "jumbo": 279330,
+    "mega": 523561,
+    "value": 1388889
+   }
+  },
+  {
+   "label": "Anime NIL SuperFractor",
+   "set": "Anime - NIL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1315790,
+    "fdi": 1315790,
+    "breaker": 65488,
+    "jumbo": 523561,
+    "mega": 980393,
+    "value": 2631579
+   }
+  },
+  {
+   "label": "Bowman GPK NFL SuperFractor",
+   "set": "Bowman GPK - NFL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1162791,
+    "fdi": 1162791,
+    "breaker": 58208,
+    "jumbo": 465117,
+    "mega": 869566,
+    "value": 2325582
+   }
+  },
+  {
+   "label": "Bowman GPK NIL SuperFractor",
+   "set": "Bowman GPK - NIL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1754386,
+    "fdi": 1754386,
+    "breaker": 87337,
+    "jumbo": 699301,
+    "mega": 1315790,
+    "value": 3448276
+   }
+  },
+  {
+   "label": "Bowman Spotlights NFL SuperFractor",
+   "set": "Bowman Spotlights - NFL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 877193,
+    "fdi": 869566,
+    "breaker": 43669,
+    "jumbo": 349651,
+    "mega": 653595,
+    "value": 1754386
+   }
+  },
+  {
+   "label": "Bowman Spotlights NIL SuperFractor",
+   "set": "Bowman Spotlights - NIL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 877193,
+    "fdi": 869566,
+    "breaker": 43669,
+    "jumbo": 349651,
+    "mega": 653595,
+    "value": 1754386
+   }
+  },
+  {
+   "label": "Crystallized NFL Refractor",
+   "set": "Crystallized - NFL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 8374,
+    "fdi": 8370,
+    "breaker": 419,
+    "jumbo": 3348,
+    "mega": 6278,
+    "value": 16740
+   }
+  },
+  {
+   "label": "Crystallized NIL Refractor",
+   "set": "Crystallized - NIL",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 9053,
+    "fdi": 9049,
+    "breaker": 453,
+    "jumbo": 3620,
+    "mega": 6787,
+    "value": 18097
+   }
+  },
+  {
+   "label": "Crystallized NFL Gold Crystal Refractor",
+   "set": "Crystallized - NFL",
+   "parallel": "Gold Crystal Refractor",
+   "odds": {
+    "hobby": 16773,
+    "fdi": 16765,
+    "breaker": 839,
+    "jumbo": 6707,
+    "mega": 12574,
+    "value": 33535
+   }
+  },
+  {
+   "label": "Crystallized NIL Gold Crystal Refractor",
+   "set": "Crystallized - NIL",
+   "parallel": "Gold Crystal Refractor",
+   "odds": {
+    "hobby": 18107,
+    "fdi": 18097,
+    "breaker": 905,
+    "jumbo": 7240,
+    "mega": 13573,
+    "value": 36193
+   }
+  },
+  {
+   "label": "Crystallized NFL Orange Crystal Refractor",
+   "set": "Crystallized - NFL",
+   "parallel": "Orange Crystal Refractor",
+   "odds": {
+    "hobby": 33603,
+    "fdi": 33580,
+    "breaker": 1680,
+    "jumbo": 13434,
+    "mega": 25189,
+    "value": 67160
+   }
+  },
+  {
+   "label": "Crystallized NIL Orange Crystal Refractor",
+   "set": "Crystallized - NIL",
+   "parallel": "Orange Crystal Refractor",
+   "odds": {
+    "hobby": 36524,
+    "fdi": 36510,
+    "breaker": 1826,
+    "jumbo": 14605,
+    "mega": 27383,
+    "value": 73047
+   }
+  },
+  {
+   "label": "Crystallized NFL Red Crystal Refractor",
+   "set": "Crystallized - NFL",
+   "parallel": "Red Crystal Refractor",
+   "odds": {
+    "hobby": 171822,
+    "fdi": 171822,
+    "breaker": 8589,
+    "jumbo": 68729,
+    "mega": 128866,
+    "value": 343643
+   }
+  },
+  {
+   "label": "Crystallized NIL Red Crystal Refractor",
+   "set": "Crystallized - NIL",
+   "parallel": "Red Crystal Refractor",
+   "odds": {
+    "hobby": 187266,
+    "fdi": 187266,
+    "breaker": 9356,
+    "jumbo": 74851,
+    "mega": 140253,
+    "value": 374532
+   }
+  },
+  {
+   "label": "Crystallized NFL SuperFractor",
+   "set": "Crystallized - NFL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 806452,
+    "fdi": 806452,
+    "breaker": 40307,
+    "jumbo": 322581,
+    "mega": 606061,
+    "value": 1612904
+   }
+  },
+  {
+   "label": "Crystallized NIL SuperFractor",
+   "set": "Crystallized - NIL",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 877193,
+    "fdi": 869566,
+    "breaker": 43669,
+    "jumbo": 349651,
+    "mega": 653595,
+    "value": 1754386
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Base",
+   "set": "Retrofractor Variations",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 27160,
+    "fdi": 27145,
+    "breaker": 1358,
+    "jumbo": 10858,
+    "mega": 20359,
+    "value": 54289
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Gold Refractor",
+   "set": "Retrofractor Variations",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 111483,
+    "fdi": 111483,
+    "breaker": 5574,
+    "jumbo": 44584,
+    "mega": 83613,
+    "value": 222718
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Orange Refractor",
+   "set": "Retrofractor Variations",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 227791,
+    "fdi": 227791,
+    "breaker": 11390,
+    "jumbo": 91075,
+    "mega": 170941,
+    "value": 454546
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Black Refractor",
+   "set": "Retrofractor Variations",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 617284,
+    "fdi": 617284,
+    "breaker": 30817,
+    "jumbo": 246306,
+    "mega": 462963,
+    "value": 1234568
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Red Refractor",
+   "set": "Retrofractor Variations",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1492538,
+    "fdi": 1492538,
+    "breaker": 74851,
+    "jumbo": 598803,
+    "mega": 1123596,
+    "value": 3030304
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor SuperFractor",
+   "set": "Retrofractor Variations",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1052632
+   }
+  },
+  {
+   "label": "Base Paper NFL Autographs Green",
+   "set": "Paper Veteran Autographs",
+   "parallel": "Green",
+   "odds": {
+    "value": 1360
+   }
+  },
+  {
+   "label": "Base Paper NFL Autographs Gold",
+   "set": "Paper Veteran Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "value": 2563
+   }
+  },
+  {
+   "label": "Base Paper NFL Autographs Orange",
+   "set": "Paper Veteran Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "value": 5020
+   }
+  },
+  {
+   "label": "Base Paper NFL Autographs Red",
+   "set": "Paper Veteran Autographs",
+   "parallel": "Red",
+   "odds": {
+    "value": 16204
+   }
+  },
+  {
+   "label": "Base Paper NFL Autographs Platinum",
+   "set": "Paper Veteran Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "value": 78009
+   }
+  },
+  {
+   "label": "Base Paper Rookie Autographs Green",
+   "set": "Paper Rookie Autographs",
+   "parallel": "Green",
+   "odds": {
+    "value": 708
+   }
+  },
+  {
+   "label": "Base Paper Rookie Autographs Gold",
+   "set": "Paper Rookie Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "value": 1378
+   }
+  },
+  {
+   "label": "Base Paper Rookie Autographs Orange",
+   "set": "Paper Rookie Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "value": 2719
+   }
+  },
+  {
+   "label": "Base Paper Rookie Autographs Red",
+   "set": "Paper Rookie Autographs",
+   "parallel": "Red",
+   "odds": {
+    "value": 13718
+   }
+  },
+  {
+   "label": "Base Paper Rookie Autographs Platinum",
+   "set": "Paper Rookie Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "value": 66845
+   }
+  },
+  {
+   "label": "Paper Prospects Autographs Green",
+   "set": "Paper Prospect Autographs",
+   "parallel": "Green",
+   "odds": {
+    "value": 669
+   }
+  },
+  {
+   "label": "Paper Prospects Autographs Gold",
+   "set": "Paper Prospect Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "value": 1324
+   }
+  },
+  {
+   "label": "Paper Prospects Autographs Orange",
+   "set": "Paper Prospect Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "value": 2648
+   }
+  },
+  {
+   "label": "Paper Prospects Autographs Red",
+   "set": "Paper Prospect Autographs",
+   "parallel": "Red",
+   "odds": {
+    "value": 13252
+   }
+  },
+  {
+   "label": "Paper Prospects Autographs Platinum",
+   "set": "Paper Prospect Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "value": 65154
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Base",
+   "set": "Chrome Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 802,
+    "fdi": 807,
+    "breaker": 40,
+    "jumbo": 241,
+    "value": 92082
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Blue Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 892,
+    "fdi": 903,
+    "breaker": 45,
+    "jumbo": 268,
+    "value": 102460
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Green Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 1309,
+    "fdi": 1315,
+    "breaker": 65,
+    "jumbo": 393,
+    "value": 151286
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Purple Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 1581,
+    "fdi": 1592,
+    "breaker": 79,
+    "jumbo": 475,
+    "value": 181489
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Gold Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 2006,
+    "fdi": 2017,
+    "breaker": 100,
+    "jumbo": 603,
+    "value": 226758
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Orange Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3383,
+    "fdi": 3360,
+    "breaker": 169,
+    "jumbo": 1016,
+    "value": 373135
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Black Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 7609,
+    "fdi": 7560,
+    "breaker": 380,
+    "jumbo": 2283,
+    "value": 793651
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Red Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 15272,
+    "fdi": 15120,
+    "breaker": 749,
+    "jumbo": 4596,
+    "value": 1587302
+   }
+  },
+  {
+   "label": "Base Chrome Autograph FireFractor",
+   "set": "Chrome Autographs",
+   "parallel": "FireFractor",
+   "odds": {
+    "mega": 14964
+   }
+  },
+  {
+   "label": "Base Chrome Autograph SuperFractor",
+   "set": "Chrome Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 78065,
+    "fdi": 60497,
+    "breaker": 3528,
+    "jumbo": 24126,
+    "value": 6250000
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Orange Geometric",
+   "set": "Chrome Autographs",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 23
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Black Geometric",
+   "set": "Chrome Autographs",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 50
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Red Geometric",
+   "set": "Chrome Autographs",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 101
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Mojo",
+   "odds": {
+    "mega": 3754
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Blue Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 3754
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Green Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 2531
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Gold Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 1570
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Orange Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 2270
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Black Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 5151
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Red Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 9505
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Rose Gold Mojo",
+   "set": "Chrome Autographs",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 52715
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Base",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 41,
+    "fdi": 38,
+    "breaker": 3,
+    "jumbo": 13,
+    "value": 4709
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 107,
+    "fdi": 108,
+    "breaker": 6,
+    "jumbo": 32,
+    "value": 12357
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Blue Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 386,
+    "fdi": 391,
+    "breaker": 20,
+    "jumbo": 116,
+    "value": 44723
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Green Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 588,
+    "fdi": 593,
+    "breaker": 30,
+    "jumbo": 177,
+    "value": 67568
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Green Reptilian Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Green Reptilian Refractor",
+   "odds": {
+    "hobby": 577,
+    "fdi": 582,
+    "breaker": 29,
+    "jumbo": 174,
+    "value": 66845
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Purple Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 758,
+    "fdi": 766,
+    "breaker": 38,
+    "jumbo": 228,
+    "value": 87033
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Gold Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1153,
+    "fdi": 1164,
+    "breaker": 58,
+    "jumbo": 346,
+    "value": 132276
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Orange Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 2116,
+    "fdi": 2086,
+    "breaker": 106,
+    "jumbo": 635,
+    "value": 244499
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Orange Reptilian Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Orange Reptilian Refractor",
+   "odds": {
+    "hobby": 2119,
+    "fdi": 2086,
+    "breaker": 106,
+    "jumbo": 636,
+    "value": 244499
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs FDI Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "FDI Refractor",
+   "odds": {
+    "fdi": 55
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Black Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 5296,
+    "fdi": 5041,
+    "breaker": 263,
+    "jumbo": 1590,
+    "value": 578035
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Red Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 10644,
+    "fdi": 10080,
+    "breaker": 526,
+    "jumbo": 3187,
+    "value": 1063830
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Red Lava Refractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Red Lava Refractor",
+   "odds": {
+    "hobby": 10590,
+    "fdi": 10080,
+    "breaker": 526,
+    "jumbo": 3187,
+    "value": 1063830
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs FireFractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "FireFractor",
+   "odds": {
+    "mega": 9546
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs SuperFractor",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 54025,
+    "fdi": 30239,
+    "breaker": 2745,
+    "jumbo": 16085,
+    "value": 3225807
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Gold Geometric",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Gold Geometric",
+   "odds": {
+    "breaker": 7
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Orange Geometric",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 13
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Black Geometric",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 33
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Red Geometric",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 64
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Mojo",
+   "odds": {
+    "mega": 290
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Blue Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 688
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Green Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 333
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Gold Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 593
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Orange Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 1047
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Black Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 2612
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Red Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 5187
+   }
+  },
+  {
+   "label": "Base Chrome Rookie Autographs Rose Gold Mojo",
+   "set": "Chrome Rookie Autographs",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 25754
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Base",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 129,
+    "fdi": 115,
+    "breaker": 7,
+    "jumbo": 39,
+    "value": 1109
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 130,
+    "fdi": 139,
+    "breaker": 7,
+    "jumbo": 39,
+    "value": 1119
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Blue Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 409,
+    "fdi": 437,
+    "breaker": 21,
+    "jumbo": 123,
+    "value": 3529
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Green Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 619,
+    "fdi": 662,
+    "breaker": 31,
+    "jumbo": 186,
+    "value": 5351
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Green Reptilian Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Green Reptilian Refractor",
+   "odds": {
+    "hobby": 609,
+    "fdi": 651,
+    "breaker": 31,
+    "jumbo": 183,
+    "value": 5262
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Purple Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 799,
+    "fdi": 854,
+    "breaker": 40,
+    "jumbo": 240,
+    "value": 6911
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Gold Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1199,
+    "fdi": 1281,
+    "breaker": 60,
+    "jumbo": 360,
+    "value": 10368
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Orange Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 2386,
+    "fdi": 2508,
+    "breaker": 119,
+    "jumbo": 715,
+    "value": 20619
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Orange Reptilian Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Orange Reptilian Refractor",
+   "odds": {
+    "hobby": 2411,
+    "fdi": 2561,
+    "breaker": 120,
+    "jumbo": 722,
+    "value": 20822
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph FDI Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "FDI Refractor",
+   "odds": {
+    "fdi": 46
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Black Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 5966,
+    "fdi": 6335,
+    "breaker": 297,
+    "jumbo": 1790,
+    "value": 51592
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Red Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 11948,
+    "fdi": 12036,
+    "breaker": 593,
+    "jumbo": 3576,
+    "value": 102731
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Red Lava Refractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Red Lava Refractor",
+   "odds": {
+    "hobby": 11914,
+    "fdi": 12036,
+    "breaker": 586,
+    "jumbo": 3576,
+    "value": 103587
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph FireFractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "FireFractor",
+   "odds": {
+    "mega": 7828
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph SuperFractor",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 58253,
+    "fdi": 60173,
+    "breaker": 2891,
+    "jumbo": 17688,
+    "value": 505051
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Gold Geometric",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Gold Geometric",
+   "odds": {
+    "breaker": 6
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Orange Geometric",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Black Geometric",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 27
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Red Geometric",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 53
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Mojo",
+   "odds": {
+    "mega": 293
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Blue Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Blue Mojo",
+   "odds": {
+    "mega": 433
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Green Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Green Mojo",
+   "odds": {
+    "mega": 627
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Gold Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Gold Mojo",
+   "odds": {
+    "mega": 487
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Orange Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Orange Mojo",
+   "odds": {
+    "mega": 970
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Black Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Black Mojo",
+   "odds": {
+    "mega": 2397
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Red Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Red Mojo",
+   "odds": {
+    "mega": 4734
+   }
+  },
+  {
+   "label": "Chrome Prospects Autograph Rose Gold Mojo",
+   "set": "Chrome Prospect Autographs",
+   "parallel": "Rose Gold Mojo",
+   "odds": {
+    "mega": 23693
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Autograph Gold Refractor",
+   "set": "Retrofractor Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 113039,
+    "fdi": 113483,
+    "breaker": 5574,
+    "jumbo": 33912,
+    "value": 972391
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Autograph Orange Refractor",
+   "set": "Retrofractor Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 226079,
+    "fdi": 227791,
+    "breaker": 11390,
+    "jumbo": 67824,
+    "value": 1944783
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Autograph Black Refractor",
+   "set": "Retrofractor Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1130399,
+    "fdi": 617284,
+    "breaker": 56521,
+    "jumbo": 91075,
+    "value": 5234568
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Autograph Red Refractor",
+   "set": "Retrofractor Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1492538,
+    "fdi": 1130536,
+    "breaker": 74851,
+    "jumbo": 339120,
+    "value": 9723915
+   }
+  },
+  {
+   "label": "Base Chrome RetroFractor Autograph SuperFractor",
+   "set": "Retrofractor Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 5651997,
+    "fdi": 5652682,
+    "breaker": 282605,
+    "jumbo": 1695604,
+    "value": 48619575
+   }
+  },
+  {
+   "label": "Opening Statement Signatures Refractor",
+   "set": "Opening Statement Signatures",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 1615,
+    "fdi": 1635,
+    "breaker": 81,
+    "jumbo": 485,
+    "value": 186916
+   }
+  },
+  {
+   "label": "Timeless Touch Signatures Refractor",
+   "set": "Timeless Touch Signatures",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 2417,
+    "fdi": 2420,
+    "breaker": 120,
+    "jumbo": 726,
+    "value": 276244
+   }
+  },
+  {
+   "label": "Buzz Factor Autographs Refractor",
+   "set": "Buzz Factor Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 1870,
+    "fdi": 1951,
+    "breaker": 93,
+    "jumbo": 558,
+    "value": 16122
+   }
+  },
+  {
+   "label": "Future Script Refractor",
+   "set": "Future Script",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 2134,
+    "fdi": 2240,
+    "breaker": 106,
+    "jumbo": 640,
+    "value": 18464
+   }
+  },
+  {
+   "label": "Opening Statement Signatures Gold Refractor",
+   "set": "Opening Statement Signatures",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 4622,
+    "fdi": 4653,
+    "breaker": 229,
+    "jumbo": 1388,
+    "value": 529101
+   }
+  },
+  {
+   "label": "Timeless Touch Signatures Gold Refractor",
+   "set": "Timeless Touch Signatures",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 7395,
+    "fdi": 6720,
+    "breaker": 369,
+    "jumbo": 2223,
+    "value": 793651
+   }
+  },
+  {
+   "label": "Buzz Factor Autographs Gold Refractor",
+   "set": "Buzz Factor Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 5651,
+    "fdi": 5499,
+    "breaker": 278,
+    "jumbo": 1685,
+    "value": 48852
+   }
+  },
+  {
+   "label": "Future Script Gold Refractor",
+   "set": "Future Script",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 6505,
+    "fdi": 6720,
+    "breaker": 321,
+    "jumbo": 1947,
+    "value": 55711
+   }
+  },
+  {
+   "label": "Opening Statement Signatures Orange Refractor",
+   "set": "Opening Statement Signatures",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 9285,
+    "fdi": 8641,
+    "breaker": 458,
+    "jumbo": 2792,
+    "value": 1063830
+   }
+  },
+  {
+   "label": "Timeless Touch Signatures Orange Refractor",
+   "set": "Timeless Touch Signatures",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 12851,
+    "fdi": 12097,
+    "breaker": 634,
+    "jumbo": 3861,
+    "value": 1265823
+   }
+  },
+  {
+   "label": "Buzz Factor Autographs Orange Refractor",
+   "set": "Buzz Factor Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 11034,
+    "fdi": 10080,
+    "breaker": 537,
+    "jumbo": 3296,
+    "value": 96247
+   }
+  },
+  {
+   "label": "Future Script Orange Refractor",
+   "set": "Future Script",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 12851,
+    "fdi": 12097,
+    "breaker": 634,
+    "jumbo": 3861,
+    "value": 109530
+   }
+  },
+  {
+   "label": "Opening Statement Signatures Black Refractor",
+   "set": "Opening Statement Signatures",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 23680,
+    "fdi": 20162,
+    "breaker": 1177,
+    "jumbo": 7037,
+    "value": 2127660
+   }
+  },
+  {
+   "label": "Timeless Touch Signatures Black Refractor",
+   "set": "Timeless Touch Signatures",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 29275,
+    "fdi": 20162,
+    "breaker": 1373,
+    "jumbo": 8774,
+    "value": 3225807
+   }
+  },
+  {
+   "label": "Buzz Factor Autographs Black Refractor",
+   "set": "Buzz Factor Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 27732,
+    "fdi": 20162,
+    "breaker": 1373,
+    "jumbo": 8239,
+    "value": 244499
+   }
+  },
+  {
+   "label": "Future Script Black Refractor",
+   "set": "Future Script",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 32426,
+    "fdi": 30239,
+    "breaker": 1544,
+    "jumbo": 9651,
+    "value": 276244
+   }
+  },
+  {
+   "label": "Opening Statement Signatures Red Refractor",
+   "set": "Opening Statement Signatures",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 47893,
+    "fdi": 60497,
+    "breaker": 2470,
+    "jumbo": 14375,
+    "value": 3225807
+   }
+  },
+  {
+   "label": "Timeless Touch Signatures Red Refractor",
+   "set": "Timeless Touch Signatures",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 60205,
+    "fdi": 30239,
+    "breaker": 3087,
+    "jumbo": 17778,
+    "value": 6250000
+   }
+  },
+  {
+   "label": "Buzz Factor Autographs Red Refractor",
+   "set": "Buzz Factor Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 56948,
+    "fdi": 30239,
+    "breaker": 2745,
+    "jumbo": 16890,
+    "value": 487805
+   }
+  },
+  {
+   "label": "Future Script Red Refractor",
+   "set": "Future Script",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 65877,
+    "fdi": 60497,
+    "breaker": 3087,
+    "jumbo": 19869,
+    "value": 578035
+   }
+  },
+  {
+   "label": "Opening Statement Signatures SuperFractor",
+   "set": "Opening Statement Signatures",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 234193,
+    "fdi": 60497,
+    "breaker": 12349,
+    "jumbo": 75076,
+    "value": 6250000
+   }
+  },
+  {
+   "label": "Timeless Touch Signatures SuperFractor",
+   "set": "Timeless Touch Signatures",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 301205,
+    "fdi": 60497,
+    "breaker": 24698,
+    "jumbo": 84460,
+    "value": 6250000
+   }
+  },
+  {
+   "label": "Buzz Factor Autographs SuperFractor",
+   "set": "Buzz Factor Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 301205,
+    "fdi": 60497,
+    "breaker": 12349,
+    "jumbo": 84460,
+    "value": 2127660
+   }
+  },
+  {
+   "label": "Future Script SuperFractor",
+   "set": "Future Script",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 350878,
+    "fdi": 60497,
+    "breaker": 12349,
+    "jumbo": 96526,
+    "value": 3225807
+   }
+  },
+  {
+   "label": "1955 All American Autograph Variation Red, White & Blue",
+   "set": "1955 All American Autograph Variation",
+   "parallel": "Red, White & Blue",
+   "odds": {
+    "hobby": 128866,
+    "fdi": 115075,
+    "breaker": 3491,
+    "jumbo": 35461
+   }
+  },
+  {
+   "label": "1955 All American Autograph Variation Gold",
+   "set": "1955 All American Autograph Variation",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 291546,
+    "fdi": 260417,
+    "breaker": 7899,
+    "jumbo": 80257
+   }
+  },
+  {
+   "label": "1955 All American Autograph Variation SuperFractor",
+   "set": "1955 All American Autograph Variation",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1111112,
+    "fdi": 990100,
+    "breaker": 30013,
+    "jumbo": 304879
+   }
+  },
+  {
+   "label": "Bowman Dual Cross Sport Autographs Refractor",
+   "set": "Bowman Dual Cross Sport Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 77102,
+    "breaker": 2088,
+    "jumbo": 21218
+   }
+  },
+  {
+   "label": "Bowman Dual NFL Autographs Refractor",
+   "set": "Bowman Dual NFL Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 113251,
+    "fdi": 113251,
+    "breaker": 3634,
+    "jumbo": 32072
+   }
+  },
+  {
+   "label": "Bowman Dual NIL Autographs Refractor",
+   "set": "Bowman Dual NIL Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 125945,
+    "fdi": 112486,
+    "breaker": 3411,
+    "jumbo": 34663
+   }
+  },
+  {
+   "label": "Bowman Triple NFL Autographs Refractor",
+   "set": "Bowman Triple NFL Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 313480,
+    "fdi": 313480,
+    "breaker": 10048,
+    "jumbo": 88653
+   }
+  },
+  {
+   "label": "Bowman Triple NIL Autographs Refractor",
+   "set": "Bowman Triple NIL Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 205339,
+    "fdi": 183151,
+    "breaker": 5559,
+    "jumbo": 56498
+   }
+  },
+  {
+   "label": "Bowman Dual Cross Sport Autographs Red Refractor",
+   "set": "Bowman Dual Cross Sport Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 460830,
+    "fdi": 413224,
+    "breaker": 12507,
+    "jumbo": 127065
+   }
+  },
+  {
+   "label": "Bowman Dual NFL Autographs Red Refractor",
+   "set": "Bowman Dual NFL Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 763359,
+    "fdi": 757576,
+    "breaker": 24403,
+    "jumbo": 215518
+   }
+  },
+  {
+   "label": "Bowman Dual NIL Autographs Red Refractor",
+   "set": "Bowman Dual NIL Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 617284,
+    "fdi": 549451,
+    "breaker": 16676,
+    "jumbo": 169492
+   }
+  },
+  {
+   "label": "Bowman Triple NFL Autographs Red Refractor",
+   "set": "Bowman Triple NFL Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 763359,
+    "fdi": 757576,
+    "breaker": 24403,
+    "jumbo": 215518
+   }
+  },
+  {
+   "label": "Bowman Triple NIL Autographs Red Refractor",
+   "set": "Bowman Triple NIL Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 460830,
+    "fdi": 413224,
+    "breaker": 12507,
+    "jumbo": 127065
+   }
+  },
+  {
+   "label": "Bowman Dual Cross Sport Autographs SuperFractor",
+   "set": "Bowman Dual Cross Sport Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1851852,
+    "fdi": 1639345,
+    "breaker": 50026,
+    "jumbo": 507615
+   }
+  },
+  {
+   "label": "Bowman Dual NFL Autographs SuperFractor",
+   "set": "Bowman Dual NFL Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 2631579,
+    "breaker": 84460,
+    "jumbo": 746269
+   }
+  },
+  {
+   "label": "Bowman Dual NIL Autographs SuperFractor",
+   "set": "Bowman Dual NIL Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1818182,
+    "breaker": 49408,
+    "jumbo": 502513
+   }
+  },
+  {
+   "label": "Bowman Triple NFL Autographs SuperFractor",
+   "set": "Bowman Triple NFL Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 2631579,
+    "breaker": 84460,
+    "jumbo": 746269
+   }
+  },
+  {
+   "label": "Bowman Triple NIL Autographs SuperFractor",
+   "set": "Bowman Triple NIL Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1818182,
+    "breaker": 49408,
+    "jumbo": 502513
+   }
+  }
+ ]
+}

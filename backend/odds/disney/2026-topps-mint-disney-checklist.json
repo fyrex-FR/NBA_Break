@@ -1,0 +1,734 @@
+{
+ "version": 1,
+ "sport": "disney",
+ "checklist_id": "2026-topps-mint-disney-checklist",
+ "product_label": "2026 Topps Mint Disney",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 1
+  },
+  {
+   "key": "nycc",
+   "label": "NYCC Exclusive",
+   "channel": "special",
+   "group": "nycc",
+   "packs_per_box": 1
+  }
+ ],
+ "rows": [
+  {
+   "label": "Bronze Base Cards",
+   "set": "Base - Bronze",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "nycc": 1
+   }
+  },
+  {
+   "label": "Bronze Base Cards Sky Blue Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Sky Blue Parallel",
+   "odds": {
+    "hobby": 8,
+    "nycc": 8
+   }
+  },
+  {
+   "label": "Bronze Base Cards Green Mint Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Green Mint Foil Parallel",
+   "odds": {
+    "hobby": 10,
+    "nycc": 10
+   }
+  },
+  {
+   "label": "Bronze Base Cards Gold Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Gold Foil Parallel",
+   "odds": {
+    "hobby": 15,
+    "nycc": 15
+   }
+  },
+  {
+   "label": "Bronze Base Cards Pink Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Pink Foil Parallel",
+   "odds": {
+    "hobby": 24,
+    "nycc": 24
+   }
+  },
+  {
+   "label": "Bronze Base Cards Orange Diamante Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Orange Diamante Foil Parallel",
+   "odds": {
+    "hobby": 28
+   }
+  },
+  {
+   "label": "Bronze Base Cards Orange Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Orange Foil Parallel",
+   "odds": {
+    "hobby": 29,
+    "nycc": 29
+   }
+  },
+  {
+   "label": "Bronze Base Cards Black Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Black Foil Parallel",
+   "odds": {
+    "hobby": 72,
+    "nycc": 72
+   }
+  },
+  {
+   "label": "Bronze Base Cards Red Diamante Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Red Diamante Foil Parallel",
+   "odds": {
+    "hobby": 136
+   }
+  },
+  {
+   "label": "Bronze Base Cards Red Foil Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Red Foil Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Bronze Base Cards Printing Plates Cyan, Magenta, Yellow, Black",
+   "set": "Base - Bronze",
+   "parallel": "Printing Plates Cyan, Magenta, Yellow, Black",
+   "odds": {
+    "hobby": 180,
+    "nycc": 182
+   }
+  },
+  {
+   "label": "Bronze Base Cards Foilfractor Parallel",
+   "set": "Base - Bronze",
+   "parallel": "Foilfractor Parallel",
+   "odds": {
+    "hobby": 718,
+    "nycc": 667
+   }
+  },
+  {
+   "label": "Silver Base Cards",
+   "set": "Base - Silver",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "nycc": 1
+   }
+  },
+  {
+   "label": "Silver Base Cards Sky Blue Parallel",
+   "set": "Base - Silver",
+   "parallel": "Sky Blue Parallel",
+   "odds": {
+    "hobby": 15,
+    "nycc": 15
+   }
+  },
+  {
+   "label": "Silver Base Cards Green Mint Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Green Mint Foil Parallel",
+   "odds": {
+    "hobby": 20,
+    "nycc": 20
+   }
+  },
+  {
+   "label": "Silver Base Cards Gold Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Gold Foil Parallel",
+   "odds": {
+    "hobby": 29,
+    "nycc": 29
+   }
+  },
+  {
+   "label": "Silver Base Cards Pink Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Pink Foil Parallel",
+   "odds": {
+    "hobby": 48,
+    "nycc": 48
+   }
+  },
+  {
+   "label": "Silver Base Cards Orange Diamante Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Orange Diamante Foil Parallel",
+   "odds": {
+    "hobby": 54
+   }
+  },
+  {
+   "label": "Silver Base Cards Orange Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Orange Foil Parallel",
+   "odds": {
+    "hobby": 58,
+    "nycc": 58
+   }
+  },
+  {
+   "label": "Silver Base Cards Black Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Black Foil Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Silver Base Cards Red Diamante Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Red Diamante Foil Parallel",
+   "odds": {
+    "hobby": 272
+   }
+  },
+  {
+   "label": "Silver Base Cards Red Foil Parallel",
+   "set": "Base - Silver",
+   "parallel": "Red Foil Parallel",
+   "odds": {
+    "hobby": 289,
+    "nycc": 286
+   }
+  },
+  {
+   "label": "Silver Base Cards Printing Plates Cyan, Magenta, Yellow, Black",
+   "set": "Base - Silver",
+   "parallel": "Printing Plates Cyan, Magenta, Yellow, Black",
+   "odds": {
+    "hobby": 363,
+    "nycc": 334
+   }
+  },
+  {
+   "label": "Silver Base Cards Foilfractor Parallel",
+   "set": "Base - Silver",
+   "parallel": "Foilfractor Parallel",
+   "odds": {
+    "hobby": 1404,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Gold Base Cards",
+   "set": "Base - Gold",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "nycc": 1
+   }
+  },
+  {
+   "label": "Gold Base Cards Sky Blue Parallel",
+   "set": "Base - Gold",
+   "parallel": "Sky Blue Parallel",
+   "odds": {
+    "hobby": 15,
+    "nycc": 15
+   }
+  },
+  {
+   "label": "Gold Base Cards Green Mint Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Green Mint Foil Parallel",
+   "odds": {
+    "hobby": 20,
+    "nycc": 20
+   }
+  },
+  {
+   "label": "Gold Base Cards Gold Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Gold Foil Parallel",
+   "odds": {
+    "hobby": 29,
+    "nycc": 29
+   }
+  },
+  {
+   "label": "Gold Base Cards Pink Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Pink Foil Parallel",
+   "odds": {
+    "hobby": 48,
+    "nycc": 48
+   }
+  },
+  {
+   "label": "Gold Base Cards Orange Diamante Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Orange Diamante Foil Parallel",
+   "odds": {
+    "hobby": 54
+   }
+  },
+  {
+   "label": "Gold Base Cards Orange Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Orange Foil Parallel",
+   "odds": {
+    "hobby": 58,
+    "nycc": 58
+   }
+  },
+  {
+   "label": "Gold Base Cards Black Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Black Foil Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Gold Base Cards Red Diamante Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Red Diamante Foil Parallel",
+   "odds": {
+    "hobby": 272
+   }
+  },
+  {
+   "label": "Gold Base Cards Red Foil Parallel",
+   "set": "Base - Gold",
+   "parallel": "Red Foil Parallel",
+   "odds": {
+    "hobby": 289,
+    "nycc": 286
+   }
+  },
+  {
+   "label": "Gold Base Cards Printing Plates Cyan, Magenta, Yellow, Black",
+   "set": "Base - Gold",
+   "parallel": "Printing Plates Cyan, Magenta, Yellow, Black",
+   "odds": {
+    "hobby": 363,
+    "nycc": 334
+   }
+  },
+  {
+   "label": "Gold Base Cards Foilfractor Parallel",
+   "set": "Base - Gold",
+   "parallel": "Foilfractor Parallel",
+   "odds": {
+    "hobby": 1404,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Platinum Base Cards",
+   "set": "Base - Platinum",
+   "parallel": "",
+   "odds": {
+    "hobby": 15,
+    "nycc": 15
+   }
+  },
+  {
+   "label": "Platinum Base Cards Blue & Red Electric Dots Foil Parallel",
+   "set": "Base - Platinum",
+   "parallel": "Blue & Red Electric Dots Foil Parallel",
+   "odds": {
+    "nycc": 9
+   }
+  },
+  {
+   "label": "Platinum Base Cards Black Diamante Foil Parallel",
+   "set": "Base - Platinum",
+   "parallel": "Black Diamante Foil Parallel",
+   "odds": {
+    "hobby": 136
+   }
+  },
+  {
+   "label": "Platinum Base Cards Red Foil Parallel",
+   "set": "Base - Platinum",
+   "parallel": "Red Foil Parallel",
+   "odds": {
+    "hobby": 289,
+    "nycc": 286
+   }
+  },
+  {
+   "label": "Platinum Base Cards Foilfractor Parallel",
+   "set": "Base - Platinum",
+   "parallel": "Foilfractor Parallel",
+   "odds": {
+    "hobby": 1404,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Platinum Base Cards Printing Plates Cyan, Magenta, Yellow, Black",
+   "set": "Base - Platinum",
+   "parallel": "Printing Plates Cyan, Magenta, Yellow, Black",
+   "odds": {
+    "hobby": 363,
+    "nycc": 334
+   }
+  },
+  {
+   "label": "Bronze Base Cards - Chrome Variation",
+   "set": "Base - Bronze Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "nycc": 8
+   }
+  },
+  {
+   "label": "Bronze Base Cards - Chrome Variation Black Refractor Parallel",
+   "set": "Base - Bronze Chrome Variation",
+   "parallel": "Black Refractor Parallel",
+   "odds": {
+    "hobby": 72,
+    "nycc": 72
+   }
+  },
+  {
+   "label": "Bronze Base Cards - Chrome Variation Red Refractor Parallel",
+   "set": "Base - Bronze Chrome Variation",
+   "parallel": "Red Refractor Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Bronze Base Cards - Chrome Variation Superfractor Parallel",
+   "set": "Base - Bronze Chrome Variation",
+   "parallel": "Superfractor Parallel",
+   "odds": {
+    "hobby": 718,
+    "nycc": 667
+   }
+  },
+  {
+   "label": "Silver Base Cards - Chrome Variation",
+   "set": "Base - Silver Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 20,
+    "nycc": 20
+   }
+  },
+  {
+   "label": "Silver Base Cards - Chrome Variation Black Refractor Parallel",
+   "set": "Base - Silver Chrome Variation",
+   "parallel": "Black Refractor Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Silver Base Cards - Chrome Variation Red Refractor Parallel",
+   "set": "Base - Silver Chrome Variation",
+   "parallel": "Red Refractor Parallel",
+   "odds": {
+    "hobby": 289,
+    "nycc": 286
+   }
+  },
+  {
+   "label": "Silver Base Cards - Chrome Variation Superfractor Parallel",
+   "set": "Base - Silver Chrome Variation",
+   "parallel": "Superfractor Parallel",
+   "odds": {
+    "hobby": 1404,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Gold Base Cards - Chrome Variation",
+   "set": "Base - Gold Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 29,
+    "nycc": 29
+   }
+  },
+  {
+   "label": "Gold Base Cards - Chrome Variation Black Refractor Parallel",
+   "set": "Base - Gold Chrome Variation",
+   "parallel": "Black Refractor Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Gold Base Cards - Chrome Variation Red Refractor Parallel",
+   "set": "Base - Gold Chrome Variation",
+   "parallel": "Red Refractor Parallel",
+   "odds": {
+    "hobby": 289,
+    "nycc": 286
+   }
+  },
+  {
+   "label": "Gold Base Cards - Chrome Variation Superfractor Parallel",
+   "set": "Base - Gold Chrome Variation",
+   "parallel": "Superfractor Parallel",
+   "odds": {
+    "hobby": 1404,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Platinum Base Cards - Chrome Variation",
+   "set": "Base - Platinum Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 58,
+    "nycc": 58
+   }
+  },
+  {
+   "label": "Platinum Base Cards - Chrome Variation Black Refractor",
+   "set": "Base - Platinum Chrome Variation",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Platinum Base Cards - Chrome Variation Red Refractor",
+   "set": "Base - Platinum Chrome Variation",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 289,
+    "nycc": 286
+   }
+  },
+  {
+   "label": "Platinum Base Cards - Chrome Variation Superfractor",
+   "set": "Base - Platinum Chrome Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 1404,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Minted Posters Framed",
+   "set": "Minted Posters",
+   "parallel": "Framed",
+   "odds": {
+    "hobby": 12,
+    "nycc": 12
+   }
+  },
+  {
+   "label": "Minted Posters Framed Orange Foil Parallel",
+   "set": "Minted Posters",
+   "parallel": "Framed Orange Foil Parallel",
+   "odds": {
+    "hobby": 144,
+    "nycc": 143
+   }
+  },
+  {
+   "label": "Minted Posters Framed Black Parallel",
+   "set": "Minted Posters",
+   "parallel": "Framed Black Parallel",
+   "odds": {
+    "hobby": 363,
+    "nycc": 334
+   }
+  },
+  {
+   "label": "Minted Posters Framed Red Parallel",
+   "set": "Minted Posters",
+   "parallel": "Framed Red Parallel",
+   "odds": {
+    "hobby": 718,
+    "nycc": 667
+   }
+  },
+  {
+   "label": "Minted Posters Framed Foilfractor Parallel",
+   "set": "Minted Posters",
+   "parallel": "Framed Foilfractor Parallel",
+   "odds": {
+    "hobby": 3587,
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Minted in Magic",
+   "set": "Minted in Magic",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "nycc": 8
+   }
+  },
+  {
+   "label": "Minted in Magic Orange Wave Parallel",
+   "set": "Minted in Magic",
+   "parallel": "Orange Wave Parallel",
+   "odds": {
+    "hobby": 29,
+    "nycc": 29
+   }
+  },
+  {
+   "label": "Minted in Magic Black Wave Parallel",
+   "set": "Minted in Magic",
+   "parallel": "Black Wave Parallel",
+   "odds": {
+    "hobby": 73,
+    "nycc": 67
+   }
+  },
+  {
+   "label": "Minted in Magic Red Wave Parallel",
+   "set": "Minted in Magic",
+   "parallel": "Red Wave Parallel",
+   "odds": {
+    "hobby": 145,
+    "nycc": 134
+   }
+  },
+  {
+   "label": "Minted in Magic Superfractor Parallel",
+   "set": "Minted in Magic",
+   "parallel": "Superfractor Parallel",
+   "odds": {
+    "hobby": 718,
+    "nycc": 667
+   }
+  },
+  {
+   "label": "NYCC Exclusive",
+   "set": "NYCC Exclusive",
+   "parallel": "",
+   "odds": {
+    "nycc": 22
+   }
+  },
+  {
+   "label": "NYCC Exclusive Black Lava Parallel",
+   "set": "NYCC Exclusive",
+   "parallel": "Black Lava Parallel",
+   "odds": {
+    "nycc": 200
+   }
+  },
+  {
+   "label": "NYCC Exclusive Red Lava Parallel",
+   "set": "NYCC Exclusive",
+   "parallel": "Red Lava Parallel",
+   "odds": {
+    "nycc": 400
+   }
+  },
+  {
+   "label": "NYCC Exclusive Superfractor Parallel",
+   "set": "NYCC Exclusive",
+   "parallel": "Superfractor Parallel",
+   "odds": {
+    "nycc": 2000
+   }
+  },
+  {
+   "label": "Donald Duck and Friends Comic Cuts Relics",
+   "set": "Donald Duck and Friends Comic Cuts",
+   "parallel": "Relics",
+   "odds": {
+    "hobby": 103,
+    "nycc": 106
+   }
+  },
+  {
+   "label": "Chrome Autographs",
+   "set": "Chrome Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "nycc": 3
+   }
+  },
+  {
+   "label": "Chrome Autographs Orange Refractor Parallel",
+   "set": "Chrome Autographs",
+   "parallel": "Orange Refractor Parallel",
+   "odds": {
+    "hobby": 27,
+    "nycc": 27
+   }
+  },
+  {
+   "label": "Chrome Autographs Black Refractor Parallel",
+   "set": "Chrome Autographs",
+   "parallel": "Black Refractor Parallel",
+   "odds": {
+    "hobby": 60,
+    "nycc": 59
+   }
+  },
+  {
+   "label": "Chrome Autographs Red Refractor Parallel",
+   "set": "Chrome Autographs",
+   "parallel": "Red Refractor Parallel",
+   "odds": {
+    "hobby": 118,
+    "nycc": 118
+   }
+  },
+  {
+   "label": "Chrome Autographs Superfractor Parallel",
+   "set": "Chrome Autographs",
+   "parallel": "Superfractor Parallel",
+   "odds": {
+    "hobby": 567,
+    "nycc": 667
+   }
+  },
+  {
+   "label": "Sketch Cards",
+   "set": "Sketch Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 17,
+    "nycc": 17
+   }
+  },
+  {
+   "label": "Minted Sketch Cards",
+   "set": "Minted Sketch Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 97,
+    "nycc": 96
+   }
+  }
+ ]
+}

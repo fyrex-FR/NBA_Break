@@ -1,0 +1,4140 @@
+{
+ "version": 1,
+ "sport": "nfl",
+ "checklist_id": "2026-topps-stadium-club-football-checklist",
+ "product_label": "2026 Topps Stadium Club Football",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 16
+  },
+  {
+   "key": "fat_pack",
+   "label": "Fat Pack",
+   "channel": "retail",
+   "group": "fat_pack"
+  },
+  {
+   "key": "value_box",
+   "label": "Value Box",
+   "channel": "retail",
+   "group": "value"
+  },
+  {
+   "key": "mega",
+   "label": "Mega",
+   "channel": "retail",
+   "group": "mega"
+  },
+  {
+   "key": "members_only",
+   "label": "Members Only",
+   "channel": "special",
+   "group": "members_only",
+   "packs_per_box": 3
+  },
+  {
+   "key": "dsg_mega",
+   "label": "DSG Mega",
+   "channel": "retail",
+   "group": "mega"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Gray",
+   "set": "Base",
+   "parallel": "Gray",
+   "odds": {
+    "hobby": 85,
+    "fat_pack": 180,
+    "value_box": 333,
+    "mega": 277,
+    "dsg_mega": 305
+   }
+  },
+  {
+   "label": "Base Yellow",
+   "set": "Base",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 107,
+    "fat_pack": 227,
+    "value_box": 418,
+    "mega": 349,
+    "dsg_mega": 383
+   }
+  },
+  {
+   "label": "Base Blue",
+   "set": "Base",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 142,
+    "fat_pack": 301,
+    "value_box": 555,
+    "mega": 462,
+    "dsg_mega": 509
+   }
+  },
+  {
+   "label": "Base Green",
+   "set": "Base",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 215,
+    "fat_pack": 455,
+    "value_box": 841,
+    "mega": 701,
+    "dsg_mega": 771
+   }
+  },
+  {
+   "label": "Base Purple",
+   "set": "Base",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 284,
+    "fat_pack": 601,
+    "value_box": 1110,
+    "mega": 925,
+    "dsg_mega": 1018
+   }
+  },
+  {
+   "label": "Base Gold",
+   "set": "Base",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 426,
+    "fat_pack": 902,
+    "value_box": 1665,
+    "mega": 1387,
+    "dsg_mega": 1526
+   }
+  },
+  {
+   "label": "Base Orange",
+   "set": "Base",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 852,
+    "fat_pack": 1804,
+    "value_box": 3330,
+    "mega": 2775,
+    "dsg_mega": 3053
+   }
+  },
+  {
+   "label": "Base Black",
+   "set": "Base",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 2129,
+    "fat_pack": 4509,
+    "value_box": 8324,
+    "mega": 6937,
+    "dsg_mega": 7631
+   }
+  },
+  {
+   "label": "Base Red",
+   "set": "Base",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 4262,
+    "fat_pack": 9028,
+    "value_box": 16666,
+    "mega": 13889,
+    "dsg_mega": 15277
+   }
+  },
+  {
+   "label": "Base Gold Rainbow Foilboard",
+   "set": "Base",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 21401,
+    "fat_pack": 45326,
+    "value_box": 83679,
+    "mega": 69732,
+    "dsg_mega": 76705
+   }
+  },
+  {
+   "label": "Base Upper Level",
+   "set": "Base",
+   "parallel": "Upper Level",
+   "odds": {
+    "hobby": 284,
+    "fat_pack": 601,
+    "value_box": 1110,
+    "mega": 925,
+    "dsg_mega": 1018
+   }
+  },
+  {
+   "label": "Base Luxury Suites",
+   "set": "Base",
+   "parallel": "Luxury Suites",
+   "odds": {
+    "hobby": 426,
+    "fat_pack": 902,
+    "value_box": 1665,
+    "mega": 1387,
+    "dsg_mega": 1526
+   }
+  },
+  {
+   "label": "Base Standing Room Only",
+   "set": "Base",
+   "parallel": "Standing Room Only",
+   "odds": {
+    "hobby": 215,
+    "fat_pack": 455,
+    "value_box": 841,
+    "mega": 701,
+    "dsg_mega": 771
+   }
+  },
+  {
+   "label": "Base Lower Level",
+   "set": "Base",
+   "parallel": "Lower Level",
+   "odds": {
+    "hobby": 852,
+    "fat_pack": 1804,
+    "value_box": 3330,
+    "mega": 2775,
+    "dsg_mega": 3053
+   }
+  },
+  {
+   "label": "Base Club Reserve",
+   "set": "Base",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 2129,
+    "fat_pack": 4509,
+    "value_box": 8324,
+    "mega": 6937,
+    "dsg_mega": 7631
+   }
+  },
+  {
+   "label": "Base Night Vision",
+   "set": "Base",
+   "parallel": "Night Vision",
+   "odds": {
+    "hobby": 2
+   }
+  },
+  {
+   "label": "Base Bronze",
+   "set": "Base",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Base Turquoise",
+   "set": "Base",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Base Pink",
+   "set": "Base",
+   "parallel": "Pink",
+   "odds": {
+    "fat_pack": 2
+   }
+  },
+  {
+   "label": "Base Light Blue",
+   "set": "Base",
+   "parallel": "Light Blue",
+   "odds": {
+    "mega": 2,
+    "dsg_mega": 3
+   }
+  },
+  {
+   "label": "Base Green/ Electric Green",
+   "set": "Base",
+   "parallel": "Green/ Electric Green",
+   "odds": {
+    "dsg_mega": 3
+   }
+  },
+  {
+   "label": "Base Lime Green",
+   "set": "Base",
+   "parallel": "Lime Green",
+   "odds": {
+    "value_box": 3
+   }
+  },
+  {
+   "label": "Base Autographs",
+   "set": "Base Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 577,
+    "fat_pack": 323,
+    "value_box": 1235,
+    "mega": 1377,
+    "dsg_mega": 559
+   }
+  },
+  {
+   "label": "Base Autographs Gray",
+   "set": "Base Autographs",
+   "parallel": "Gray",
+   "odds": {
+    "hobby": 753,
+    "fat_pack": 7831,
+    "value_box": 4129,
+    "mega": 3382,
+    "dsg_mega": 2944
+   }
+  },
+  {
+   "label": "Base Autographs Yellow",
+   "set": "Base Autographs",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 811,
+    "fat_pack": 8434,
+    "value_box": 4447,
+    "mega": 3642,
+    "dsg_mega": 3171
+   }
+  },
+  {
+   "label": "Base Autographs Blue",
+   "set": "Base Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 758,
+    "fat_pack": 7882,
+    "value_box": 4156,
+    "mega": 3404,
+    "dsg_mega": 2964
+   }
+  },
+  {
+   "label": "Base Autographs Green",
+   "set": "Base Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 623,
+    "fat_pack": 6477,
+    "value_box": 3415,
+    "mega": 2797,
+    "dsg_mega": 2435
+   }
+  },
+  {
+   "label": "Base Autographs Purple",
+   "set": "Base Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 740,
+    "fat_pack": 7701,
+    "value_box": 4060,
+    "mega": 3325,
+    "dsg_mega": 2895
+   }
+  },
+  {
+   "label": "Base Autographs Gold",
+   "set": "Base Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 728,
+    "fat_pack": 7576,
+    "value_box": 3995,
+    "mega": 3272,
+    "dsg_mega": 2849
+   }
+  },
+  {
+   "label": "Base Autographs Orange",
+   "set": "Base Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 1169,
+    "fat_pack": 12164,
+    "value_box": 6414,
+    "mega": 5253,
+    "dsg_mega": 4574
+   }
+  },
+  {
+   "label": "Base Autographs Black",
+   "set": "Base Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 2725,
+    "fat_pack": 28342,
+    "value_box": 14944,
+    "mega": 12239,
+    "dsg_mega": 10657
+   }
+  },
+  {
+   "label": "Base Autographs Red",
+   "set": "Base Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 5220,
+    "fat_pack": 54289,
+    "value_box": 28626,
+    "mega": 23444,
+    "dsg_mega": 20413
+   }
+  },
+  {
+   "label": "Base Autographs Club Reserve",
+   "set": "Base Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 2725,
+    "fat_pack": 28342,
+    "value_box": 14944,
+    "mega": 12239,
+    "dsg_mega": 10657
+   }
+  },
+  {
+   "label": "Base Autographs Gold Rainbow Foilboard",
+   "set": "Base Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 26898,
+    "fat_pack": 279764,
+    "value_box": 147515,
+    "mega": 120813,
+    "dsg_mega": 105192
+   }
+  },
+  {
+   "label": "Members Only Chrome Base",
+   "set": "Members Only Chrome Base",
+   "parallel": "",
+   "odds": {
+    "members_only": 2
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Tie-Dye",
+   "set": "Members Only Chrome Base",
+   "parallel": "Tie-Dye",
+   "odds": {
+    "members_only": 36
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Indigo",
+   "set": "Members Only Chrome Base",
+   "parallel": "Indigo",
+   "odds": {
+    "members_only": 18
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Lavender",
+   "set": "Members Only Chrome Base",
+   "parallel": "Lavender",
+   "odds": {
+    "members_only": 12
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Lime Green",
+   "set": "Members Only Chrome Base",
+   "parallel": "Lime Green",
+   "odds": {
+    "members_only": 9
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Light Blue",
+   "set": "Members Only Chrome Base",
+   "parallel": "Light Blue",
+   "odds": {
+    "members_only": 6
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Pink",
+   "set": "Members Only Chrome Base",
+   "parallel": "Pink",
+   "odds": {
+    "members_only": 5
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Green",
+   "set": "Members Only Chrome Base",
+   "parallel": "Green",
+   "odds": {
+    "members_only": 4
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Purple",
+   "set": "Members Only Chrome Base",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 5
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Gold",
+   "set": "Members Only Chrome Base",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 7
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Orange",
+   "set": "Members Only Chrome Base",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 15
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Black",
+   "set": "Members Only Chrome Base",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 37
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Red",
+   "set": "Members Only Chrome Base",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 75
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Superfractor",
+   "set": "Members Only Chrome Base",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 375
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Refractor",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "members_only": 10
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Aqua",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Aqua",
+   "odds": {
+    "members_only": 373
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Blue",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "members_only": 41
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Green",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Green",
+   "odds": {
+    "members_only": 18
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Purple",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 22
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Gold",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 19
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs White",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "White",
+   "odds": {
+    "members_only": 28
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Orange",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 25
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Black",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 59
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Red",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 116
+   }
+  },
+  {
+   "label": "Members Only Chrome Base Autographs Superfractor",
+   "set": "Members Only Chrome Base Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 596
+   }
+  },
+  {
+   "label": "Airspace Luminous",
+   "set": "Airspace",
+   "parallel": "Luminous",
+   "odds": {
+    "hobby": 120,
+    "value_box": 1800,
+    "mega": 900,
+    "dsg_mega": 900
+   }
+  },
+  {
+   "label": "Airspace Luminscent",
+   "set": "Airspace",
+   "parallel": "Luminscent",
+   "odds": {
+    "hobby": 320,
+    "value_box": 4800,
+    "mega": 2400,
+    "dsg_mega": 2400
+   }
+  },
+  {
+   "label": "Airspace Illuminator",
+   "set": "Airspace",
+   "parallel": "Illuminator",
+   "odds": {
+    "hobby": 960,
+    "value_box": 14400,
+    "mega": 7200,
+    "dsg_mega": 7200
+   }
+  },
+  {
+   "label": "Beam Team",
+   "set": "Beam Team",
+   "parallel": "",
+   "odds": {
+    "hobby": 192,
+    "fat_pack": 864,
+    "value_box": 1200,
+    "mega": 1000,
+    "dsg_mega": 1100
+   }
+  },
+  {
+   "label": "Cut Backs",
+   "set": "Cut Backs",
+   "parallel": "",
+   "odds": {
+    "members_only": 4
+   }
+  },
+  {
+   "label": "Cut Backs Gold",
+   "set": "Cut Backs",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 60
+   }
+  },
+  {
+   "label": "Cut Backs Orange",
+   "set": "Cut Backs",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 120
+   }
+  },
+  {
+   "label": "Cut Backs Black",
+   "set": "Cut Backs",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 302
+   }
+  },
+  {
+   "label": "Cut Backs Red",
+   "set": "Cut Backs",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 606
+   }
+  },
+  {
+   "label": "Cut Backs Superfractor",
+   "set": "Cut Backs",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 3276
+   }
+  },
+  {
+   "label": "Design Variation",
+   "set": "Design Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 972,
+    "fat_pack": 485,
+    "value_box": 1454,
+    "mega": 970,
+    "dsg_mega": 889
+   }
+  },
+  {
+   "label": "Design Variation Autographs Orange",
+   "set": "Design Variation Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 3883,
+    "fat_pack": 40385,
+    "value_box": 21294,
+    "mega": 17440,
+    "dsg_mega": 15185
+   }
+  },
+  {
+   "label": "Design Variation Autographs Black",
+   "set": "Design Variation Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 9239,
+    "fat_pack": 96096,
+    "value_box": 50670,
+    "mega": 41498,
+    "dsg_mega": 36132
+   }
+  },
+  {
+   "label": "Design Variation Autographs Red",
+   "set": "Design Variation Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 18738,
+    "fat_pack": 194892,
+    "value_box": 102763,
+    "mega": 84162,
+    "dsg_mega": 73280
+   }
+  },
+  {
+   "label": "Design Variation Autographs Club Reserve",
+   "set": "Design Variation Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 9239,
+    "fat_pack": 96096,
+    "value_box": 50670,
+    "mega": 41498,
+    "dsg_mega": 36132
+   }
+  },
+  {
+   "label": "Design Variation Autographs Gold Rainbow Foilboard",
+   "set": "Design Variation Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 107591,
+    "fat_pack": 1119057,
+    "value_box": 590059,
+    "mega": 483250,
+    "dsg_mega": 420767
+   }
+  },
+  {
+   "label": "Dicks Sporting Goods Redemption",
+   "set": "Dicks Sporting Goods Redemption",
+   "parallel": "",
+   "odds": {
+    "dsg_mega": 489
+   }
+  },
+  {
+   "label": "Ground Control",
+   "set": "Ground Control",
+   "parallel": "",
+   "odds": {
+    "hobby": 1440,
+    "fat_pack": 6480,
+    "value_box": 9000,
+    "mega": 7500,
+    "dsg_mega": 8250
+   }
+  },
+  {
+   "label": "Homefield",
+   "set": "Homefield",
+   "parallel": "",
+   "odds": {
+    "hobby": 972,
+    "fat_pack": 485,
+    "value_box": 1454,
+    "mega": 970,
+    "dsg_mega": 889
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "",
+   "odds": {
+    "members_only": 16
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Purple",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 33
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Gold",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 50
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Orange",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 100
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Black",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 251
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Red",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 504
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Superfractor",
+   "set": "Members Only Chrome Image Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 2772
+   }
+  },
+  {
+   "label": "Members Only Chrome No Ceiling",
+   "set": "Members Only Chrome No Ceiling",
+   "parallel": "",
+   "odds": {
+    "members_only": 73
+   }
+  },
+  {
+   "label": "Members Only Chrome No Ceiling Superfractor",
+   "set": "Members Only Chrome No Ceiling",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 1948
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "",
+   "odds": {
+    "members_only": 3
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Tie-Dye",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Tie-Dye",
+   "odds": {
+    "members_only": 72
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Indigo",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Indigo",
+   "odds": {
+    "members_only": 36
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Lavender",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Lavender",
+   "odds": {
+    "members_only": 24
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Lime Green",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Lime Green",
+   "odds": {
+    "members_only": 18
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Light Blue",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Light Blue",
+   "odds": {
+    "members_only": 12
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Pink",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Pink",
+   "odds": {
+    "members_only": 9
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Green",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Green",
+   "odds": {
+    "members_only": 8
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Purple",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 10
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Gold",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 15
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Orange",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 30
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Black",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 75
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Red",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 150
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Superfractor",
+   "set": "Members Only Rookie Chrome",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 767
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Refractor",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "members_only": 22
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Blue",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "members_only": 494
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Gold",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 31
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Orange",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 51
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Black",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 85
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Red",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 166
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs Superfractor",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 868
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Autographs White",
+   "set": "Members Only Rookie Chrome Autographs",
+   "parallel": "White",
+   "odds": {
+    "members_only": 31
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "",
+   "odds": {
+    "members_only": 25
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation Purple",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 50
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation Gold",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 75
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation Orange",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 150
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation Black",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 373
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation Red",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 767
+   }
+  },
+  {
+   "label": "Members Only Rookie Chrome Image Variation Superfractor",
+   "set": "Members Only Rookie Chrome Image Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 4240
+   }
+  },
+  {
+   "label": "No Ceiling",
+   "set": "No Ceiling",
+   "parallel": "",
+   "odds": {
+    "hobby": 2371,
+    "fat_pack": 1183,
+    "value_box": 3549,
+    "mega": 2366,
+    "dsg_mega": 2169
+   }
+  },
+  {
+   "label": "Polaroids",
+   "set": "Polaroids",
+   "parallel": "",
+   "odds": {
+    "hobby": 46007
+   }
+  },
+  {
+   "label": "Power Surge",
+   "set": "Power Surge",
+   "parallel": "",
+   "odds": {
+    "members_only": 3
+   }
+  },
+  {
+   "label": "Power Surge Gold",
+   "set": "Power Surge",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 50
+   }
+  },
+  {
+   "label": "Power Surge Orange",
+   "set": "Power Surge",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 100
+   }
+  },
+  {
+   "label": "Power Surge Black",
+   "set": "Power Surge",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 251
+   }
+  },
+  {
+   "label": "Power Surge Red",
+   "set": "Power Surge",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 504
+   }
+  },
+  {
+   "label": "Power Surge Superfractor",
+   "set": "Power Surge",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 2772
+   }
+  },
+  {
+   "label": "Pure Focus",
+   "set": "Pure Focus",
+   "parallel": "",
+   "odds": {
+    "hobby": 576,
+    "fat_pack": 2592,
+    "value_box": 3600,
+    "mega": 3000,
+    "dsg_mega": 3300
+   }
+  },
+  {
+   "label": "Ring Leaders",
+   "set": "Ring Leaders",
+   "parallel": "",
+   "odds": {
+    "hobby": 960,
+    "fat_pack": 4320,
+    "value_box": 6000,
+    "mega": 5000,
+    "dsg_mega": 5500
+   }
+  },
+  {
+   "label": "Rookie Gray",
+   "set": "Base Rookies",
+   "parallel": "Gray",
+   "odds": {
+    "hobby": 170,
+    "fat_pack": 361,
+    "value_box": 666,
+    "mega": 555,
+    "dsg_mega": 610
+   }
+  },
+  {
+   "label": "Rookie Yellow",
+   "set": "Base Rookies",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 214,
+    "fat_pack": 453,
+    "value_box": 837,
+    "mega": 697,
+    "dsg_mega": 767
+   }
+  },
+  {
+   "label": "Rookie Blue",
+   "set": "Base Rookies",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 284,
+    "fat_pack": 601,
+    "value_box": 1110,
+    "mega": 925,
+    "dsg_mega": 1017
+   }
+  },
+  {
+   "label": "Rookie Green",
+   "set": "Base Rookies",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 430,
+    "fat_pack": 911,
+    "value_box": 1682,
+    "mega": 1402,
+    "dsg_mega": 1542
+   }
+  },
+  {
+   "label": "Rookie Purple",
+   "set": "Base Rookies",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 568,
+    "fat_pack": 1203,
+    "value_box": 2221,
+    "mega": 1851,
+    "dsg_mega": 2036
+   }
+  },
+  {
+   "label": "Rookie Gold",
+   "set": "Base Rookies",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 852,
+    "fat_pack": 1804,
+    "value_box": 3330,
+    "mega": 2775,
+    "dsg_mega": 3052
+   }
+  },
+  {
+   "label": "Rookie Orange",
+   "set": "Base Rookies",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 1705,
+    "fat_pack": 3611,
+    "value_box": 6667,
+    "mega": 5555,
+    "dsg_mega": 6111
+   }
+  },
+  {
+   "label": "Rookie Black",
+   "set": "Base Rookies",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 4258,
+    "fat_pack": 9018,
+    "value_box": 16649,
+    "mega": 13874,
+    "dsg_mega": 15262
+   }
+  },
+  {
+   "label": "Rookie Red",
+   "set": "Base Rookies",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 8560,
+    "fat_pack": 18130,
+    "value_box": 33471,
+    "mega": 27893,
+    "dsg_mega": 30682
+   }
+  },
+  {
+   "label": "Rookie Gold Rainbow Foilboard",
+   "set": "Base Rookies",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 43713,
+    "fat_pack": 92580,
+    "value_box": 170918,
+    "mega": 142431,
+    "dsg_mega": 156675
+   }
+  },
+  {
+   "label": "Rookie Luxury Suites",
+   "set": "Base Rookies",
+   "parallel": "Luxury Suites",
+   "odds": {
+    "hobby": 852,
+    "fat_pack": 1804,
+    "value_box": 3330,
+    "mega": 2775,
+    "dsg_mega": 3052
+   }
+  },
+  {
+   "label": "Rookie Standing Room Only",
+   "set": "Base Rookies",
+   "parallel": "Standing Room Only",
+   "odds": {
+    "hobby": 430,
+    "fat_pack": 911,
+    "value_box": 1682,
+    "mega": 1402,
+    "dsg_mega": 1542
+   }
+  },
+  {
+   "label": "Rookie Upper Level",
+   "set": "Base Rookies",
+   "parallel": "Upper Level",
+   "odds": {
+    "hobby": 568,
+    "fat_pack": 1203,
+    "value_box": 2221,
+    "mega": 1851,
+    "dsg_mega": 2036
+   }
+  },
+  {
+   "label": "Rookie Lower Level",
+   "set": "Base Rookies",
+   "parallel": "Lower Level",
+   "odds": {
+    "hobby": 1705,
+    "fat_pack": 3611,
+    "value_box": 6667,
+    "mega": 5555,
+    "dsg_mega": 6111
+   }
+  },
+  {
+   "label": "Rookie Club Reserve",
+   "set": "Base Rookies",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 4258,
+    "fat_pack": 9018,
+    "value_box": 16649,
+    "mega": 13874,
+    "dsg_mega": 15262
+   }
+  },
+  {
+   "label": "Rookie Night Vision",
+   "set": "Base Rookies",
+   "parallel": "Night Vision",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Rookie Bronze",
+   "set": "Base Rookies",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Rookie Turquoise",
+   "set": "Base Rookies",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 48
+   }
+  },
+  {
+   "label": "Rookie Pink",
+   "set": "Base Rookies",
+   "parallel": "Pink",
+   "odds": {
+    "fat_pack": 3
+   }
+  },
+  {
+   "label": "Rookie Light Blue",
+   "set": "Base Rookies",
+   "parallel": "Light Blue",
+   "odds": {
+    "mega": 3,
+    "dsg_mega": 6
+   }
+  },
+  {
+   "label": "Rookie Green/ Electric Green",
+   "set": "Base Rookies",
+   "parallel": "Green/ Electric Green",
+   "odds": {
+    "dsg_mega": 6
+   }
+  },
+  {
+   "label": "Rookie Lime Green",
+   "set": "Base Rookies",
+   "parallel": "Lime Green",
+   "odds": {
+    "value_box": 6
+   }
+  },
+  {
+   "label": "Rookie Autographs",
+   "set": "Rookie Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 54,
+    "fat_pack": 564,
+    "value_box": 297,
+    "mega": 243,
+    "dsg_mega": 212
+   }
+  },
+  {
+   "label": "Rookie Autographs Gray",
+   "set": "Rookie Autographs",
+   "parallel": "Gray",
+   "odds": {
+    "hobby": 226,
+    "fat_pack": 2348,
+    "value_box": 1238,
+    "mega": 1014,
+    "dsg_mega": 883
+   }
+  },
+  {
+   "label": "Rookie Autographs Yellow",
+   "set": "Rookie Autographs",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 275,
+    "fat_pack": 2861,
+    "value_box": 1509,
+    "mega": 1236,
+    "dsg_mega": 1076
+   }
+  },
+  {
+   "label": "Rookie Autographs Blue",
+   "set": "Rookie Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 351,
+    "fat_pack": 3648,
+    "value_box": 1923,
+    "mega": 1575,
+    "dsg_mega": 1372
+   }
+  },
+  {
+   "label": "Rookie Autographs Green",
+   "set": "Rookie Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 469,
+    "fat_pack": 4874,
+    "value_box": 2570,
+    "mega": 2105,
+    "dsg_mega": 1833
+   }
+  },
+  {
+   "label": "Rookie Autographs Purple",
+   "set": "Rookie Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 591,
+    "fat_pack": 6149,
+    "value_box": 3242,
+    "mega": 2655,
+    "dsg_mega": 2312
+   }
+  },
+  {
+   "label": "Rookie Autographs Gold",
+   "set": "Rookie Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 869,
+    "fat_pack": 9039,
+    "value_box": 4766,
+    "mega": 3903,
+    "dsg_mega": 3399
+   }
+  },
+  {
+   "label": "Rookie Autographs Orange",
+   "set": "Rookie Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 1696,
+    "fat_pack": 17636,
+    "value_box": 9299,
+    "mega": 7616,
+    "dsg_mega": 6631
+   }
+  },
+  {
+   "label": "Rookie Autographs Black",
+   "set": "Rookie Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 4033,
+    "fat_pack": 41948,
+    "value_box": 22118,
+    "mega": 18115,
+    "dsg_mega": 15772
+   }
+  },
+  {
+   "label": "Rookie Autographs Red",
+   "set": "Rookie Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 7793,
+    "fat_pack": 81053,
+    "value_box": 42738,
+    "mega": 35002,
+    "dsg_mega": 30476
+   }
+  },
+  {
+   "label": "Rookie Autographs Club Reserve",
+   "set": "Rookie Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 3961,
+    "fat_pack": 41200,
+    "value_box": 21724,
+    "mega": 17792,
+    "dsg_mega": 15491
+   }
+  },
+  {
+   "label": "Rookie Autographs Gold Rainbow Foilboard",
+   "set": "Rookie Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 41177,
+    "fat_pack": 428281,
+    "value_box": 225825,
+    "mega": 184948,
+    "dsg_mega": 161034
+   }
+  },
+  {
+   "label": "Say Cheese",
+   "set": "Say Cheese",
+   "parallel": "",
+   "odds": {
+    "members_only": 5
+   }
+  },
+  {
+   "label": "Say Cheese Gold",
+   "set": "Say Cheese",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 75
+   }
+  },
+  {
+   "label": "Say Cheese Orange",
+   "set": "Say Cheese",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 150
+   }
+  },
+  {
+   "label": "Say Cheese Black",
+   "set": "Say Cheese",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 373
+   }
+  },
+  {
+   "label": "Say Cheese Red",
+   "set": "Say Cheese",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 767
+   }
+  },
+  {
+   "label": "Say Cheese Superfractor",
+   "set": "Say Cheese",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 4240
+   }
+  },
+  {
+   "label": "Stadium Lights",
+   "set": "Stadium Lights",
+   "parallel": "",
+   "odds": {
+    "members_only": 4
+   }
+  },
+  {
+   "label": "Stadium Lights Gold",
+   "set": "Stadium Lights",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 60
+   }
+  },
+  {
+   "label": "Stadium Lights Orange",
+   "set": "Stadium Lights",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 120
+   }
+  },
+  {
+   "label": "Stadium Lights Black",
+   "set": "Stadium Lights",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 302
+   }
+  },
+  {
+   "label": "Stadium Lights Red",
+   "set": "Stadium Lights",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 606
+   }
+  },
+  {
+   "label": "Stadium Lights Superfractor",
+   "set": "Stadium Lights",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 3276
+   }
+  },
+  {
+   "label": "Stadium Squad Luminous",
+   "set": "Stadium Squad",
+   "parallel": "Luminous",
+   "odds": {
+    "hobby": 120,
+    "value_box": 1800,
+    "mega": 900,
+    "dsg_mega": 900
+   }
+  },
+  {
+   "label": "Stadium Squad Luminscent",
+   "set": "Stadium Squad",
+   "parallel": "Luminscent",
+   "odds": {
+    "hobby": 320,
+    "value_box": 4800,
+    "mega": 2400,
+    "dsg_mega": 2400
+   }
+  },
+  {
+   "label": "Stadium Squad Illuminator",
+   "set": "Stadium Squad",
+   "parallel": "Illuminator",
+   "odds": {
+    "hobby": 960,
+    "value_box": 14400,
+    "mega": 7200,
+    "dsg_mega": 7200
+   }
+  },
+  {
+   "label": "Transparent Talent Luminous",
+   "set": "Transparent Talent",
+   "parallel": "Luminous",
+   "odds": {
+    "hobby": 80,
+    "value_box": 1200,
+    "mega": 600,
+    "dsg_mega": 600
+   }
+  },
+  {
+   "label": "Transparent Talent Luminscent",
+   "set": "Transparent Talent",
+   "parallel": "Luminscent",
+   "odds": {
+    "hobby": 213,
+    "value_box": 3200,
+    "mega": 1600,
+    "dsg_mega": 1600
+   }
+  },
+  {
+   "label": "Transparent Talent Illuminator",
+   "set": "Transparent Talent",
+   "parallel": "Illuminator",
+   "odds": {
+    "hobby": 640,
+    "value_box": 9600,
+    "mega": 4800,
+    "dsg_mega": 4800
+   }
+  },
+  {
+   "label": "Triumvirates Luminous",
+   "set": "Triumvirates",
+   "parallel": "Luminous",
+   "odds": {
+    "hobby": 80,
+    "value_box": 1200,
+    "mega": 600,
+    "dsg_mega": 600
+   }
+  },
+  {
+   "label": "Triumvirates Luminscent",
+   "set": "Triumvirates",
+   "parallel": "Luminscent",
+   "odds": {
+    "hobby": 213,
+    "value_box": 3200,
+    "mega": 1600,
+    "dsg_mega": 1600
+   }
+  },
+  {
+   "label": "Triumvirates Illuminator",
+   "set": "Triumvirates",
+   "parallel": "Illuminator",
+   "odds": {
+    "hobby": 640,
+    "value_box": 9600,
+    "mega": 4800,
+    "dsg_mega": 4800
+   }
+  },
+  {
+   "label": "Warp Speed",
+   "set": "Warp Speed",
+   "parallel": "",
+   "odds": {
+    "hobby": 576,
+    "fat_pack": 2592,
+    "value_box": 3600,
+    "mega": 3000,
+    "dsg_mega": 3300
+   }
+  },
+  {
+   "label": "Abstract Autographs",
+   "set": "Abstract Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 1420,
+    "fat_pack": 14775,
+    "value_box": 7790,
+    "mega": 6380,
+    "dsg_mega": 5555
+   }
+  },
+  {
+   "label": "Abstract Autographs Blue",
+   "set": "Abstract Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 4718,
+    "fat_pack": 49068,
+    "value_box": 25872,
+    "mega": 21189,
+    "dsg_mega": 18449
+   }
+  },
+  {
+   "label": "Abstract Autographs Green",
+   "set": "Abstract Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 4412,
+    "fat_pack": 45887,
+    "value_box": 24196,
+    "mega": 19816,
+    "dsg_mega": 17254
+   }
+  },
+  {
+   "label": "Abstract Autographs Purple",
+   "set": "Abstract Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 4201,
+    "fat_pack": 43691,
+    "value_box": 23038,
+    "mega": 18867,
+    "dsg_mega": 16428
+   }
+  },
+  {
+   "label": "Abstract Autographs Gold",
+   "set": "Abstract Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5380,
+    "fat_pack": 55953,
+    "value_box": 29503,
+    "mega": 24163,
+    "dsg_mega": 21038
+   }
+  },
+  {
+   "label": "Abstract Autographs Orange",
+   "set": "Abstract Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9956,
+    "fat_pack": 103555,
+    "value_box": 54602,
+    "mega": 44719,
+    "dsg_mega": 38937
+   }
+  },
+  {
+   "label": "Abstract Autographs Black",
+   "set": "Abstract Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23324,
+    "fat_pack": 242593,
+    "value_box": 127915,
+    "mega": 104761,
+    "dsg_mega": 91215
+   }
+  },
+  {
+   "label": "Abstract Autographs Club Reserve",
+   "set": "Abstract Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 23824,
+    "fat_pack": 247791,
+    "value_box": 130656,
+    "mega": 107005,
+    "dsg_mega": 93170
+   }
+  },
+  {
+   "label": "Abstract Autographs Gold Rainbow Foilboard",
+   "set": "Abstract Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 370590,
+    "fat_pack": 3854531,
+    "value_box": 2032424,
+    "mega": 1664529,
+    "dsg_mega": 1449309
+   }
+  },
+  {
+   "label": "Abstract Autographs Red",
+   "set": "Abstract Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 49049,
+    "fat_pack": 510159,
+    "value_box": 268997,
+    "mega": 220305,
+    "dsg_mega": 191820
+   }
+  },
+  {
+   "label": "Angry Runs",
+   "set": "Angry Runs",
+   "parallel": "",
+   "odds": {
+    "hobby": 20,
+    "fat_pack": 10,
+    "value_box": 31,
+    "mega": 20,
+    "dsg_mega": 19
+   }
+  },
+  {
+   "label": "Angry Runs Blue",
+   "set": "Angry Runs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 3239,
+    "fat_pack": 1616,
+    "value_box": 4848,
+    "mega": 3232,
+    "dsg_mega": 2963
+   }
+  },
+  {
+   "label": "Angry Runs Green",
+   "set": "Angry Runs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 4909,
+    "fat_pack": 2449,
+    "value_box": 7348,
+    "mega": 4899,
+    "dsg_mega": 4490
+   }
+  },
+  {
+   "label": "Angry Runs Purple",
+   "set": "Angry Runs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 6489,
+    "fat_pack": 3237,
+    "value_box": 9712,
+    "mega": 6475,
+    "dsg_mega": 5935
+   }
+  },
+  {
+   "label": "Angry Runs Gold",
+   "set": "Angry Runs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4258,
+    "fat_pack": 9018,
+    "value_box": 16649,
+    "mega": 13874,
+    "dsg_mega": 15262
+   }
+  },
+  {
+   "label": "Angry Runs Orange",
+   "set": "Angry Runs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 19534,
+    "fat_pack": 9746,
+    "value_box": 29238,
+    "mega": 19492,
+    "dsg_mega": 17868
+   }
+  },
+  {
+   "label": "Angry Runs Black",
+   "set": "Angry Runs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 48582,
+    "fat_pack": 24239,
+    "value_box": 72717,
+    "mega": 48478,
+    "dsg_mega": 44438
+   }
+  },
+  {
+   "label": "Angry Runs Red",
+   "set": "Angry Runs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 99748,
+    "fat_pack": 49768,
+    "value_box": 149303,
+    "mega": 99535,
+    "dsg_mega": 91241
+   }
+  },
+  {
+   "label": "Angry Runs Club Reserve",
+   "set": "Angry Runs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 48582,
+    "fat_pack": 24239,
+    "value_box": 72717,
+    "mega": 48478,
+    "dsg_mega": 44438
+   }
+  },
+  {
+   "label": "Angry Runs Gold Rainbow Foilboard",
+   "set": "Angry Runs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 551545,
+    "fat_pack": 275185,
+    "value_box": 825556,
+    "mega": 550371,
+    "dsg_mega": 504507
+   }
+  },
+  {
+   "label": "Angry Runs Autographs",
+   "set": "Angry Runs Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 5187,
+    "fat_pack": 53951,
+    "value_box": 28448,
+    "mega": 23298,
+    "dsg_mega": 20286
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Blue",
+   "set": "Angry Runs Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 22845,
+    "fat_pack": 237608,
+    "value_box": 125286,
+    "mega": 102608,
+    "dsg_mega": 89341
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Green",
+   "set": "Angry Runs Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 17192,
+    "fat_pack": 178818,
+    "value_box": 94288,
+    "mega": 77220,
+    "dsg_mega": 67236
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Purple",
+   "set": "Angry Runs Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 22845,
+    "fat_pack": 237608,
+    "value_box": 125286,
+    "mega": 102608,
+    "dsg_mega": 89341
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Gold",
+   "set": "Angry Runs Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 13613,
+    "fat_pack": 141595,
+    "value_box": 74660,
+    "mega": 61146,
+    "dsg_mega": 53240
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Orange",
+   "set": "Angry Runs Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 17017,
+    "fat_pack": 176994,
+    "value_box": 93326,
+    "mega": 76432,
+    "dsg_mega": 66550
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Black",
+   "set": "Angry Runs Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 38783,
+    "fat_pack": 403381,
+    "value_box": 212696,
+    "mega": 174195,
+    "dsg_mega": 151672
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Red",
+   "set": "Angry Runs Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 70964,
+    "fat_pack": 738102,
+    "value_box": 389188,
+    "mega": 318740,
+    "dsg_mega": 277527
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Club Reserve",
+   "set": "Angry Runs Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 34743,
+    "fat_pack": 361362,
+    "value_box": 190540,
+    "mega": 156050,
+    "dsg_mega": 135873
+   }
+  },
+  {
+   "label": "Angry Runs Autographs Gold Rainbow Foilboard",
+   "set": "Angry Runs Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 476472,
+    "fat_pack": 4955825,
+    "value_box": 2613116,
+    "mega": 2140108,
+    "dsg_mega": 1863397
+   }
+  },
+  {
+   "label": "Concentration",
+   "set": "Concentration",
+   "parallel": "",
+   "odds": {
+    "hobby": 16,
+    "fat_pack": 8,
+    "value_box": 25,
+    "mega": 16,
+    "dsg_mega": 15
+   }
+  },
+  {
+   "label": "Concentration Blue",
+   "set": "Concentration",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 2592,
+    "fat_pack": 1293,
+    "value_box": 3880,
+    "mega": 2587,
+    "dsg_mega": 2371
+   }
+  },
+  {
+   "label": "Concentration Green",
+   "set": "Concentration",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3928,
+    "fat_pack": 1960,
+    "value_box": 5880,
+    "mega": 3920,
+    "dsg_mega": 3593
+   }
+  },
+  {
+   "label": "Concentration Purple",
+   "set": "Concentration",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 5186,
+    "fat_pack": 2587,
+    "value_box": 7762,
+    "mega": 5175,
+    "dsg_mega": 4744
+   }
+  },
+  {
+   "label": "Concentration Gold",
+   "set": "Concentration",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 3413,
+    "fat_pack": 7228,
+    "value_box": 13344,
+    "mega": 11120,
+    "dsg_mega": 12232
+   }
+  },
+  {
+   "label": "Concentration Orange",
+   "set": "Concentration",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 15601,
+    "fat_pack": 7784,
+    "value_box": 23352,
+    "mega": 15568,
+    "dsg_mega": 14271
+   }
+  },
+  {
+   "label": "Concentration Black",
+   "set": "Concentration",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 39231,
+    "fat_pack": 19574,
+    "value_box": 58722,
+    "mega": 39148,
+    "dsg_mega": 35885
+   }
+  },
+  {
+   "label": "Concentration Red",
+   "set": "Concentration",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 78792,
+    "fat_pack": 39312,
+    "value_box": 117937,
+    "mega": 78624,
+    "dsg_mega": 72072
+   }
+  },
+  {
+   "label": "Concentration Club Reserve",
+   "set": "Concentration",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 39231,
+    "fat_pack": 19574,
+    "value_box": 58722,
+    "mega": 39148,
+    "dsg_mega": 35885
+   }
+  },
+  {
+   "label": "Concentration Gold Rainbow Foilboard",
+   "set": "Concentration",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 426194,
+    "fat_pack": 212643,
+    "value_box": 637930,
+    "mega": 425287,
+    "dsg_mega": 389846
+   }
+  },
+  {
+   "label": "Concentration Autographs",
+   "set": "Concentration Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 2883,
+    "fat_pack": 29983,
+    "value_box": 15810,
+    "mega": 12948,
+    "dsg_mega": 11274
+   }
+  },
+  {
+   "label": "Concentration Autographs Blue",
+   "set": "Concentration Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 3773,
+    "fat_pack": 39243,
+    "value_box": 20692,
+    "mega": 16947,
+    "dsg_mega": 14755
+   }
+  },
+  {
+   "label": "Concentration Autographs Green",
+   "set": "Concentration Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 5711,
+    "fat_pack": 59402,
+    "value_box": 31322,
+    "mega": 25652,
+    "dsg_mega": 22335
+   }
+  },
+  {
+   "label": "Concentration Autographs Purple",
+   "set": "Concentration Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 6476,
+    "fat_pack": 67361,
+    "value_box": 35518,
+    "mega": 29089,
+    "dsg_mega": 25328
+   }
+  },
+  {
+   "label": "Concentration Autographs Gold",
+   "set": "Concentration Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4532,
+    "fat_pack": 47134,
+    "value_box": 24853,
+    "mega": 20354,
+    "dsg_mega": 17723
+   }
+  },
+  {
+   "label": "Concentration Autographs Orange",
+   "set": "Concentration Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 7173,
+    "fat_pack": 74604,
+    "value_box": 39337,
+    "mega": 32217,
+    "dsg_mega": 28051
+   }
+  },
+  {
+   "label": "Concentration Autographs Black",
+   "set": "Concentration Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 17281,
+    "fat_pack": 179745,
+    "value_box": 94776,
+    "mega": 77621,
+    "dsg_mega": 67584
+   }
+  },
+  {
+   "label": "Concentration Autographs Red",
+   "set": "Concentration Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 34034,
+    "fat_pack": 353988,
+    "value_box": 186651,
+    "mega": 152865,
+    "dsg_mega": 133100
+   }
+  },
+  {
+   "label": "Concentration Autographs Club Reserve",
+   "set": "Concentration Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 17281,
+    "fat_pack": 179745,
+    "value_box": 94776,
+    "mega": 77621,
+    "dsg_mega": 67584
+   }
+  },
+  {
+   "label": "Concentration Autographs Gold Rainbow Foilboard",
+   "set": "Concentration Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 222354,
+    "fat_pack": 2312719,
+    "value_box": 1219454,
+    "mega": 998717,
+    "dsg_mega": 869585
+   }
+  },
+  {
+   "label": "Cosigners",
+   "set": "Cosigners",
+   "parallel": "",
+   "odds": {
+    "hobby": 12262,
+    "fat_pack": 127540,
+    "value_box": 67249,
+    "mega": 55076,
+    "dsg_mega": 47955
+   }
+  },
+  {
+   "label": "Cosigners Orange",
+   "set": "Cosigners",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 17462,
+    "fat_pack": 181627,
+    "value_box": 95769,
+    "mega": 78433,
+    "dsg_mega": 68292
+   }
+  },
+  {
+   "label": "Cosigners Black",
+   "set": "Cosigners",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 27565,
+    "fat_pack": 286701,
+    "value_box": 151172,
+    "mega": 123808,
+    "dsg_mega": 107800
+   }
+  },
+  {
+   "label": "Cosigners Club Reserve",
+   "set": "Cosigners",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 27339,
+    "fat_pack": 284351,
+    "value_box": 149933,
+    "mega": 122793,
+    "dsg_mega": 106916
+   }
+  },
+  {
+   "label": "Cosigners Gold Rainbow Foilboard",
+   "set": "Cosigners",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 555884,
+    "fat_pack": 5781796,
+    "value_box": 3048636,
+    "mega": 2496793,
+    "dsg_mega": 2173963
+   }
+  },
+  {
+   "label": "Cosigners Red",
+   "set": "Cosigners",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 58514,
+    "fat_pack": 608610,
+    "value_box": 320909,
+    "mega": 262820,
+    "dsg_mega": 228838
+   }
+  },
+  {
+   "label": "First Down",
+   "set": "First Down",
+   "parallel": "",
+   "odds": {
+    "hobby": 12,
+    "fat_pack": 6,
+    "value_box": 18,
+    "mega": 12,
+    "dsg_mega": 11
+   }
+  },
+  {
+   "label": "First Down Blue",
+   "set": "First Down",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1852,
+    "fat_pack": 924,
+    "value_box": 2771,
+    "mega": 1848,
+    "dsg_mega": 1694
+   }
+  },
+  {
+   "label": "First Down Green",
+   "set": "First Down",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2806,
+    "fat_pack": 1400,
+    "value_box": 4199,
+    "mega": 2800,
+    "dsg_mega": 2566
+   }
+  },
+  {
+   "label": "First Down Purple",
+   "set": "First Down",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 3705,
+    "fat_pack": 1848,
+    "value_box": 5545,
+    "mega": 3697,
+    "dsg_mega": 3389
+   }
+  },
+  {
+   "label": "First Down Gold",
+   "set": "First Down",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2436,
+    "fat_pack": 5159,
+    "value_box": 9524,
+    "mega": 7936,
+    "dsg_mega": 8730
+   }
+  },
+  {
+   "label": "First Down Orange",
+   "set": "First Down",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 11122,
+    "fat_pack": 5549,
+    "value_box": 16648,
+    "mega": 11099,
+    "dsg_mega": 10174
+   }
+  },
+  {
+   "label": "First Down Black",
+   "set": "First Down",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 27906,
+    "fat_pack": 13923,
+    "value_box": 41769,
+    "mega": 27846,
+    "dsg_mega": 25526
+   }
+  },
+  {
+   "label": "First Down Red",
+   "set": "First Down",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 55811,
+    "fat_pack": 27846,
+    "value_box": 83538,
+    "mega": 55692,
+    "dsg_mega": 51051
+   }
+  },
+  {
+   "label": "First Down Club Reserve",
+   "set": "First Down",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 27906,
+    "fat_pack": 13923,
+    "value_box": 41769,
+    "mega": 27846,
+    "dsg_mega": 25526
+   }
+  },
+  {
+   "label": "First Down Gold Rainbow Foilboard",
+   "set": "First Down",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 302460,
+    "fat_pack": 150908,
+    "value_box": 452724,
+    "mega": 301816,
+    "dsg_mega": 276665
+   }
+  },
+  {
+   "label": "First Down Autographs",
+   "set": "First Down Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 2406,
+    "fat_pack": 25029,
+    "value_box": 13198,
+    "mega": 10809,
+    "dsg_mega": 9411
+   }
+  },
+  {
+   "label": "First Down Autographs Blue",
+   "set": "First Down Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 3773,
+    "fat_pack": 39243,
+    "value_box": 20692,
+    "mega": 16947,
+    "dsg_mega": 14755
+   }
+  },
+  {
+   "label": "First Down Autographs Green",
+   "set": "First Down Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 4898,
+    "fat_pack": 50941,
+    "value_box": 26860,
+    "mega": 21998,
+    "dsg_mega": 19154
+   }
+  },
+  {
+   "label": "First Down Autographs Purple",
+   "set": "First Down Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 6476,
+    "fat_pack": 67361,
+    "value_box": 35518,
+    "mega": 29089,
+    "dsg_mega": 25328
+   }
+  },
+  {
+   "label": "First Down Autographs Gold",
+   "set": "First Down Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4519,
+    "fat_pack": 47006,
+    "value_box": 24786,
+    "mega": 20299,
+    "dsg_mega": 17674
+   }
+  },
+  {
+   "label": "First Down Autographs Orange",
+   "set": "First Down Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 5653,
+    "fat_pack": 58798,
+    "value_box": 31003,
+    "mega": 25391,
+    "dsg_mega": 22108
+   }
+  },
+  {
+   "label": "First Down Autographs Black",
+   "set": "First Down Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 13613,
+    "fat_pack": 141595,
+    "value_box": 74660,
+    "mega": 61146,
+    "dsg_mega": 53240
+   }
+  },
+  {
+   "label": "First Down Autographs Red",
+   "set": "First Down Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 26057,
+    "fat_pack": 271022,
+    "value_box": 142905,
+    "mega": 117037,
+    "dsg_mega": 101905
+   }
+  },
+  {
+   "label": "First Down Autographs Club Reserve",
+   "set": "First Down Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 13613,
+    "fat_pack": 141595,
+    "value_box": 74660,
+    "mega": 61146,
+    "dsg_mega": 53240
+   }
+  },
+  {
+   "label": "First Down Autographs Gold Rainbow Foilboard",
+   "set": "First Down Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 151605,
+    "fat_pack": 1576854,
+    "value_box": 831446,
+    "mega": 680944,
+    "dsg_mega": 592899
+   }
+  },
+  {
+   "label": "Framed Greatness",
+   "set": "Framed Greatness",
+   "parallel": "",
+   "odds": {
+    "hobby": 14,
+    "fat_pack": 7,
+    "value_box": 20,
+    "mega": 14,
+    "dsg_mega": 12
+   }
+  },
+  {
+   "label": "Framed Greatness Blue",
+   "set": "Framed Greatness",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 2160,
+    "fat_pack": 1078,
+    "value_box": 3234,
+    "mega": 2156,
+    "dsg_mega": 1976
+   }
+  },
+  {
+   "label": "Framed Greatness Green",
+   "set": "Framed Greatness",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3273,
+    "fat_pack": 1633,
+    "value_box": 4899,
+    "mega": 3266,
+    "dsg_mega": 2994
+   }
+  },
+  {
+   "label": "Framed Greatness Purple",
+   "set": "Framed Greatness",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 4323,
+    "fat_pack": 2157,
+    "value_box": 6470,
+    "mega": 4314,
+    "dsg_mega": 3954
+   }
+  },
+  {
+   "label": "Framed Greatness Gold",
+   "set": "Framed Greatness",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2844,
+    "fat_pack": 6023,
+    "value_box": 11119,
+    "mega": 9265,
+    "dsg_mega": 10192
+   }
+  },
+  {
+   "label": "Framed Greatness Orange",
+   "set": "Framed Greatness",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 12987,
+    "fat_pack": 6479,
+    "value_box": 19438,
+    "mega": 12959,
+    "dsg_mega": 11879
+   }
+  },
+  {
+   "label": "Framed Greatness Black",
+   "set": "Framed Greatness",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 32670,
+    "fat_pack": 16300,
+    "value_box": 48901,
+    "mega": 32600,
+    "dsg_mega": 29884
+   }
+  },
+  {
+   "label": "Framed Greatness Red",
+   "set": "Framed Greatness",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 65568,
+    "fat_pack": 32714,
+    "value_box": 98143,
+    "mega": 65429,
+    "dsg_mega": 59976
+   }
+  },
+  {
+   "label": "Framed Greatness Club Reserve",
+   "set": "Framed Greatness",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 32670,
+    "fat_pack": 16300,
+    "value_box": 48901,
+    "mega": 32600,
+    "dsg_mega": 29884
+   }
+  },
+  {
+   "label": "Framed Greatness Gold Rainbow Foilboard",
+   "set": "Framed Greatness",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 360626,
+    "fat_pack": 179929,
+    "value_box": 539787,
+    "mega": 359858,
+    "dsg_mega": 329870
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs",
+   "set": "Framed Greatness Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 17462,
+    "fat_pack": 181627,
+    "value_box": 95769,
+    "mega": 78433,
+    "dsg_mega": 68292
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Green",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 35108,
+    "fat_pack": 365166,
+    "value_box": 192545,
+    "mega": 157692,
+    "dsg_mega": 137303
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Purple",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 46976,
+    "fat_pack": 488603,
+    "value_box": 257631,
+    "mega": 210997,
+    "dsg_mega": 183715
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Gold",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 13613,
+    "fat_pack": 141595,
+    "value_box": 74660,
+    "mega": 61146,
+    "dsg_mega": 53240
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Orange",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9113,
+    "fat_pack": 94784,
+    "value_box": 49978,
+    "mega": 40931,
+    "dsg_mega": 35639
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Black",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23324,
+    "fat_pack": 242593,
+    "value_box": 127915,
+    "mega": 104761,
+    "dsg_mega": 91215
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Red",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 45689,
+    "fat_pack": 475216,
+    "value_box": 250573,
+    "mega": 205216,
+    "dsg_mega": 178682
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Club Reserve",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 23324,
+    "fat_pack": 242593,
+    "value_box": 127915,
+    "mega": 104761,
+    "dsg_mega": 91215
+   }
+  },
+  {
+   "label": "Framed Greatness Autographs Gold Rainbow Foilboard",
+   "set": "Framed Greatness Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 333531,
+    "fat_pack": 3469078,
+    "value_box": 1829181,
+    "mega": 1498076,
+    "dsg_mega": 1304378
+   }
+  },
+  {
+   "label": "In Case Of Emergency",
+   "set": "In Case of Emergency",
+   "parallel": "",
+   "odds": {
+    "hobby": 16,
+    "fat_pack": 8,
+    "value_box": 25,
+    "mega": 16,
+    "dsg_mega": 15
+   }
+  },
+  {
+   "label": "In Case Of Emergency Blue",
+   "set": "In Case of Emergency",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 2592,
+    "fat_pack": 1293,
+    "value_box": 3880,
+    "mega": 2587,
+    "dsg_mega": 2371
+   }
+  },
+  {
+   "label": "In Case Of Emergency Green",
+   "set": "In Case of Emergency",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3928,
+    "fat_pack": 1960,
+    "value_box": 5880,
+    "mega": 3920,
+    "dsg_mega": 3593
+   }
+  },
+  {
+   "label": "In Case Of Emergency Purple",
+   "set": "In Case of Emergency",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 5186,
+    "fat_pack": 2587,
+    "value_box": 7762,
+    "mega": 5175,
+    "dsg_mega": 4744
+   }
+  },
+  {
+   "label": "In Case Of Emergency Gold",
+   "set": "In Case of Emergency",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 3413,
+    "fat_pack": 7228,
+    "value_box": 13344,
+    "mega": 11120,
+    "dsg_mega": 12232
+   }
+  },
+  {
+   "label": "In Case Of Emergency Orange",
+   "set": "In Case of Emergency",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 15601,
+    "fat_pack": 7784,
+    "value_box": 23352,
+    "mega": 15568,
+    "dsg_mega": 14271
+   }
+  },
+  {
+   "label": "In Case Of Emergency Black",
+   "set": "In Case of Emergency",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 39231,
+    "fat_pack": 19574,
+    "value_box": 58722,
+    "mega": 39148,
+    "dsg_mega": 35885
+   }
+  },
+  {
+   "label": "In Case Of Emergency Red",
+   "set": "In Case of Emergency",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 78792,
+    "fat_pack": 39312,
+    "value_box": 117937,
+    "mega": 78624,
+    "dsg_mega": 72072
+   }
+  },
+  {
+   "label": "In Case Of Emergency Club Reserve",
+   "set": "In Case of Emergency",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 39231,
+    "fat_pack": 19574,
+    "value_box": 58722,
+    "mega": 39148,
+    "dsg_mega": 35885
+   }
+  },
+  {
+   "label": "In Case Of Emergency Gold Rainbow Foilboard",
+   "set": "In Case of Emergency",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 426194,
+    "fat_pack": 212643,
+    "value_box": 637930,
+    "mega": 425287,
+    "dsg_mega": 389846
+   }
+  },
+  {
+   "label": "Ink Exposure",
+   "set": "Ink Exposure",
+   "parallel": "",
+   "odds": {
+    "hobby": 2608,
+    "fat_pack": 27123,
+    "value_box": 14302,
+    "mega": 11713,
+    "dsg_mega": 10198
+   }
+  },
+  {
+   "label": "Ink Exposure Blue",
+   "set": "Ink Exposure",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 7941,
+    "fat_pack": 82597,
+    "value_box": 43552,
+    "mega": 35668,
+    "dsg_mega": 31057
+   }
+  },
+  {
+   "label": "Ink Exposure Green",
+   "set": "Ink Exposure",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 4004,
+    "fat_pack": 41646,
+    "value_box": 21959,
+    "mega": 17984,
+    "dsg_mega": 15659
+   }
+  },
+  {
+   "label": "Ink Exposure Purple",
+   "set": "Ink Exposure",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 4941,
+    "fat_pack": 51394,
+    "value_box": 27099,
+    "mega": 22194,
+    "dsg_mega": 19324
+   }
+  },
+  {
+   "label": "Ink Exposure Gold",
+   "set": "Ink Exposure",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5862,
+    "fat_pack": 60968,
+    "value_box": 32147,
+    "mega": 26328,
+    "dsg_mega": 22924
+   }
+  },
+  {
+   "label": "Ink Exposure Orange",
+   "set": "Ink Exposure",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 10138,
+    "fat_pack": 105443,
+    "value_box": 55598,
+    "mega": 45534,
+    "dsg_mega": 39647
+   }
+  },
+  {
+   "label": "Ink Exposure Black",
+   "set": "Ink Exposure",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23824,
+    "fat_pack": 247791,
+    "value_box": 130656,
+    "mega": 107005,
+    "dsg_mega": 93170
+   }
+  },
+  {
+   "label": "Ink Exposure Club Reserve",
+   "set": "Ink Exposure",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 26682,
+    "fat_pack": 277526,
+    "value_box": 146335,
+    "mega": 119846,
+    "dsg_mega": 104350
+   }
+  },
+  {
+   "label": "Ink Exposure Gold Rainbow Foilboard",
+   "set": "Ink Exposure",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 370590,
+    "fat_pack": 3854531,
+    "value_box": 2032424,
+    "mega": 1664529,
+    "dsg_mega": 1449309
+   }
+  },
+  {
+   "label": "Ink Exposure Red",
+   "set": "Ink Exposure",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 52941,
+    "fat_pack": 550647,
+    "value_box": 290346,
+    "mega": 237790,
+    "dsg_mega": 207044
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 1304,
+    "fat_pack": 13567,
+    "value_box": 7154,
+    "mega": 5859,
+    "dsg_mega": 5101
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Blue",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 7667,
+    "fat_pack": 79749,
+    "value_box": 42050,
+    "mega": 34439,
+    "dsg_mega": 29986
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Green",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3201,
+    "fat_pack": 33292,
+    "value_box": 17555,
+    "mega": 14377,
+    "dsg_mega": 12518
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Purple",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 3665,
+    "fat_pack": 38122,
+    "value_box": 20101,
+    "mega": 16462,
+    "dsg_mega": 14334
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Gold",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4072,
+    "fat_pack": 42357,
+    "value_box": 22334,
+    "mega": 18292,
+    "dsg_mega": 15926
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Orange",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 7346,
+    "fat_pack": 76411,
+    "value_box": 40290,
+    "mega": 32997,
+    "dsg_mega": 28731
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Black",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 17741,
+    "fat_pack": 184525,
+    "value_box": 97297,
+    "mega": 79685,
+    "dsg_mega": 69382
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Club Reserve",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 17932,
+    "fat_pack": 186510,
+    "value_box": 98343,
+    "mega": 80542,
+    "dsg_mega": 70128
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Gold Rainbow Foilboard",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 238236,
+    "fat_pack": 2477913,
+    "value_box": 1306558,
+    "mega": 1070054,
+    "dsg_mega": 931699
+   }
+  },
+  {
+   "label": "Legends Of The Lens Autographs Red",
+   "set": "Legends of the Lens Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 37475,
+    "fat_pack": 389784,
+    "value_box": 205526,
+    "mega": 168323,
+    "dsg_mega": 146559
+   }
+  },
+  {
+   "label": "Lonestar Autographs",
+   "set": "Lonestar Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 363,
+    "fat_pack": 3780,
+    "value_box": 1993,
+    "mega": 1632,
+    "dsg_mega": 1421
+   }
+  },
+  {
+   "label": "Lonestar Autographs Blue",
+   "set": "Lonestar Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 610,
+    "fat_pack": 6343,
+    "value_box": 3345,
+    "mega": 2739,
+    "dsg_mega": 2385
+   }
+  },
+  {
+   "label": "Lonestar Autographs Green",
+   "set": "Lonestar Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 880,
+    "fat_pack": 9158,
+    "value_box": 4829,
+    "mega": 3955,
+    "dsg_mega": 3443
+   }
+  },
+  {
+   "label": "Lonestar Autographs Purple",
+   "set": "Lonestar Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 1163,
+    "fat_pack": 12096,
+    "value_box": 6378,
+    "mega": 5223,
+    "dsg_mega": 4548
+   }
+  },
+  {
+   "label": "Lonestar Autographs Gold",
+   "set": "Lonestar Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1741,
+    "fat_pack": 18106,
+    "value_box": 9547,
+    "mega": 7819,
+    "dsg_mega": 6808
+   }
+  },
+  {
+   "label": "Lonestar Autographs Orange",
+   "set": "Lonestar Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 3431,
+    "fat_pack": 35690,
+    "value_box": 18819,
+    "mega": 15412,
+    "dsg_mega": 13420
+   }
+  },
+  {
+   "label": "Lonestar Autographs Black",
+   "set": "Lonestar Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 8530,
+    "fat_pack": 88723,
+    "value_box": 46782,
+    "mega": 38314,
+    "dsg_mega": 33360
+   }
+  },
+  {
+   "label": "Lonestar Autographs Club Reserve",
+   "set": "Lonestar Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 8686,
+    "fat_pack": 90341,
+    "value_box": 47635,
+    "mega": 39012,
+    "dsg_mega": 33968
+   }
+  },
+  {
+   "label": "Lonestar Autographs Gold Rainbow Foilboard",
+   "set": "Lonestar Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 98097,
+    "fat_pack": 1020317,
+    "value_box": 537995,
+    "mega": 440611,
+    "dsg_mega": 383641
+   }
+  },
+  {
+   "label": "Lonestar Autographs Red",
+   "set": "Lonestar Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 17462,
+    "fat_pack": 181627,
+    "value_box": 95769,
+    "mega": 78433,
+    "dsg_mega": 68292
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "",
+   "odds": {
+    "members_only": 73
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Green",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Green",
+   "odds": {
+    "members_only": 207
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Purple",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 221
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Gold",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 112
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Orange",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 152
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Black",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 366
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Red",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 792
+   }
+  },
+  {
+   "label": "Members Only Chrome Image Variation Autographs Superfractor",
+   "set": "Members Only Chrome Image Variation Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 4805
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "",
+   "odds": {
+    "members_only": 45
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Green",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Green",
+   "odds": {
+    "members_only": 49
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Purple",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 64
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Gold",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 87
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Orange",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 176
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Black",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 448
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Red",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 912
+   }
+  },
+  {
+   "label": "Members Only Chrome Rookie Image Variation Autographs Superfractor",
+   "set": "Members Only Chrome Rookie Image Variation Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 6006
+   }
+  },
+  {
+   "label": "Members Only Marks",
+   "set": "Members Only Marks",
+   "parallel": "",
+   "odds": {
+    "members_only": 95
+   }
+  },
+  {
+   "label": "Members Only Marks Green",
+   "set": "Members Only Marks",
+   "parallel": "Green",
+   "odds": {
+    "members_only": 254
+   }
+  },
+  {
+   "label": "Members Only Marks Purple",
+   "set": "Members Only Marks",
+   "parallel": "Purple",
+   "odds": {
+    "members_only": 254
+   }
+  },
+  {
+   "label": "Members Only Marks Gold",
+   "set": "Members Only Marks",
+   "parallel": "Gold",
+   "odds": {
+    "members_only": 56
+   }
+  },
+  {
+   "label": "Members Only Marks Orange",
+   "set": "Members Only Marks",
+   "parallel": "Orange",
+   "odds": {
+    "members_only": 85
+   }
+  },
+  {
+   "label": "Members Only Marks Black",
+   "set": "Members Only Marks",
+   "parallel": "Black",
+   "odds": {
+    "members_only": 206
+   }
+  },
+  {
+   "label": "Members Only Marks Red",
+   "set": "Members Only Marks",
+   "parallel": "Red",
+   "odds": {
+    "members_only": 407
+   }
+  },
+  {
+   "label": "Members Only Marks Superfractor",
+   "set": "Members Only Marks",
+   "parallel": "Superfractor",
+   "odds": {
+    "members_only": 2325
+   }
+  },
+  {
+   "label": "Rookie Cosigners",
+   "set": "Rookie Cosigners",
+   "parallel": "",
+   "odds": {
+    "hobby": 6835,
+    "fat_pack": 71088,
+    "value_box": 37483,
+    "mega": 30698,
+    "dsg_mega": 26729
+   }
+  },
+  {
+   "label": "Rookie Cosigners Orange",
+   "set": "Rookie Cosigners",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 13897,
+    "fat_pack": 144545,
+    "value_box": 76216,
+    "mega": 62420,
+    "dsg_mega": 54349
+   }
+  },
+  {
+   "label": "Rookie Cosigners Black",
+   "set": "Rookie Cosigners",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 34743,
+    "fat_pack": 361362,
+    "value_box": 190540,
+    "mega": 156050,
+    "dsg_mega": 135873
+   }
+  },
+  {
+   "label": "Rookie Cosigners Club Reserve",
+   "set": "Rookie Cosigners",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 34743,
+    "fat_pack": 361362,
+    "value_box": 190540,
+    "mega": 156050,
+    "dsg_mega": 135873
+   }
+  },
+  {
+   "label": "Rookie Cosigners Gold Rainbow Foilboard",
+   "set": "Rookie Cosigners",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 476472,
+    "fat_pack": 4955825,
+    "value_box": 2613116,
+    "mega": 2140108,
+    "dsg_mega": 1863397
+   }
+  },
+  {
+   "label": "Rookie Cosigners Red",
+   "set": "Rookie Cosigners",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 70964,
+    "fat_pack": 738102,
+    "value_box": 389188,
+    "mega": 318740,
+    "dsg_mega": 277527
+   }
+  },
+  {
+   "label": "Stadium Credentials",
+   "set": "Stadium Credentials",
+   "parallel": "",
+   "odds": {
+    "hobby": 14,
+    "fat_pack": 7,
+    "value_box": 20,
+    "mega": 14,
+    "dsg_mega": 12
+   }
+  },
+  {
+   "label": "Stadium Credentials Blue",
+   "set": "Stadium Credentials",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 2160,
+    "fat_pack": 1078,
+    "value_box": 3234,
+    "mega": 2156,
+    "dsg_mega": 1976
+   }
+  },
+  {
+   "label": "Stadium Credentials Green",
+   "set": "Stadium Credentials",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3273,
+    "fat_pack": 1633,
+    "value_box": 4899,
+    "mega": 3266,
+    "dsg_mega": 2994
+   }
+  },
+  {
+   "label": "Stadium Credentials Purple",
+   "set": "Stadium Credentials",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 4323,
+    "fat_pack": 2157,
+    "value_box": 6470,
+    "mega": 4314,
+    "dsg_mega": 3954
+   }
+  },
+  {
+   "label": "Stadium Credentials Gold",
+   "set": "Stadium Credentials",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2844,
+    "fat_pack": 6023,
+    "value_box": 11119,
+    "mega": 9265,
+    "dsg_mega": 10192
+   }
+  },
+  {
+   "label": "Stadium Credentials Orange",
+   "set": "Stadium Credentials",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 12987,
+    "fat_pack": 6479,
+    "value_box": 19438,
+    "mega": 12959,
+    "dsg_mega": 11879
+   }
+  },
+  {
+   "label": "Stadium Credentials Black",
+   "set": "Stadium Credentials",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 32670,
+    "fat_pack": 16300,
+    "value_box": 48901,
+    "mega": 32600,
+    "dsg_mega": 29884
+   }
+  },
+  {
+   "label": "Stadium Credentials Red",
+   "set": "Stadium Credentials",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 65568,
+    "fat_pack": 32714,
+    "value_box": 98143,
+    "mega": 65429,
+    "dsg_mega": 59976
+   }
+  },
+  {
+   "label": "Stadium Credentials Club Reserve",
+   "set": "Stadium Credentials",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 32670,
+    "fat_pack": 16300,
+    "value_box": 48901,
+    "mega": 32600,
+    "dsg_mega": 29884
+   }
+  },
+  {
+   "label": "Stadium Credentials Gold Rainbow Foilboard",
+   "set": "Stadium Credentials",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 360626,
+    "fat_pack": 179929,
+    "value_box": 539787,
+    "mega": 359858,
+    "dsg_mega": 329870
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 13131,
+    "fat_pack": 136578,
+    "value_box": 72015,
+    "mega": 58979,
+    "dsg_mega": 51353
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Blue",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 22845,
+    "fat_pack": 237608,
+    "value_box": 125286,
+    "mega": 102608,
+    "dsg_mega": 89341
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Green",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 35108,
+    "fat_pack": 365166,
+    "value_box": 192545,
+    "mega": 157692,
+    "dsg_mega": 137303
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Purple",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 46976,
+    "fat_pack": 488603,
+    "value_box": 257631,
+    "mega": 210997,
+    "dsg_mega": 183715
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Gold",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 22845,
+    "fat_pack": 237608,
+    "value_box": 125286,
+    "mega": 102608,
+    "dsg_mega": 89341
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Orange",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 19505,
+    "fat_pack": 202870,
+    "value_box": 106970,
+    "mega": 87607,
+    "dsg_mega": 76279
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Black",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 20462,
+    "fat_pack": 212827,
+    "value_box": 112220,
+    "mega": 91906,
+    "dsg_mega": 80023
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Red",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 40184,
+    "fat_pack": 417961,
+    "value_box": 220383,
+    "mega": 180491,
+    "dsg_mega": 157154
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Club Reserve",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 20462,
+    "fat_pack": 212827,
+    "value_box": 112220,
+    "mega": 91906,
+    "dsg_mega": 80023
+   }
+  },
+  {
+   "label": "Stadium Credentials Autographs Gold Rainbow Foilboard",
+   "set": "Stadium Credentials Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 277942,
+    "fat_pack": 2890898,
+    "value_box": 1524318,
+    "mega": 1248397,
+    "dsg_mega": 1086982
+   }
+  },
+  {
+   "label": "Stadium Intros",
+   "set": "Stadium Intros",
+   "parallel": "",
+   "odds": {
+    "hobby": 12,
+    "fat_pack": 6,
+    "value_box": 18,
+    "mega": 12,
+    "dsg_mega": 11
+   }
+  },
+  {
+   "label": "Stadium Intros Blue",
+   "set": "Stadium Intros",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1852,
+    "fat_pack": 924,
+    "value_box": 2771,
+    "mega": 1848,
+    "dsg_mega": 1694
+   }
+  },
+  {
+   "label": "Stadium Intros Green",
+   "set": "Stadium Intros",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2806,
+    "fat_pack": 1400,
+    "value_box": 4199,
+    "mega": 2800,
+    "dsg_mega": 2566
+   }
+  },
+  {
+   "label": "Stadium Intros Purple",
+   "set": "Stadium Intros",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 3705,
+    "fat_pack": 1848,
+    "value_box": 5545,
+    "mega": 3697,
+    "dsg_mega": 3389
+   }
+  },
+  {
+   "label": "Stadium Intros Gold",
+   "set": "Stadium Intros",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2436,
+    "fat_pack": 5159,
+    "value_box": 9524,
+    "mega": 7936,
+    "dsg_mega": 8730
+   }
+  },
+  {
+   "label": "Stadium Intros Orange",
+   "set": "Stadium Intros",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 11122,
+    "fat_pack": 5549,
+    "value_box": 16648,
+    "mega": 11099,
+    "dsg_mega": 10174
+   }
+  },
+  {
+   "label": "Stadium Intros Black",
+   "set": "Stadium Intros",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 27906,
+    "fat_pack": 13923,
+    "value_box": 41769,
+    "mega": 27846,
+    "dsg_mega": 25526
+   }
+  },
+  {
+   "label": "Stadium Intros Red",
+   "set": "Stadium Intros",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 55811,
+    "fat_pack": 27846,
+    "value_box": 83538,
+    "mega": 55692,
+    "dsg_mega": 51051
+   }
+  },
+  {
+   "label": "Stadium Intros Club Reserve",
+   "set": "Stadium Intros",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 27906,
+    "fat_pack": 13923,
+    "value_box": 41769,
+    "mega": 27846,
+    "dsg_mega": 25526
+   }
+  },
+  {
+   "label": "Stadium Intros Gold Rainbow Foilboard",
+   "set": "Stadium Intros",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 302460,
+    "fat_pack": 150908,
+    "value_box": 452724,
+    "mega": 301816,
+    "dsg_mega": 276665
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs",
+   "set": "Stadium Intros Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 31465,
+    "fat_pack": 327271,
+    "value_box": 172564,
+    "mega": 141328,
+    "dsg_mega": 123055
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs Gold",
+   "set": "Stadium Intros Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 11345,
+    "fat_pack": 117996,
+    "value_box": 62217,
+    "mega": 50955,
+    "dsg_mega": 44367
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs Orange",
+   "set": "Stadium Intros Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 8465,
+    "fat_pack": 88048,
+    "value_box": 46426,
+    "mega": 38022,
+    "dsg_mega": 33106
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs Black",
+   "set": "Stadium Intros Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 21380,
+    "fat_pack": 222377,
+    "value_box": 117255,
+    "mega": 96031,
+    "dsg_mega": 83614
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs Red",
+   "set": "Stadium Intros Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 43886,
+    "fat_pack": 456458,
+    "value_box": 240682,
+    "mega": 197115,
+    "dsg_mega": 171629
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs Club Reserve",
+   "set": "Stadium Intros Autographs",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 21380,
+    "fat_pack": 222377,
+    "value_box": 117255,
+    "mega": 96031,
+    "dsg_mega": 83614
+   }
+  },
+  {
+   "label": "Stadium Intros Autographs Gold Rainbow Foilboard",
+   "set": "Stadium Intros Autographs",
+   "parallel": "Gold Rainbow Foilboard",
+   "odds": {
+    "hobby": 256562,
+    "fat_pack": 2668521,
+    "value_box": 1407063,
+    "mega": 1152366,
+    "dsg_mega": 1003368
+   }
+  }
+ ]
+}

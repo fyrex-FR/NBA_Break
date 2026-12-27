@@ -1,0 +1,611 @@
+{
+ "version": 1,
+ "sport": "marvel",
+ "checklist_id": "2026-topps-vault-marvel-checklist",
+ "product_label": "2026 Topps Vault Marvel",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 1
+  }
+ ],
+ "rows": [
+  {
+   "label": "Marvel Diamonds Base",
+   "set": "Marvel Diamonds",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 2
+   }
+  },
+  {
+   "label": "Marvel Diamonds Black Parallel",
+   "set": "Marvel Diamonds",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Marvel Diamonds Red Parallel",
+   "set": "Marvel Diamonds",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Marvel Diamonds Gold Parallel",
+   "set": "Marvel Diamonds",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 92
+   }
+  },
+  {
+   "label": "True Greatness Black Parallel",
+   "set": "True Greatness",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 26
+   }
+  },
+  {
+   "label": "True Greatness Red Parallel",
+   "set": "True Greatness",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 53
+   }
+  },
+  {
+   "label": "True Greatness Gold Parallel",
+   "set": "True Greatness",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 257
+   }
+  },
+  {
+   "label": "Marvel Autograph Relics Base",
+   "set": "Vault Autograph Relics",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Marvel Autograph Relics Black Parallel",
+   "set": "Vault Autograph Relics",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 91
+   }
+  },
+  {
+   "label": "Marvel Autograph Relics Red Parallel",
+   "set": "Vault Autograph Relics",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 163
+   }
+  },
+  {
+   "label": "Marvel Autograph Relics Gold Parallel",
+   "set": "Vault Autograph Relics",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 795
+   }
+  },
+  {
+   "label": "Marvel Dual Autograph Relics Base",
+   "set": "Vault Duos Autograph Relics",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 163
+   }
+  },
+  {
+   "label": "Marvel Dual Autograph Relics Black Parallel",
+   "set": "Vault Duos Autograph Relics",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 398
+   }
+  },
+  {
+   "label": "Marvel Dual Autograph Relics Red Parallel",
+   "set": "Vault Duos Autograph Relics",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 530
+   }
+  },
+  {
+   "label": "Marvel Dual Autograph Relics Gold Parallel",
+   "set": "Vault Duos Autograph Relics",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 2649
+   }
+  },
+  {
+   "label": "Marvel Triple Autograph Relics Red Parallel",
+   "set": "Vault Triples Autograph Relics",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 1589
+   }
+  },
+  {
+   "label": "Marvel Triple Autograph Relics Gold Parallel",
+   "set": "Vault Triples Autograph Relics",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 7945
+   }
+  },
+  {
+   "label": "Vault Relics Base",
+   "set": "Vault Relics",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Vault Relics Black Parallel",
+   "set": "Vault Relics",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 50
+   }
+  },
+  {
+   "label": "Vault Relics Red Parallel",
+   "set": "Vault Relics",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 99
+   }
+  },
+  {
+   "label": "Vault Relics Gold Parallel",
+   "set": "Vault Relics",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 497
+   }
+  },
+  {
+   "label": "Golden Sketches",
+   "set": "Golden Sketches",
+   "parallel": "",
+   "odds": {
+    "hobby": 35
+   }
+  },
+  {
+   "label": "Premiere Sketches",
+   "set": "Premiere Sketches",
+   "parallel": "",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "The Vault Autograph Relic Book",
+   "set": "The Vault",
+   "parallel": "Autograph Relic Book",
+   "odds": {
+    "hobby": 2649
+   }
+  },
+  {
+   "label": "Marvel Duos Autographs Base",
+   "set": "Duos Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 22
+   }
+  },
+  {
+   "label": "Marvel Duos Autographs Black Parallel",
+   "set": "Duos Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 55
+   }
+  },
+  {
+   "label": "Marvel Duos Autographs Red Parallel",
+   "set": "Duos Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 109
+   }
+  },
+  {
+   "label": "Marvel Duos Autographs Gold Parallel",
+   "set": "Duos Autographs",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 530
+   }
+  },
+  {
+   "label": "Marvel Triples Autographs Base",
+   "set": "Triple Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 47
+   }
+  },
+  {
+   "label": "Marvel Triples Autographs Black Parallel",
+   "set": "Triple Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 116
+   }
+  },
+  {
+   "label": "Marvel Triples Autographs Red Parallel",
+   "set": "Triple Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 234
+   }
+  },
+  {
+   "label": "Marvel Triples Autographs Gold Parallel",
+   "set": "Triple Autographs",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 1135
+   }
+  },
+  {
+   "label": "Laced In Gold Base",
+   "set": "Laced in Gold",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 29
+   }
+  },
+  {
+   "label": "Laced In Gold Black Parallel",
+   "set": "Laced in Gold",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 71
+   }
+  },
+  {
+   "label": "Laced In Gold Red Parallel",
+   "set": "Laced in Gold",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 145
+   }
+  },
+  {
+   "label": "Laced In Gold Gold Parallel",
+   "set": "Laced in Gold",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 663
+   }
+  },
+  {
+   "label": "Asgard Literature Base",
+   "set": "Asgard Literature",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 163
+   }
+  },
+  {
+   "label": "Asgard Literature Black Parallel",
+   "set": "Asgard Literature",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 398
+   }
+  },
+  {
+   "label": "Asgard Literature Red Parallel",
+   "set": "Asgard Literature",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 795
+   }
+  },
+  {
+   "label": "Asgard Literature Gold Parallel",
+   "set": "Asgard Literature",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 3973
+   }
+  },
+  {
+   "label": "From the Set Black Parallel",
+   "set": "From the Set",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 84
+   }
+  },
+  {
+   "label": "From the Set Red Parallel",
+   "set": "From the Set",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 166
+   }
+  },
+  {
+   "label": "From the Set Gold Parallel",
+   "set": "From the Set",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 795
+   }
+  },
+  {
+   "label": "From the Set Autographs Base",
+   "set": "From the Set Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 17
+   }
+  },
+  {
+   "label": "From the Set Autographs Black Parallel",
+   "set": "From the Set Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 55
+   }
+  },
+  {
+   "label": "From the Set Autographs Red Parallel",
+   "set": "From the Set Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 109
+   }
+  },
+  {
+   "label": "From the Set Autographs Gold Parallel",
+   "set": "From the Set Autographs",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 530
+   }
+  },
+  {
+   "label": "Vault Armory Black Parallel",
+   "set": "Vault Armory",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 419
+   }
+  },
+  {
+   "label": "Vault Armory Red Parallel",
+   "set": "Vault Armory",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 332
+   }
+  },
+  {
+   "label": "Vault Armory Gold Parallel",
+   "set": "Vault Armory",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 1325
+   }
+  },
+  {
+   "label": "Vault Armory Autographs Black Parallel",
+   "set": "Vault Armory Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 274
+   }
+  },
+  {
+   "label": "Vault Armory Autographs Red Parallel",
+   "set": "Vault Armory Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 398
+   }
+  },
+  {
+   "label": "Vault Armory Autographs Gold Parallel",
+   "set": "Vault Armory Autographs",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 1987
+   }
+  },
+  {
+   "label": "Vault Originals Black Parallel",
+   "set": "Vault Originals",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 42
+   }
+  },
+  {
+   "label": "Vault Originals Red Parallel",
+   "set": "Vault Originals",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 84
+   }
+  },
+  {
+   "label": "Vault Originals Gold Parallel",
+   "set": "Vault Originals",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 419
+   }
+  },
+  {
+   "label": "Over-Sized Premiere Sketches Base",
+   "set": "Oversized Premiere Sketches",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Ink-616 Autographs Base",
+   "set": "Ink 616",
+   "parallel": "Autographs Base",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Ink-616 Autographs Black Parallel",
+   "set": "Ink 616",
+   "parallel": "Autographs Black Parallel",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Ink-616 Autographs Red Parallel",
+   "set": "Ink 616",
+   "parallel": "Autographs Red Parallel",
+   "odds": {
+    "hobby": 60
+   }
+  },
+  {
+   "label": "Ink-616 Autographs Gold Parallel",
+   "set": "Ink 616",
+   "parallel": "Autographs Gold Parallel",
+   "odds": {
+    "hobby": 306
+   }
+  },
+  {
+   "label": "Marvel Diamonds Autograph Edition Base",
+   "set": "Marvel Diamonds Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Marvel Diamonds Autograph Edition Black Parallel",
+   "set": "Marvel Diamonds Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 32
+   }
+  },
+  {
+   "label": "Marvel Diamonds Autograph Edition Red Parallel",
+   "set": "Marvel Diamonds Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 63
+   }
+  },
+  {
+   "label": "Marvel Diamonds Autograph Edition Gold Parallel",
+   "set": "Marvel Diamonds Autographs",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 318
+   }
+  },
+  {
+   "label": "True Greatness Autograph Edition Base",
+   "set": "True Greatness Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 56
+   }
+  },
+  {
+   "label": "True Greatness Autograph Edition Black Parallel",
+   "set": "True Greatness Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 140
+   }
+  },
+  {
+   "label": "True Greatness Autograph Edition Red Parallel",
+   "set": "True Greatness Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 284
+   }
+  },
+  {
+   "label": "True Greatness Autograph Edition Gold Parallel",
+   "set": "True Greatness Autographs",
+   "parallel": "Gold Parallel",
+   "odds": {
+    "hobby": 1325
+   }
+  },
+  {
+   "label": "Immortal Autographs",
+   "set": "Immortal Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Immortal Autographs Rose Gold Parallel",
+   "set": "Immortal Autographs",
+   "parallel": "Rose Gold Parallel",
+   "odds": {
+    "hobby": 15
+   }
+  },
+  {
+   "label": "Immortal Autographs Black Parallel",
+   "set": "Immortal Autographs",
+   "parallel": "Black Parallel",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Immortal Autographs Red Parallel",
+   "set": "Immortal Autographs",
+   "parallel": "Red Parallel",
+   "odds": {
+    "hobby": 60
+   }
+  },
+  {
+   "label": "Immortal Autographs Superfractor",
+   "set": "Immortal Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 306
+   }
+  }
+ ]
+}

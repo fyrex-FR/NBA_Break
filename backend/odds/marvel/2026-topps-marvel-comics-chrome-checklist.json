@@ -1,0 +1,2325 @@
+{
+ "version": 1,
+ "sport": "marvel",
+ "checklist_id": "2026-topps-marvel-comics-chrome-checklist",
+ "product_label": "2026 Topps Chrome Marvel Comics",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 12
+  },
+  {
+   "key": "value_cee",
+   "label": "Value CEE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 8
+  },
+  {
+   "key": "value_ea",
+   "label": "Value EA",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 8
+  },
+  {
+   "key": "value_se",
+   "label": "Value SE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 8
+  },
+  {
+   "key": "mega_se",
+   "label": "Mega SE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 8
+  },
+  {
+   "key": "mega_ea",
+   "label": "Mega EA",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 8
+  },
+  {
+   "key": "mega_cee",
+   "label": "Mega CEE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base - Characters",
+   "set": "Base",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "value_cee": 1,
+    "value_ea": 1,
+    "value_se": 1,
+    "mega_se": 1,
+    "mega_ea": 1,
+    "mega_cee": 1
+   }
+  },
+  {
+   "label": "Base - Characters Refractor",
+   "set": "Base",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 2,
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4,
+    "mega_se": 4,
+    "mega_ea": 4,
+    "mega_cee": 4
+   }
+  },
+  {
+   "label": "Base - Characters Spider-Web Refractor",
+   "set": "Base",
+   "parallel": "Spider-Web Refractor",
+   "odds": {
+    "hobby": 19,
+    "value_cee": 107,
+    "value_ea": 107,
+    "value_se": 107,
+    "mega_se": 67,
+    "mega_ea": 67,
+    "mega_cee": 67
+   }
+  },
+  {
+   "label": "Base - Characters Pink Refractor",
+   "set": "Base",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 30,
+    "value_cee": 170,
+    "value_ea": 170,
+    "value_se": 170,
+    "mega_se": 107,
+    "mega_ea": 107,
+    "mega_cee": 107
+   }
+  },
+  {
+   "label": "Base - Characters Aqua Refractor",
+   "set": "Base",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 38,
+    "value_cee": 215,
+    "value_ea": 215,
+    "value_se": 215,
+    "mega_se": 134,
+    "mega_ea": 134,
+    "mega_cee": 134
+   }
+  },
+  {
+   "label": "Base - Characters Blue Refractor",
+   "set": "Base",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 50,
+    "value_cee": 283,
+    "value_ea": 283,
+    "value_se": 283,
+    "mega_se": 177,
+    "mega_ea": 177,
+    "mega_cee": 177
+   }
+  },
+  {
+   "label": "Base - Characters Hulk Green Lazer Refractor",
+   "set": "Base",
+   "parallel": "Hulk Green Lazer Refractor",
+   "odds": {
+    "hobby": 75,
+    "value_cee": 429,
+    "value_ea": 429,
+    "value_se": 429,
+    "mega_se": 268,
+    "mega_ea": 268,
+    "mega_cee": 268
+   }
+  },
+  {
+   "label": "Base - Characters Dazzler's Silver Rhythm Refractor",
+   "set": "Base",
+   "parallel": "Dazzler's Silver Rhythm Refractor",
+   "odds": {
+    "hobby": 93,
+    "value_cee": 531,
+    "value_ea": 531,
+    "value_se": 531,
+    "mega_se": 331,
+    "mega_ea": 331,
+    "mega_cee": 331
+   }
+  },
+  {
+   "label": "Base - Characters Purple Shimmer Refractor",
+   "set": "Base",
+   "parallel": "Purple Shimmer Refractor",
+   "odds": {
+    "hobby": 99,
+    "value_cee": 566,
+    "value_ea": 566,
+    "value_se": 566,
+    "mega_se": 354,
+    "mega_ea": 354,
+    "mega_cee": 354
+   }
+  },
+  {
+   "label": "Base - Characters Spider-Web Red/Blue Refractor",
+   "set": "Base",
+   "parallel": "Spider-Web Red/Blue Refractor",
+   "odds": {
+    "hobby": 119,
+    "value_cee": 684,
+    "value_ea": 684,
+    "value_se": 684,
+    "mega_se": 428,
+    "mega_ea": 428,
+    "mega_cee": 428
+   }
+  },
+  {
+   "label": "Base - Characters Marvel Logofractor",
+   "set": "Base",
+   "parallel": "Marvel Logofractor",
+   "odds": {
+    "hobby": 57
+   }
+  },
+  {
+   "label": "Base - Characters Gold Refractor",
+   "set": "Base",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 148,
+    "value_cee": 849,
+    "value_ea": 849,
+    "value_se": 849,
+    "mega_se": 530,
+    "mega_ea": 530,
+    "mega_cee": 530
+   }
+  },
+  {
+   "label": "Base - Characters Gold Wave Refractor",
+   "set": "Base",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "hobby": 148,
+    "value_cee": 849,
+    "value_ea": 849,
+    "value_se": 849,
+    "mega_se": 530,
+    "mega_ea": 530,
+    "mega_cee": 530
+   }
+  },
+  {
+   "label": "Base - Characters Captain America's Star Refractor",
+   "set": "Base",
+   "parallel": "Captain America's Star Refractor",
+   "odds": {
+    "hobby": 180,
+    "value_cee": 1035,
+    "value_ea": 1035,
+    "value_se": 1035,
+    "mega_se": 646,
+    "mega_ea": 646,
+    "mega_cee": 646
+   }
+  },
+  {
+   "label": "Base - Characters Human Torch Refractor",
+   "set": "Base",
+   "parallel": "Human Torch Refractor",
+   "odds": {
+    "hobby": 190,
+    "value_cee": 1088,
+    "value_ea": 1088,
+    "value_se": 1088,
+    "mega_se": 679,
+    "mega_ea": 679,
+    "mega_cee": 679
+   }
+  },
+  {
+   "label": "Base - Characters Orange Refractor",
+   "set": "Base",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 295,
+    "value_cee": 1696,
+    "value_ea": 1696,
+    "value_se": 1696,
+    "mega_se": 1060,
+    "mega_ea": 1060,
+    "mega_cee": 1060
+   }
+  },
+  {
+   "label": "Base - Characters Orange Wave Refractor",
+   "set": "Base",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 295,
+    "value_cee": 1696,
+    "value_ea": 1696,
+    "value_se": 1696,
+    "mega_se": 1060,
+    "mega_ea": 1060,
+    "mega_cee": 1060
+   }
+  },
+  {
+   "label": "Base - Characters Black Refractor",
+   "set": "Base",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 738,
+    "value_cee": 4240,
+    "value_ea": 4240,
+    "value_se": 4240,
+    "mega_se": 2647,
+    "mega_ea": 2647,
+    "mega_cee": 2647
+   }
+  },
+  {
+   "label": "Base - Characters Black Wave Refractor",
+   "set": "Base",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 738,
+    "value_cee": 4240,
+    "value_ea": 4240,
+    "value_se": 4240,
+    "mega_se": 2647,
+    "mega_ea": 2647,
+    "mega_cee": 2647
+   }
+  },
+  {
+   "label": "Base - Characters Red Refractor",
+   "set": "Base",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "Base - Characters Red Wave Refractor",
+   "set": "Base",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "Base - Characters Superfractor",
+   "set": "Base",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Lightning Refractor",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Green Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Green Lightning Refractor",
+   "odds": {
+    "hobby": 35
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Purple Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Purple Lightning Refractor",
+   "odds": {
+    "hobby": 47
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Gold Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Gold Lightning Refractor",
+   "odds": {
+    "hobby": 70
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Orange Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Orange Lightning Refractor",
+   "odds": {
+    "hobby": 139
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Black Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Black Lightning Refractor",
+   "odds": {
+    "hobby": 347
+   }
+  },
+  {
+   "label": "Base - Characters Storm's Red Lightning Refractor",
+   "set": "Base",
+   "parallel": "Storm's Red Lightning Refractor",
+   "odds": {
+    "hobby": 694
+   }
+  },
+  {
+   "label": "Base - Characters RayWave Refractor",
+   "set": "Base",
+   "parallel": "RayWave Refractor",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Base - Characters Green RayWave Refractor",
+   "set": "Base",
+   "parallel": "Green RayWave Refractor",
+   "odds": {
+    "value_cee": 155,
+    "value_ea": 155,
+    "value_se": 155
+   }
+  },
+  {
+   "label": "Base - Characters Purple RayWave Refractor",
+   "set": "Base",
+   "parallel": "Purple RayWave Refractor",
+   "odds": {
+    "value_cee": 204,
+    "value_ea": 204,
+    "value_se": 204
+   }
+  },
+  {
+   "label": "Base - Characters Gold RayWave Refractor",
+   "set": "Base",
+   "parallel": "Gold RayWave Refractor",
+   "odds": {
+    "value_cee": 306,
+    "value_ea": 306,
+    "value_se": 306
+   }
+  },
+  {
+   "label": "Base - Characters Orange RayWave Refractor",
+   "set": "Base",
+   "parallel": "Orange RayWave Refractor",
+   "odds": {
+    "value_cee": 611,
+    "value_ea": 611,
+    "value_se": 611
+   }
+  },
+  {
+   "label": "Base - Characters Black RayWave Refractor",
+   "set": "Base",
+   "parallel": "Black RayWave Refractor",
+   "odds": {
+    "value_cee": 1527,
+    "value_ea": 1527,
+    "value_se": 1527
+   }
+  },
+  {
+   "label": "Base - Characters Red RayWave Refractor",
+   "set": "Base",
+   "parallel": "Red RayWave Refractor",
+   "odds": {
+    "value_cee": 3055,
+    "value_ea": 3055,
+    "value_se": 3055
+   }
+  },
+  {
+   "label": "Base - Characters X-Fractor",
+   "set": "Base",
+   "parallel": "X-Fractor",
+   "odds": {
+    "mega_se": 4,
+    "mega_ea": 4,
+    "mega_cee": 4
+   }
+  },
+  {
+   "label": "Base - Characters Green X-Fractor",
+   "set": "Base",
+   "parallel": "Green X-Fractor",
+   "odds": {
+    "mega_se": 46,
+    "mega_ea": 46,
+    "mega_cee": 46
+   }
+  },
+  {
+   "label": "Base - Characters Purple X-Fractor",
+   "set": "Base",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "mega_se": 61,
+    "mega_ea": 61,
+    "mega_cee": 61
+   }
+  },
+  {
+   "label": "Base - Characters Gold X-Fractor",
+   "set": "Base",
+   "parallel": "Gold X-Fractor",
+   "odds": {
+    "mega_se": 91,
+    "mega_ea": 91,
+    "mega_cee": 91
+   }
+  },
+  {
+   "label": "Base - Characters Orange X-Fractor",
+   "set": "Base",
+   "parallel": "Orange X-Fractor",
+   "odds": {
+    "mega_se": 181,
+    "mega_ea": 181,
+    "mega_cee": 181
+   }
+  },
+  {
+   "label": "Base - Characters Black X-Fractor",
+   "set": "Base",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "mega_se": 451,
+    "mega_ea": 451,
+    "mega_cee": 451
+   }
+  },
+  {
+   "label": "Base - Characters Red X-Fractor",
+   "set": "Base",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "mega_se": 901,
+    "mega_ea": 901,
+    "mega_cee": 901
+   }
+  },
+  {
+   "label": "Base Clawed Chrome - Characters",
+   "set": "Base Clawed Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 174
+   }
+  },
+  {
+   "label": "Base Clawed Chrome - Characters Black Wolverine Adamantium",
+   "set": "Base Clawed Chrome Variation",
+   "parallel": "Black Wolverine Adamantium",
+   "odds": {
+    "hobby": 347
+   }
+  },
+  {
+   "label": "Base Clawed Chrome - Characters Red Wolverine Adamantium",
+   "set": "Base Clawed Chrome Variation",
+   "parallel": "Red Wolverine Adamantium",
+   "odds": {
+    "hobby": 694
+   }
+  },
+  {
+   "label": "Base Clawed Chrome - Characters Superfractor",
+   "set": "Base Clawed Chrome Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 3467
+   }
+  },
+  {
+   "label": "Fanfare",
+   "set": "Fanfare",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "value_cee": 32,
+    "value_ea": 32,
+    "value_se": 32,
+    "mega_se": 8,
+    "mega_ea": 8,
+    "mega_cee": 8
+   }
+  },
+  {
+   "label": "Fanfare Green Speckle Refractor",
+   "set": "Fanfare",
+   "parallel": "Green Speckle Refractor",
+   "odds": {
+    "hobby": 298,
+    "value_cee": 1714,
+    "value_ea": 1714,
+    "value_se": 1714,
+    "mega_se": 1070,
+    "mega_ea": 1070,
+    "mega_cee": 1070
+   }
+  },
+  {
+   "label": "Fanfare Purple Speckle Refractor",
+   "set": "Fanfare",
+   "parallel": "Purple Speckle Refractor",
+   "odds": {
+    "hobby": 394,
+    "value_cee": 2262,
+    "value_ea": 2262,
+    "value_se": 2262,
+    "mega_se": 1413,
+    "mega_ea": 1413,
+    "mega_cee": 1413
+   }
+  },
+  {
+   "label": "Fanfare Gold Speckle Refractor",
+   "set": "Fanfare",
+   "parallel": "Gold Speckle Refractor",
+   "odds": {
+    "hobby": 591,
+    "value_cee": 3393,
+    "value_ea": 3393,
+    "value_se": 3393,
+    "mega_se": 2119,
+    "mega_ea": 2119,
+    "mega_cee": 2119
+   }
+  },
+  {
+   "label": "Fanfare Orange Wave Refractor",
+   "set": "Fanfare",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 1181,
+    "value_cee": 6784,
+    "value_ea": 6784,
+    "value_se": 6784,
+    "mega_se": 4237,
+    "mega_ea": 4237,
+    "mega_cee": 4237
+   }
+  },
+  {
+   "label": "Fanfare Black Wave Refractor",
+   "set": "Fanfare",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "Fanfare Red Wave Refractor",
+   "set": "Fanfare",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 5911,
+    "value_cee": 33920,
+    "value_ea": 33920,
+    "value_se": 33920,
+    "mega_se": 20976,
+    "mega_ea": 20976,
+    "mega_cee": 20976
+   }
+  },
+  {
+   "label": "Fanfare Superfractor",
+   "set": "Fanfare",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 172,
+    "value_ea": 172,
+    "value_se": 172,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Future Stars",
+   "set": "Future Stars",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "value_cee": 32,
+    "value_ea": 32,
+    "value_se": 32,
+    "mega_se": 8,
+    "mega_ea": 8,
+    "mega_cee": 8
+   }
+  },
+  {
+   "label": "Future Stars Gold Refractor",
+   "set": "Future Stars",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "Future Stars Orange Refractor",
+   "set": "Future Stars",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "Future Stars Black Refractor",
+   "set": "Future Stars",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "Future Stars Red Refractor",
+   "set": "Future Stars",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Future Stars Superfractor",
+   "set": "Future Stars",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "Marvel Icons",
+   "set": "Marvel Icons",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "value_cee": 32,
+    "value_ea": 32,
+    "value_se": 32,
+    "mega_se": 8,
+    "mega_ea": 8,
+    "mega_cee": 8
+   }
+  },
+  {
+   "label": "Marvel Icons Gold Refractor",
+   "set": "Marvel Icons",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "Marvel Icons Orange Refractor",
+   "set": "Marvel Icons",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "Marvel Icons Black Refractor",
+   "set": "Marvel Icons",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "Marvel Icons Red Refractor",
+   "set": "Marvel Icons",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Marvel Icons Superfractor",
+   "set": "Marvel Icons",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "Meanwhile…",
+   "set": "Meanwhile",
+   "parallel": "…",
+   "odds": {
+    "hobby": 6,
+    "value_cee": 32,
+    "value_ea": 32,
+    "value_se": 32,
+    "mega_se": 8,
+    "mega_ea": 8,
+    "mega_cee": 8
+   }
+  },
+  {
+   "label": "Meanwhile… Gold Refractor",
+   "set": "Meanwhile",
+   "parallel": "… Gold Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "Meanwhile… Orange Refractor",
+   "set": "Meanwhile",
+   "parallel": "… Orange Refractor",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "Meanwhile… Black Refractor",
+   "set": "Meanwhile",
+   "parallel": "… Black Refractor",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "Meanwhile… Red Refractor",
+   "set": "Meanwhile",
+   "parallel": "… Red Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Meanwhile… Superfractor",
+   "set": "Meanwhile",
+   "parallel": "… Superfractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "One World Under Doom",
+   "set": "One World Under Doom",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "value_cee": 32,
+    "value_ea": 32,
+    "value_se": 32,
+    "mega_se": 8,
+    "mega_ea": 8,
+    "mega_cee": 8
+   }
+  },
+  {
+   "label": "One World Under Doom Gold Refractor",
+   "set": "One World Under Doom",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "One World Under Doom Orange Refractor",
+   "set": "One World Under Doom",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "One World Under Doom Black Refractor",
+   "set": "One World Under Doom",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "One World Under Doom Red Refractor",
+   "set": "One World Under Doom",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "One World Under Doom Superfractor",
+   "set": "One World Under Doom",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "The Beyond",
+   "set": "The Beyond",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "value_cee": 32,
+    "value_ea": 32,
+    "value_se": 32,
+    "mega_se": 8,
+    "mega_ea": 8,
+    "mega_cee": 8
+   }
+  },
+  {
+   "label": "The Beyond Gold Refractor",
+   "set": "The Beyond",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1475,
+    "value_cee": 8480,
+    "value_ea": 8480,
+    "value_se": 8480,
+    "mega_se": 5309,
+    "mega_ea": 5309,
+    "mega_cee": 5309
+   }
+  },
+  {
+   "label": "The Beyond Orange Refractor",
+   "set": "The Beyond",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "The Beyond Black Refractor",
+   "set": "The Beyond",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "The Beyond Red Refractor",
+   "set": "The Beyond",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "The Beyond Superfractor",
+   "set": "The Beyond",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "60 Years of Black Panther",
+   "set": "60 Years of Black Panther",
+   "parallel": "",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "60 Years of Black Panther Gold Wave Refractor",
+   "set": "60 Years of Black Panther",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "hobby": 1388
+   }
+  },
+  {
+   "label": "60 Years of Black Panther Orange Wave Refractor",
+   "set": "60 Years of Black Panther",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 2770
+   }
+  },
+  {
+   "label": "60 Years of Black Panther Black Wave Refractor",
+   "set": "60 Years of Black Panther",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 6969
+   }
+  },
+  {
+   "label": "60 Years of Black Panther Red Wave Refractor",
+   "set": "60 Years of Black Panther",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 13792
+   }
+  },
+  {
+   "label": "60 Years of Black Panther Superfractor",
+   "set": "60 Years of Black Panther",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66202
+   }
+  },
+  {
+   "label": "65 Fantastic Years",
+   "set": "65 Fantastic Years",
+   "parallel": "",
+   "odds": {
+    "value_cee": 8,
+    "value_ea": 8,
+    "value_se": 8
+   }
+  },
+  {
+   "label": "65 Fantastic Years Gold Wave Refractor",
+   "set": "65 Fantastic Years",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "value_cee": 6116,
+    "value_ea": 6116,
+    "value_se": 6116
+   }
+  },
+  {
+   "label": "65 Fantastic Years Orange Wave Refractor",
+   "set": "65 Fantastic Years",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "value_cee": 12206,
+    "value_ea": 12206,
+    "value_se": 12206
+   }
+  },
+  {
+   "label": "65 Fantastic Years Black Wave Refractor",
+   "set": "65 Fantastic Years",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "value_cee": 30707,
+    "value_ea": 30707,
+    "value_se": 30707
+   }
+  },
+  {
+   "label": "65 Fantastic Years Red Wave Refractor",
+   "set": "65 Fantastic Years",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "value_cee": 60774,
+    "value_ea": 60774,
+    "value_se": 60774
+   }
+  },
+  {
+   "label": "65 Fantastic Years Superfractor",
+   "set": "65 Fantastic Years",
+   "parallel": "Superfractor",
+   "odds": {
+    "value_cee": 291712,
+    "value_ea": 291712,
+    "value_se": 291712
+   }
+  },
+  {
+   "label": "X-Force 35th Anniversary",
+   "set": "X-Force 35th Anniversary",
+   "parallel": "",
+   "odds": {
+    "mega_se": 4,
+    "mega_ea": 4,
+    "mega_cee": 4
+   }
+  },
+  {
+   "label": "X-Force 35th Anniversary Gold Wave Refractor",
+   "set": "X-Force 35th Anniversary",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "mega_se": 1803,
+    "mega_ea": 1803,
+    "mega_cee": 1803
+   }
+  },
+  {
+   "label": "X-Force 35th Anniversary Orange Wave Refractor",
+   "set": "X-Force 35th Anniversary",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "mega_se": 3599,
+    "mega_ea": 3599,
+    "mega_cee": 3599
+   }
+  },
+  {
+   "label": "X-Force 35th Anniversary Black Wave Refractor",
+   "set": "X-Force 35th Anniversary",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "mega_se": 9053,
+    "mega_ea": 9053,
+    "mega_cee": 9053
+   }
+  },
+  {
+   "label": "X-Force 35th Anniversary Red Wave Refractor",
+   "set": "X-Force 35th Anniversary",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "mega_se": 17917,
+    "mega_ea": 17917,
+    "mega_cee": 17917
+   }
+  },
+  {
+   "label": "X-Force 35th Anniversary Superfractor",
+   "set": "X-Force 35th Anniversary",
+   "parallel": "Superfractor",
+   "odds": {
+    "mega_se": 86000,
+    "mega_ea": 86000,
+    "mega_cee": 86000
+   }
+  },
+  {
+   "label": "Classic Comic Book Covers",
+   "set": "Classic Comic Book Covers",
+   "parallel": "",
+   "odds": {
+    "hobby": 192,
+    "value_cee": 480,
+    "value_ea": 480,
+    "value_se": 480,
+    "mega_se": 230,
+    "mega_ea": 230,
+    "mega_cee": 230
+   }
+  },
+  {
+   "label": "Classic Comic Book Covers Orange Refractor",
+   "set": "Classic Comic Book Covers",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 5859,
+    "value_cee": 33920,
+    "value_ea": 33920,
+    "value_se": 33920,
+    "mega_se": 20976,
+    "mega_ea": 20976,
+    "mega_cee": 20976
+   }
+  },
+  {
+   "label": "Classic Comic Book Covers Black Refractor",
+   "set": "Classic Comic Book Covers",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 14392,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Classic Comic Book Covers Red Refractor",
+   "set": "Classic Comic Book Covers",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Classic Comic Book Covers Superfractor",
+   "set": "Classic Comic Book Covers",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 132404,
+    "value_cee": 972374,
+    "value_ea": 972374,
+    "value_se": 972374,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Cordially Invited",
+   "set": "Cordially Invited",
+   "parallel": "",
+   "odds": {
+    "hobby": 960,
+    "value_cee": 2400,
+    "value_ea": 2400,
+    "value_se": 2400,
+    "mega_se": 1600,
+    "mega_ea": 1600,
+    "mega_cee": 1600
+   }
+  },
+  {
+   "label": "Cordially Invited Orange Refractor",
+   "set": "Cordially Invited",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 11822,
+    "value_cee": 67840,
+    "value_ea": 67840,
+    "value_se": 67840,
+    "mega_se": 43000,
+    "mega_ea": 43000,
+    "mega_cee": 43000
+   }
+  },
+  {
+   "label": "Cordially Invited Black Refractor",
+   "set": "Cordially Invited",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Cordially Invited Red Refractor",
+   "set": "Cordially Invited",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 60184,
+    "value_cee": 324125,
+    "value_ea": 324125,
+    "value_se": 324125,
+    "mega_se": 215000,
+    "mega_ea": 215000,
+    "mega_cee": 215000
+   }
+  },
+  {
+   "label": "Cordially Invited Superfractor",
+   "set": "Cordially Invited",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 331008,
+    "value_cee": 1458560,
+    "value_ea": 1458560,
+    "value_se": 1458560,
+    "mega_se": 860000,
+    "mega_ea": 860000,
+    "mega_cee": 860000
+   }
+  },
+  {
+   "label": "Marvel Reflections",
+   "set": "Marvel Reflections",
+   "parallel": "",
+   "odds": {
+    "hobby": 960
+   }
+  },
+  {
+   "label": "Marvel Reflections Superfractor",
+   "set": "Marvel Reflections",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 132404
+   }
+  },
+  {
+   "label": "Topps Originals",
+   "set": "Topps Originals",
+   "parallel": "",
+   "odds": {
+    "hobby": 576,
+    "value_cee": 2880,
+    "value_ea": 2880,
+    "value_se": 2880,
+    "mega_se": 1920,
+    "mega_ea": 1920,
+    "mega_cee": 1920
+   }
+  },
+  {
+   "label": "Topps Originals Orange Refractor",
+   "set": "Topps Originals",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 5859,
+    "value_cee": 33920,
+    "value_ea": 33920,
+    "value_se": 33920,
+    "mega_se": 20976,
+    "mega_ea": 20976,
+    "mega_cee": 20976
+   }
+  },
+  {
+   "label": "Topps Originals Black Refractor",
+   "set": "Topps Originals",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 14392,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Topps Originals Red Refractor",
+   "set": "Topps Originals",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Topps Originals Superfractor",
+   "set": "Topps Originals",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 132404,
+    "value_cee": 972374,
+    "value_ea": 972374,
+    "value_se": 972374,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Topps Patrimony Refractor",
+   "set": "Topps Patrimony",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 11822,
+    "value_cee": 67840,
+    "value_ea": 67840,
+    "value_se": 67840,
+    "mega_se": 43000,
+    "mega_ea": 43000,
+    "mega_cee": 43000
+   }
+  },
+  {
+   "label": "Topps Patrimony Black Refractor",
+   "set": "Topps Patrimony",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Topps Patrimony Red Refractor",
+   "set": "Topps Patrimony",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 60184,
+    "value_cee": 324125,
+    "value_ea": 324125,
+    "value_se": 324125,
+    "mega_se": 215000,
+    "mega_ea": 215000,
+    "mega_cee": 215000
+   }
+  },
+  {
+   "label": "Topps Patrimony Superfractor",
+   "set": "Topps Patrimony",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 331008,
+    "value_cee": 1458560,
+    "value_ea": 1458560,
+    "value_se": 1458560,
+    "mega_se": 860000,
+    "mega_ea": 860000,
+    "mega_cee": 860000
+   }
+  },
+  {
+   "label": "Astonishing",
+   "set": "Astonishing",
+   "parallel": "",
+   "odds": {
+    "hobby": 960,
+    "value_cee": 6400,
+    "value_ea": 6400,
+    "value_se": 6400,
+    "mega_se": 4000,
+    "mega_ea": 4000,
+    "mega_cee": 4000
+   }
+  },
+  {
+   "label": "Astonishing Orange Wave Refractor",
+   "set": "Astonishing",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 5859,
+    "value_cee": 33920,
+    "value_ea": 33920,
+    "value_se": 33920,
+    "mega_se": 20976,
+    "mega_ea": 20976,
+    "mega_cee": 20976
+   }
+  },
+  {
+   "label": "Astonishing Black Wave Refractor",
+   "set": "Astonishing",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Astonishing Red Wave Refractor",
+   "set": "Astonishing",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Astonishing Superfractor",
+   "set": "Astonishing",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 132404,
+    "value_cee": 972374,
+    "value_ea": 972374,
+    "value_se": 972374,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Golden Anniversaries",
+   "set": "Golden Anniversaries",
+   "parallel": "",
+   "odds": {
+    "hobby": 2956,
+    "value_cee": 16960,
+    "value_ea": 16960,
+    "value_se": 16960,
+    "mega_se": 10618,
+    "mega_ea": 10618,
+    "mega_cee": 10618
+   }
+  },
+  {
+   "label": "Golden Anniversaries Superfractor",
+   "set": "Golden Anniversaries",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 110336,
+    "value_cee": 972374,
+    "value_ea": 972374,
+    "value_se": 972374,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 1965,
+    "value_cee": 11307,
+    "value_ea": 11307,
+    "value_se": 11307,
+    "mega_se": 7050,
+    "mega_ea": 7050,
+    "mega_cee": 7050
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Orange Wave Refractor",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 3941,
+    "value_cee": 22614,
+    "value_ea": 22614,
+    "value_se": 22614,
+    "mega_se": 14099,
+    "mega_ea": 14099,
+    "mega_cee": 14099
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Black Wave Refractor",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 9881,
+    "value_cee": 57199,
+    "value_ea": 57199,
+    "value_se": 57199,
+    "mega_se": 35834,
+    "mega_ea": 35834,
+    "mega_cee": 35834
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Red Wave Refractor",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 19472,
+    "value_cee": 112197,
+    "value_ea": 112197,
+    "value_se": 112197,
+    "mega_se": 71667,
+    "mega_ea": 71667,
+    "mega_cee": 71667
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Superfractor",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 94574,
+    "value_cee": 583424,
+    "value_ea": 583424,
+    "value_se": 583424,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 4941,
+    "value_cee": 28322,
+    "value_ea": 28322,
+    "value_se": 28322,
+    "mega_se": 17552,
+    "mega_ea": 17552,
+    "mega_cee": 17552
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Orange Wave Refractor",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 9881,
+    "value_cee": 57199,
+    "value_ea": 57199,
+    "value_se": 57199,
+    "mega_se": 35834,
+    "mega_ea": 35834,
+    "mega_cee": 35834
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Black Wave Refractor",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 24520,
+    "value_cee": 138911,
+    "value_ea": 138911,
+    "value_se": 138911,
+    "mega_se": 86000,
+    "mega_ea": 86000,
+    "mega_cee": 86000
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Red Wave Refractor",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 47287,
+    "value_cee": 291712,
+    "value_ea": 291712,
+    "value_se": 291712,
+    "mega_se": 172000,
+    "mega_ea": 172000,
+    "mega_cee": 172000
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Superfractor",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 220672,
+    "value_cee": 1458560,
+    "value_ea": 1458560,
+    "value_se": 1458560,
+    "mega_se": 860000,
+    "mega_ea": 860000,
+    "mega_cee": 860000
+   }
+  },
+  {
+   "label": "Marvel Facsimile Quad Autographs",
+   "set": "Marvel Facsimile Quad Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Marvel Facsimile Quad Autographs Orange Wave Refractor",
+   "set": "Marvel Facsimile Quad Autographs",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 28784,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Marvel Facsimile Quad Autographs Black Wave Refractor",
+   "set": "Marvel Facsimile Quad Autographs",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "Marvel Facsimile Quad Autographs Red Wave Refractor",
+   "set": "Marvel Facsimile Quad Autographs",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 132404,
+    "value_cee": 729280,
+    "value_ea": 729280,
+    "value_se": 729280,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Marvel Facsimile Quad Autographs Superfractor",
+   "set": "Marvel Facsimile Quad Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 662016,
+    "value_cee": 2145920,
+    "value_ea": 2145920,
+    "value_se": 2145920
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 7356,
+    "value_cee": 42278,
+    "value_ea": 42278,
+    "value_se": 42278,
+    "mega_se": 26875,
+    "mega_ea": 26875,
+    "mega_cee": 26875
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Orange Wave Refractor",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 14712,
+    "value_cee": 85798,
+    "value_ea": 85798,
+    "value_se": 85798,
+    "mega_se": 53750,
+    "mega_ea": 53750,
+    "mega_cee": 53750
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Black Wave Refractor",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 36779,
+    "value_cee": 208366,
+    "value_ea": 208366,
+    "value_se": 208366,
+    "mega_se": 122858,
+    "mega_ea": 122858,
+    "mega_cee": 122858
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Red Wave Refractor",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 73558,
+    "value_cee": 416732,
+    "value_ea": 416732,
+    "value_se": 416732,
+    "mega_se": 286667,
+    "mega_ea": 286667,
+    "mega_cee": 286667
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Superfractor",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 331008,
+    "value_cee": 2917120,
+    "value_ea": 2917120,
+    "value_se": 2917120,
+    "mega_se": 860000,
+    "mega_ea": 860000,
+    "mega_cee": 860000
+   }
+  },
+  {
+   "label": "The One and Only Superfractor",
+   "set": "The One and Only",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 331008,
+    "value_cee": 1458560,
+    "value_ea": 1458560,
+    "value_se": 1458560,
+    "mega_se": 860000,
+    "mega_ea": 860000,
+    "mega_cee": 860000
+   }
+  },
+  {
+   "label": "Varied Visage: AoA",
+   "set": "Varied Visage AOA",
+   "parallel": "",
+   "odds": {
+    "hobby": 960,
+    "value_cee": 4800,
+    "value_ea": 4800,
+    "value_se": 4800,
+    "mega_se": 3200,
+    "mega_ea": 3200,
+    "mega_cee": 3200
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Orange Wave Refractor",
+   "set": "Varied Visage AOA",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 5297,
+    "value_cee": 31034,
+    "value_ea": 31034,
+    "value_se": 31034,
+    "mega_se": 19112,
+    "mega_ea": 19112,
+    "mega_cee": 19112
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Black Wave Refractor",
+   "set": "Varied Visage AOA",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 13511,
+    "value_cee": 76767,
+    "value_ea": 76767,
+    "value_se": 76767,
+    "mega_se": 47778,
+    "mega_ea": 47778,
+    "mega_cee": 47778
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Red Wave Refractor",
+   "set": "Varied Visage AOA",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 27584,
+    "value_cee": 153533,
+    "value_ea": 153533,
+    "value_se": 153533,
+    "mega_se": 95556,
+    "mega_ea": 95556,
+    "mega_cee": 95556
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Superfractor",
+   "set": "Varied Visage AOA",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 132404,
+    "value_cee": 729280,
+    "value_ea": 729280,
+    "value_se": 729280,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Comic Excerpts: Spider-Man",
+   "set": "Comic Excerpts Spider-Man",
+   "parallel": "",
+   "odds": {
+    "hobby": 3138,
+    "value_cee": 104183,
+    "value_ea": 104183,
+    "value_se": 104183,
+    "mega_se": 17552,
+    "mega_ea": 17552,
+    "mega_cee": 17552
+   }
+  },
+  {
+   "label": "The One and Only: Stan Lee & Steve Ditko Superfractor",
+   "set": "The One and Only Stan Lee and Steve Ditko",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 662016,
+    "value_cee": 2917120,
+    "value_ea": 2917120,
+    "value_se": 2917120
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 91,
+    "value_cee": 2992,
+    "value_ea": 2992,
+    "value_se": 2992,
+    "mega_se": 504,
+    "mega_ea": 504,
+    "mega_cee": 504
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Green Refractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 276,
+    "value_cee": 9116,
+    "value_ea": 9116,
+    "value_se": 9116,
+    "mega_se": 1533,
+    "mega_ea": 1533,
+    "mega_cee": 1533
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Purple Refractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 364,
+    "value_cee": 12055,
+    "value_ea": 12055,
+    "value_se": 12055,
+    "mega_se": 2024,
+    "mega_ea": 2024,
+    "mega_cee": 2024
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Gold Refractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 531,
+    "value_cee": 17574,
+    "value_ea": 17574,
+    "value_se": 17574,
+    "mega_se": 2946,
+    "mega_ea": 2946,
+    "mega_cee": 2946
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Orange Refractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1060,
+    "value_cee": 35147,
+    "value_ea": 35147,
+    "value_se": 35147,
+    "mega_se": 5891,
+    "mega_ea": 5891,
+    "mega_cee": 5891
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Black Refractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2649,
+    "value_cee": 88398,
+    "value_ea": 88398,
+    "value_se": 88398,
+    "mega_se": 14828,
+    "mega_ea": 14828,
+    "mega_cee": 14828
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Red Refractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5297,
+    "value_cee": 171596,
+    "value_ea": 171596,
+    "value_se": 171596,
+    "mega_se": 29656,
+    "mega_ea": 29656,
+    "mega_cee": 29656
+   }
+  },
+  {
+   "label": "Authentic Marvel Comic Book Artist Autographs Superfractor",
+   "set": "Authentic Marvel Comic Book Artist Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 26481,
+    "value_cee": 972374,
+    "value_ea": 972374,
+    "value_se": 972374,
+    "mega_se": 143334,
+    "mega_ea": 143334,
+    "mega_cee": 143334
+   }
+  },
+  {
+   "label": "Cordially Invited Autographs",
+   "set": "Cordially Invited Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 743,
+    "value_cee": 24514,
+    "value_ea": 24514,
+    "value_se": 24514,
+    "mega_se": 4135,
+    "mega_ea": 4135,
+    "mega_cee": 4135
+   }
+  },
+  {
+   "label": "Cordially Invited Autographs Orange Refractor",
+   "set": "Cordially Invited Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 7439,
+    "value_cee": 243094,
+    "value_ea": 243094,
+    "value_se": 243094,
+    "mega_se": 40953,
+    "mega_ea": 40953,
+    "mega_cee": 40953
+   }
+  },
+  {
+   "label": "Cordially Invited Autographs Black Refractor",
+   "set": "Cordially Invited Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 18390,
+    "value_cee": 583424,
+    "value_ea": 583424,
+    "value_se": 583424,
+    "mega_se": 107500,
+    "mega_ea": 107500,
+    "mega_cee": 107500
+   }
+  },
+  {
+   "label": "Cordially Invited Autographs Red Refractor",
+   "set": "Cordially Invited Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 31525,
+    "value_cee": 972374,
+    "value_ea": 972374,
+    "value_se": 972374,
+    "mega_se": 172000,
+    "mega_ea": 172000,
+    "mega_cee": 172000
+   }
+  },
+  {
+   "label": "Cordially Invited Autographs Superfractor",
+   "set": "Cordially Invited Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 165504,
+    "value_cee": 2917120,
+    "value_ea": 2917120,
+    "value_se": 2917120,
+    "mega_se": 860600,
+    "mega_ea": 860600,
+    "mega_cee": 860600
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Autographs Gold Wave Refractor",
+   "set": "Varied Visage Autographs",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "hobby": 1698,
+    "value_cee": 56099,
+    "value_ea": 56099,
+    "value_se": 56099,
+    "mega_se": 9451,
+    "mega_ea": 9451,
+    "mega_cee": 9451
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Autographs Orange Wave Refractor",
+   "set": "Varied Visage Autographs",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "hobby": 3395,
+    "value_cee": 112197,
+    "value_ea": 112197,
+    "value_se": 112197,
+    "mega_se": 19112,
+    "mega_ea": 19112,
+    "mega_cee": 19112
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Autographs Black Wave Refractor",
+   "set": "Varied Visage Autographs",
+   "parallel": "Black Wave Refractor",
+   "odds": {
+    "hobby": 8380,
+    "value_cee": 291712,
+    "value_ea": 291712,
+    "value_se": 291712,
+    "mega_se": 47778,
+    "mega_ea": 47778,
+    "mega_cee": 47778
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Autographs Red Wave Refractor",
+   "set": "Varied Visage Autographs",
+   "parallel": "Red Wave Refractor",
+   "odds": {
+    "hobby": 16551,
+    "value_cee": 583424,
+    "value_ea": 583424,
+    "value_se": 583424,
+    "mega_se": 95556,
+    "mega_ea": 95556,
+    "mega_cee": 95556
+   }
+  },
+  {
+   "label": "Varied Visage: AoA Autographs Superfractor",
+   "set": "Varied Visage Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 82752,
+    "value_cee": 2917120,
+    "value_ea": 2917120,
+    "value_se": 2917120,
+    "mega_se": 430000,
+    "mega_ea": 430000,
+    "mega_cee": 430000
+   }
+  },
+  {
+   "label": "Artist Originals",
+   "set": "Artist Originals",
+   "parallel": "",
+   "odds": {
+    "hobby": 14712
+   }
+  },
+  {
+   "label": "Sketch Cards",
+   "set": "Sketch Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 135
+   }
+  }
+ ]
+}

@@ -74,6 +74,18 @@
   "2025-topps-resurgence-football-checklist": {
    "label": "2025 Topps Resurgence Football",
    "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Topps_Resurgence_Football_Odds_1.pdf?v=1785355384"
+  },
+  "2026-topps-flagship-football-checklist": {
+   "label": "2026 Topps Flagship Football",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Football_Odds.pdf?v=1789491381"
+  },
+  "2026-topps-bowman-football-checklist": {
+   "label": "2026 Bowman Football",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Bowman_Football_Odds.pdf?v=1790713108"
+  },
+  "2026-topps-stadium-club-football-checklist": {
+   "label": "2026 Topps Stadium Club Football",
+   "url": "https://cdn.sanity.io/files/hj34sz77/production/c066d95b65c335a80206bfae343762abdd76ca97.pdf"
   }
  },
  "soccer": {
@@ -84,6 +96,14 @@
   "2025-topps-chrome-mls-soccer-checklist": {
    "label": "Topps Chrome MLS 2025",
    "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_MLS_Chrome_Odds.pdf?v=1777050150"
+  },
+  "2026-topps-chrome-mls-soccer-checklist": {
+   "label": "Topps Chrome MLS Soccer 2026",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_MLS_Chrome_Odds_bfbe76ad-f5f8-448d-8d8a-7a61ca01a257.pdf?v=1789050564"
+  },
+  "2025-26-topps-finest-premier-league-soccer-checklist": {
+   "label": "Topps Finest Premier League 2026",
+   "url": "https://cdn.shopify.com/s/files/1/0739/2015/1805/files/PL_FINEST_ODDS_Official.pdf?v=1774262754"
   }
  },
  "wwe": {
@@ -112,6 +132,10 @@
   "2025-topps-disneyland-70th-anniversary-checklist": {
    "label": "2025 Topps Disneyland 70th Anniversary",
    "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Topps_Disneyland_70th_Anniversary_Odds.pdf?v=1770391017"
+  },
+  "2026-topps-mint-disney-checklist": {
+   "label": "2026 Topps Mint Disney",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026-Topps-Mint-Disney_Odds_FINAL.pdf?v=1793801633"
   }
  },
  "marvel": {
@@ -130,6 +154,18 @@
   "2025-topps-marvel-comics-chrome-checklist": {
    "label": "2025 Topps Chrome Marvel",
    "url": "https://cdn.shopify.com/s/files/1/0739/2015/1805/files/Marvel_Chrome_2025_Odds.pdf?v=1750074385"
+  },
+  "2026-topps-marvel-comics-chrome-checklist": {
+   "label": "2026 Topps Chrome Marvel Comics",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Marvel_Comics_Chrome_Odds.pdf?v=1780349073"
+  },
+  "2026-topps-marvel-comics-chrome-sapphire-checklist": {
+   "label": "2026 Topps Chrome Marvel Comics Sapphire Edition",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Marvel_Comics_Chrome_Odds_517c8f23-9e04-4c43-aeaf-f9bd9c4ee70b.pdf?v=1785939128"
+  },
+  "2026-topps-vault-marvel-checklist": {
+   "label": "2026 Topps Vault Marvel",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Marvel_Vault_Odds.pdf?v=1786546333"
   }
  },
  "starwars": {
@@ -140,6 +176,10 @@
   "2026-topps-star-wars-galaxy-chrome-checklist": {
    "label": "2026 Star Wars Chrome Galaxy",
    "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Stars_Wars_Chrome_Galaxy.pdf?v=1786638023"
+  },
+  "2026-topps-chrome-sapphire-star-wars-checklist": {
+   "label": "2026 Topps Chrome Star Wars Sapphire Edition",
+   "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026-09-29_2026-Topps-Chrome-Star-Wars_Odds-2.pdf?v=1790777195"
   }
  },
  "mma": {

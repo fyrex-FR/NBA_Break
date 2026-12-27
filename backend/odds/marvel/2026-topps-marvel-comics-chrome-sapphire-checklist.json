@@ -1,0 +1,203 @@
+{
+ "version": 1,
+ "sport": "marvel",
+ "checklist_id": "2026-topps-marvel-comics-chrome-sapphire-checklist",
+ "product_label": "2026 Topps Chrome Marvel Comics Sapphire Edition",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base - Characters Blue Sapphire",
+   "set": "Base",
+   "parallel": "Blue Sapphire",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Base - Characters Green Sapphire",
+   "set": "Base",
+   "parallel": "Green Sapphire",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Base - Characters Purple Sapphire",
+   "set": "Base",
+   "parallel": "Purple Sapphire",
+   "odds": {
+    "hobby": 8
+   }
+  },
+  {
+   "label": "Base - Characters Gold Sapphire",
+   "set": "Base",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 11
+   }
+  },
+  {
+   "label": "Base - Characters Orange Sapphire",
+   "set": "Base",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 22
+   }
+  },
+  {
+   "label": "Base - Characters Black Sapphire",
+   "set": "Base",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 53
+   }
+  },
+  {
+   "label": "Base - Characters Red Sapphire",
+   "set": "Base",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 106
+   }
+  },
+  {
+   "label": "Base - Characters Padparadscha Sapphire",
+   "set": "Base",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 527
+   }
+  },
+  {
+   "label": "Hidden Gems",
+   "set": "Hidden Gems",
+   "parallel": "",
+   "odds": {
+    "hobby": 421
+   }
+  },
+  {
+   "label": "Hidden Gems Onyx",
+   "set": "Hidden Gems",
+   "parallel": "Onyx",
+   "odds": {
+    "hobby": 2095
+   }
+  },
+  {
+   "label": "Hidden Gems Ruby",
+   "set": "Hidden Gems",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 4190
+   }
+  },
+  {
+   "label": "Hidden Gems Padparadscha",
+   "set": "Hidden Gems",
+   "parallel": "Padparadscha",
+   "odds": {
+    "hobby": 20112
+   }
+  },
+  {
+   "label": "Infinite",
+   "set": "Infinite",
+   "parallel": "",
+   "odds": {
+    "hobby": 80
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Black Sapphire",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 671
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Red Sapphire",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 1341
+   }
+  },
+  {
+   "label": "Marvel Facsimile Autographs Padparadscha Sapphire",
+   "set": "Marvel Facsimile Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 6704
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Black Sapphire",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 1676
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Red Sapphire",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 3352
+   }
+  },
+  {
+   "label": "Marvel Facsimile Dual Autographs Padparadscha Sapphire",
+   "set": "Marvel Facsimile Dual Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 16760
+   }
+  },
+  {
+   "label": "Marvel Facsimile Quad Autographs Padparadscha Sapphire",
+   "set": "Marvel Facsimile Quad Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 50280
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Black Sapphire",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 2514
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Red Sapphire",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 5028
+   }
+  },
+  {
+   "label": "Marvel Facsimile Triple Autographs Padparadscha Sapphire",
+   "set": "Marvel Facsimile Triple Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 25140
+   }
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "version": 1,
+ "sport": "soccer",
+ "checklist_id": "2025-26-topps-finest-premier-league-soccer-checklist",
+ "product_label": "Topps Finest Premier League 2026",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 6
+  }
+ ],
+ "rows": [
+  {
+   "label": "Common Base Card Checkerboard Refractor",
+   "set": "Base - Common",
+   "parallel": "Checkerboard Refractor",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Common Base Card Refractor",
+   "set": "Base - Common",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Common Base Card Saturday 3pm Refractor",
+   "set": "Base - Common",
+   "parallel": "Saturday 3pm Refractor",
+   "odds": {
+    "hobby": 150
+   }
+  },
+  {
+   "label": "Common Base Card Blue Refractor",
+   "set": "Base - Common",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Common Base Card Purple Checkerboard",
+   "set": "Base - Common",
+   "parallel": "Purple Checkerboard",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Common Base Card Blue Checkerboard",
+   "set": "Base - Common",
+   "parallel": "Blue Checkerboard",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Common Base Card Green Refractor",
+   "set": "Base - Common",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Common Base Card Pearl Checkerboard",
+   "set": "Base - Common",
+   "parallel": "Pearl Checkerboard",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Common Base Card Gold Refractor",
+   "set": "Base - Common",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Common Base Card Orange Refractor",
+   "set": "Base - Common",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 92
+   }
+  },
+  {
+   "label": "Common Base Card Black Refractor",
+   "set": "Base - Common",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 115
+   }
+  },
+  {
+   "label": "Common Base Card Red Refractor",
+   "set": "Base - Common",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 229
+   }
+  },
+  {
+   "label": "Common Base Card Superfractor",
+   "set": "Base - Common",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 2297
+   }
+  },
+  {
+   "label": "Uncommon Base Card Checkerboard Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Checkerboard Refractor",
+   "odds": {
+    "hobby": 8
+   }
+  },
+  {
+   "label": "Uncommon Base Card Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Uncommon Base Card Saturday 3pm Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Saturday 3pm Refractor",
+   "odds": {
+    "hobby": 316
+   }
+  },
+  {
+   "label": "Uncommon Base Card Blue Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Uncommon Base Card Purple Checkerboard",
+   "set": "Base - Uncommon",
+   "parallel": "Purple Checkerboard",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Uncommon Base Card Blue Checkerboard",
+   "set": "Base - Uncommon",
+   "parallel": "Blue Checkerboard",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Uncommon Base Card Green Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 66
+   }
+  },
+  {
+   "label": "Uncommon Base Card Pearl Checkerboard",
+   "set": "Base - Uncommon",
+   "parallel": "Pearl Checkerboard",
+   "odds": {
+    "hobby": 58
+   }
+  },
+  {
+   "label": "Uncommon Base Card Gold Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 92
+   }
+  },
+  {
+   "label": "Uncommon Base Card Orange Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 115
+   }
+  },
+  {
+   "label": "Uncommon Base Card Black Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 153
+   }
+  },
+  {
+   "label": "Uncommon Base Card Red Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 458
+   }
+  },
+  {
+   "label": "Uncommon Base Card Superfractor",
+   "set": "Base - Uncommon",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 2297
+   }
+  },
+  {
+   "label": "Rare Base Card Checkerboard Refractor",
+   "set": "Base - Rare",
+   "parallel": "Checkerboard Refractor",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Rare Base Card Refractor",
+   "set": "Base - Rare",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 96
+   }
+  },
+  {
+   "label": "Rare Base Card Saturday 3pm Refractor",
+   "set": "Base - Rare",
+   "parallel": "Saturday 3pm Refractor",
+   "odds": {
+    "hobby": 790
+   }
+  },
+  {
+   "label": "Rare Base Card Blue Refractor",
+   "set": "Base - Rare",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Rare Base Card Purple Checkerboard",
+   "set": "Base - Rare",
+   "parallel": "Purple Checkerboard",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Rare Base Card Blue Checkerboard",
+   "set": "Base - Rare",
+   "parallel": "Blue Checkerboard",
+   "odds": {
+    "hobby": 47
+   }
+  },
+  {
+   "label": "Rare Base Card Green Refractor",
+   "set": "Base - Rare",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 92
+   }
+  },
+  {
+   "label": "Rare Base Card Pearl Checkerboard",
+   "set": "Base - Rare",
+   "parallel": "Pearl Checkerboard",
+   "odds": {
+    "hobby": 77
+   }
+  },
+  {
+   "label": "Rare Base Card Gold Refractor",
+   "set": "Base - Rare",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 115
+   }
+  },
+  {
+   "label": "Rare Base Card Orange Refractor",
+   "set": "Base - Rare",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 153
+   }
+  },
+  {
+   "label": "Rare Base Card Black Refractor",
+   "set": "Base - Rare",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 229
+   }
+  },
+  {
+   "label": "Rare Base Card Red Refractor",
+   "set": "Base - Rare",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 763
+   }
+  },
+  {
+   "label": "Rare Base Card Superfractor",
+   "set": "Base - Rare",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 2297
+   }
+  },
+  {
+   "label": "Common Inserts (Five Themes) Gold Refractor",
+   "set": "Common Inserts (Five Themes)",
+   "parallel": ") Gold Refractor",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Common Inserts (Five Themes) Orange Refractor",
+   "set": "Common Inserts (Five Themes)",
+   "parallel": ") Orange Refractor",
+   "odds": {
+    "hobby": 92
+   }
+  },
+  {
+   "label": "Common Inserts (Five Themes) Black Refractor",
+   "set": "Common Inserts (Five Themes)",
+   "parallel": ") Black Refractor",
+   "odds": {
+    "hobby": 229
+   }
+  },
+  {
+   "label": "Common Inserts (Five Themes) Red Refractor",
+   "set": "Common Inserts (Five Themes)",
+   "parallel": ") Red Refractor",
+   "odds": {
+    "hobby": 458
+   }
+  },
+  {
+   "label": "Common Inserts (Five Themes) Superfractor",
+   "set": "Common Inserts (Five Themes)",
+   "parallel": ") Superfractor",
+   "odds": {
+    "hobby": 2297
+   }
+  },
+  {
+   "label": "Swerve - Fusion Variation Blue And Red",
+   "set": "Swerve Fusion Variation",
+   "parallel": "Blue And Red",
+   "odds": {
+    "hobby": 110
+   }
+  },
+  {
+   "label": "Swerve - Fusion Variation Orange And Red",
+   "set": "Swerve Fusion Variation",
+   "parallel": "Orange And Red",
+   "odds": {
+    "hobby": 137
+   }
+  },
+  {
+   "label": "Swerve - Fusion Variation Green And Red",
+   "set": "Swerve Fusion Variation",
+   "parallel": "Green And Red",
+   "odds": {
+    "hobby": 182
+   }
+  },
+  {
+   "label": "Swerve - Fusion Variation Pink And Red",
+   "set": "Swerve Fusion Variation",
+   "parallel": "Pink And Red",
+   "odds": {
+    "hobby": 273
+   }
+  },
+  {
+   "label": "Swerve - Fusion Variation Red And Red",
+   "set": "Swerve Fusion Variation",
+   "parallel": "Red And Red",
+   "odds": {
+    "hobby": 1091
+   }
+  },
+  {
+   "label": "Swerve - Fusion Variation Black And Gold",
+   "set": "Swerve Fusion Variation",
+   "parallel": "Black And Gold",
+   "odds": {
+    "hobby": 5594
+   }
+  },
+  {
+   "label": "Nightmare Fuel",
+   "set": "Nightmare Fuel",
+   "parallel": "",
+   "odds": {
+    "hobby": 546
+   }
+  },
+  {
+   "label": "Nightmare Fuel Superfractor",
+   "set": "Nightmare Fuel",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 11483
+   }
+  },
+  {
+   "label": "Gusto",
+   "set": "Gusto",
+   "parallel": "",
+   "odds": {
+    "hobby": 100
+   }
+  },
+  {
+   "label": "Gusto Superfractor",
+   "set": "Gusto",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 11483
+   }
+  },
+  {
+   "label": "Main Attraction",
+   "set": "Main Attraction",
+   "parallel": "",
+   "odds": {
+    "hobby": 364
+   }
+  },
+  {
+   "label": "Main Attraction Superfractor",
+   "set": "Main Attraction",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 21816
+   }
+  },
+  {
+   "label": "Polka",
+   "set": "Polka",
+   "parallel": "",
+   "odds": {
+    "hobby": 437
+   }
+  },
+  {
+   "label": "Polka Superfractor",
+   "set": "Polka",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 11483
+   }
+  },
+  {
+   "label": "Aura",
+   "set": "Aura",
+   "parallel": "",
+   "odds": {
+    "hobby": 437
+   }
+  },
+  {
+   "label": "Aura Superfractor",
+   "set": "Aura",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 11483
+   }
+  },
+  {
+   "label": "Headliners",
+   "set": "Headliners",
+   "parallel": "",
+   "odds": {
+    "hobby": 437
+   }
+  },
+  {
+   "label": "Headliners Superfractor",
+   "set": "Headliners",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 21816
+   }
+  },
+  {
+   "label": "Finest Idols Bronze",
+   "set": "Finest Idols",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 1200
+   }
+  },
+  {
+   "label": "Finest Idols Silver",
+   "set": "Finest Idols",
+   "parallel": "Silver",
+   "odds": {
+    "hobby": 2400
+   }
+  },
+  {
+   "label": "Finest Idols Gold",
+   "set": "Finest Idols",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4752
+   }
+  },
+  {
+   "label": "Finest Autographs Base",
+   "set": "Finest Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Finest Autographs Sky Blue Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Sky Blue Refractor",
+   "odds": {
+    "hobby": 23
+   }
+  },
+  {
+   "label": "Finest Autographs Purple Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 27
+   }
+  },
+  {
+   "label": "Finest Autographs Blue Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Finest Autographs Green Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Finest Autographs Gold Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 56
+   }
+  },
+  {
+   "label": "Finest Autographs Orange Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 108
+   }
+  },
+  {
+   "label": "Finest Autographs Black Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 261
+   }
+  },
+  {
+   "label": "Finest Autographs Red Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 503
+   }
+  },
+  {
+   "label": "Finest Autographs Superfractor",
+   "set": "Finest Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 2508
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Base",
+   "set": "Finest Moments Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 178
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Green Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 166
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Gold Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 204
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Orange Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 389
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Black Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 937
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Red Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1849
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Superfractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 9090
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Base",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 320
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Green Refractor",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 272
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Gold Refractor",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 345
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Orange Refractor",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 597
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Black Refractor",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1485
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Red Refractor",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 2989
+   }
+  },
+  {
+   "label": "Finest Seasons - 1996/97 Superfractor",
+   "set": "Finest Seasons 1995-96",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 14544
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Base",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Base",
+   "odds": {
+    "hobby": 1125
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Green Refractor",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Green Refractor",
+   "odds": {
+    "hobby": 748
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Gold Refractor",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Gold Refractor",
+   "odds": {
+    "hobby": 497
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Orange Refractor",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Orange Refractor",
+   "odds": {
+    "hobby": 748
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Black Refractor",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Black Refractor",
+   "odds": {
+    "hobby": 1718
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Red Refractor",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Red Refractor",
+   "odds": {
+    "hobby": 3162
+   }
+  },
+  {
+   "label": "Finest Partnerships - Dual Autographs Superfractor",
+   "set": "Finest Partnerships",
+   "parallel": "Dual Autographs Superfractor",
+   "odds": {
+    "hobby": 14544
+   }
+  },
+  {
+   "label": "Arrivals - Autograph Edition Base",
+   "set": "Arrivals Autograph Edition",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 497
+   }
+  },
+  {
+   "label": "Arrivals - Autograph Edition Black Refractor",
+   "set": "Arrivals Autograph Edition",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2227
+   }
+  },
+  {
+   "label": "Arrivals - Autograph Edition Red Refractor",
+   "set": "Arrivals Autograph Edition",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 4040
+   }
+  },
+  {
+   "label": "Arrivals - Autograph Edition Superfractor",
+   "set": "Arrivals Autograph Edition",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 19833
+   }
+  },
+  {
+   "label": "Main Attraction - Autograph Edition Base",
+   "set": "Main Attraction Autograph Edition",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 1020
+   }
+  },
+  {
+   "label": "Main Attraction - Autograph Edition Black Refractor",
+   "set": "Main Attraction Autograph Edition",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1718
+   }
+  },
+  {
+   "label": "Main Attraction - Autograph Edition Red Refractor",
+   "set": "Main Attraction Autograph Edition",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 3162
+   }
+  },
+  {
+   "label": "Main Attraction - Autograph Edition Superfractor",
+   "set": "Main Attraction Autograph Edition",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 13635
+   }
+  },
+  {
+   "label": "Gustographs Base",
+   "set": "Gustographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 689
+   }
+  },
+  {
+   "label": "Gustographs Black Refractor",
+   "set": "Gustographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1593
+   }
+  },
+  {
+   "label": "Gustographs Red Refractor",
+   "set": "Gustographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 3162
+   }
+  },
+  {
+   "label": "Gustographs Superfractor",
+   "set": "Gustographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 14544
+   }
+  },
+  {
+   "label": "Finest Fans Base",
+   "set": "Finest Fans",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 448
+   }
+  },
+  {
+   "label": "Finest Fans Gold Refractor",
+   "set": "Finest Fans",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 497
+   }
+  },
+  {
+   "label": "Finest Fans Orange Refractor",
+   "set": "Finest Fans",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 997
+   }
+  },
+  {
+   "label": "Finest Fans Black Refractor",
+   "set": "Finest Fans",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2020
+   }
+  },
+  {
+   "label": "Finest Fans Red Refractor",
+   "set": "Finest Fans",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 3698
+   }
+  },
+  {
+   "label": "Finest Fans Superfractor",
+   "set": "Finest Fans",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 18180
+   }
+  }
+ ]
+}

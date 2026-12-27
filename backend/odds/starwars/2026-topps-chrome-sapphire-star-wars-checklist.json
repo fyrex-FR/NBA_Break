@@ -1,0 +1,187 @@
+{
+ "version": 1,
+ "sport": "starwars",
+ "checklist_id": "2026-topps-chrome-sapphire-star-wars-checklist",
+ "product_label": "2026 Topps Chrome Star Wars Sapphire Edition",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Characters Gold Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Gold Sapphire Parallel",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Characters Orange Sapphire",
+   "set": "Base",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Characters Black Sapphire",
+   "set": "Base",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 29
+   }
+  },
+  {
+   "label": "Characters Red Sapphire",
+   "set": "Base",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 59
+   }
+  },
+  {
+   "label": "Characters Padparadscha Sapphire",
+   "set": "Base",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 296
+   }
+  },
+  {
+   "label": "Characters Autograph Blue Sapphire",
+   "set": "Autographs",
+   "parallel": "Blue Sapphire",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Characters Autograph Padparadscha Sapphire",
+   "set": "Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 317
+   }
+  },
+  {
+   "label": "Characters Aqua/blue Sapphire Lightning",
+   "set": "Base",
+   "parallel": "Aqua/blue Sapphire Lightning",
+   "odds": {
+    "hobby": 4
+   }
+  },
+  {
+   "label": "Characters Autograph Red Sapphire",
+   "set": "Autographs",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 64
+   }
+  },
+  {
+   "label": "Hidden Gems Emerald",
+   "set": "Hidden Gems",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 237
+   }
+  },
+  {
+   "label": "Hidden Gems Onyx",
+   "set": "Hidden Gems",
+   "parallel": "Onyx",
+   "odds": {
+    "hobby": 1209
+   }
+  },
+  {
+   "label": "Hidden Gems Ruby",
+   "set": "Hidden Gems",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 2582
+   }
+  },
+  {
+   "label": "Hidden Gems Padparadscha",
+   "set": "Hidden Gems",
+   "parallel": "Padparadscha",
+   "odds": {
+    "hobby": 28400
+   }
+  },
+  {
+   "label": "Duo Autos Blue Sapphire",
+   "set": "Duo Autographs",
+   "parallel": "Blue Sapphire",
+   "odds": {
+    "hobby": 607
+   }
+  },
+  {
+   "label": "Duo Autos Padparadscha Sapphire",
+   "set": "Duo Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 2621
+   }
+  },
+  {
+   "label": "Kyber Carvings Blue Sapphire",
+   "set": "Kyber Carvings Sapphire",
+   "parallel": "Blue Sapphire",
+   "odds": {
+    "hobby": 477
+   }
+  },
+  {
+   "label": "Kyber Carvings Padparadscha Sapphire",
+   "set": "Kyber Carvings Sapphire",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 28400
+   }
+  },
+  {
+   "label": "Kyber Carvings Autograph Blue Sapphire",
+   "set": "Kyber Carvings Sapphire Autographs",
+   "parallel": "Blue Sapphire",
+   "odds": {
+    "hobby": 2883
+   }
+  },
+  {
+   "label": "Kyber Carvings Autograph Padparadscha Sapphire",
+   "set": "Kyber Carvings Sapphire Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 11533
+   }
+  },
+  {
+   "label": "Trio Autos Blue Sapphire",
+   "set": "Triple Autographs",
+   "parallel": "Blue Sapphire",
+   "odds": {
+    "hobby": 721
+   }
+  },
+  {
+   "label": "Trio Autos Padparadscha Sapphire",
+   "set": "Triple Autographs",
+   "parallel": "Padparadscha Sapphire",
+   "odds": {
+    "hobby": 3035
+   }
+  }
+ ]
+}

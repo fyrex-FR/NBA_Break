@@ -1,0 +1,1232 @@
+{
+ "version": 1,
+ "sport": "soccer",
+ "checklist_id": "2026-topps-chrome-mls-soccer-checklist",
+ "product_label": "Topps Chrome MLS Soccer 2026",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "value",
+   "label": "Value",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 7
+  },
+  {
+   "key": "mania",
+   "label": "Mania",
+   "channel": "special",
+   "group": "mania"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards",
+   "set": "Base",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "value": 1
+   }
+  },
+  {
+   "label": "Base Cards Refractor",
+   "set": "Base",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 6,
+    "value": 7
+   }
+  },
+  {
+   "label": "Base Cards Prism",
+   "set": "Base",
+   "parallel": "Prism",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Base Cards Ray Wave",
+   "set": "Base",
+   "parallel": "Ray Wave",
+   "odds": {
+    "value": 2
+   }
+  },
+  {
+   "label": "Base Cards Blue Lava",
+   "set": "Base",
+   "parallel": "Blue Lava",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Base Cards White Lava",
+   "set": "Base",
+   "parallel": "White Lava",
+   "odds": {
+    "hobby": 40
+   }
+  },
+  {
+   "label": "Base Cards Red Lava",
+   "set": "Base",
+   "parallel": "Red Lava",
+   "odds": {
+    "hobby": 60
+   }
+  },
+  {
+   "label": "Base Cards Aqua Refractor",
+   "set": "Base",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 18
+   }
+  },
+  {
+   "label": "Base Cards Aqua Mini Diamonds",
+   "set": "Base",
+   "parallel": "Aqua Mini Diamonds",
+   "odds": {
+    "value": 23
+   }
+  },
+  {
+   "label": "Base Cards Blue Refractor",
+   "set": "Base",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 25,
+    "mania": 2
+   }
+  },
+  {
+   "label": "Base Cards Blue Mini Diamonds",
+   "set": "Base",
+   "parallel": "Blue Mini Diamonds",
+   "odds": {
+    "value": 30
+   }
+  },
+  {
+   "label": "Base Cards Green Refractor",
+   "set": "Base",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 38,
+    "mania": 3
+   }
+  },
+  {
+   "label": "Base Cards Green Mini Diamonds",
+   "set": "Base",
+   "parallel": "Green Mini Diamonds",
+   "odds": {
+    "value": 45
+   }
+  },
+  {
+   "label": "Base Cards Purple Refractor",
+   "set": "Base",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 48,
+    "mania": 4
+   }
+  },
+  {
+   "label": "Base Cards Purple Mini Diamonds",
+   "set": "Base",
+   "parallel": "Purple Mini Diamonds",
+   "odds": {
+    "value": 60
+   }
+  },
+  {
+   "label": "Base Cards Purple Wave",
+   "set": "Base",
+   "parallel": "Purple Wave",
+   "odds": {
+    "hobby": 48,
+    "mania": 4
+   }
+  },
+  {
+   "label": "Base Cards Gold Refractor",
+   "set": "Base",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 75,
+    "mania": 4
+   }
+  },
+  {
+   "label": "Base Cards Gold Mini Diamonds",
+   "set": "Base",
+   "parallel": "Gold Mini Diamonds",
+   "odds": {
+    "value": 89
+   }
+  },
+  {
+   "label": "Base Cards Gold Wave",
+   "set": "Base",
+   "parallel": "Gold Wave",
+   "odds": {
+    "hobby": 75,
+    "mania": 4
+   }
+  },
+  {
+   "label": "Base Cards Pearl Refractor",
+   "set": "Base",
+   "parallel": "Pearl Refractor",
+   "odds": {
+    "hobby": 126,
+    "mania": 6
+   }
+  },
+  {
+   "label": "Base Cards Orange Refractor",
+   "set": "Base",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 151,
+    "mania": 7
+   }
+  },
+  {
+   "label": "Base Cards Orange Mini Diamonds",
+   "set": "Base",
+   "parallel": "Orange Mini Diamonds",
+   "odds": {
+    "value": 178
+   }
+  },
+  {
+   "label": "Base Cards Orange Wave",
+   "set": "Base",
+   "parallel": "Orange Wave",
+   "odds": {
+    "hobby": 151,
+    "mania": 7
+   }
+  },
+  {
+   "label": "Base Cards Xi Refractor",
+   "set": "Base",
+   "parallel": "Xi Refractor",
+   "odds": {
+    "hobby": 387,
+    "mania": 7
+   }
+  },
+  {
+   "label": "Base Cards Black Refractor",
+   "set": "Base",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 385,
+    "mania": 14
+   }
+  },
+  {
+   "label": "Base Cards Black Mini Diamonds",
+   "set": "Base",
+   "parallel": "Black Mini Diamonds",
+   "odds": {
+    "value": 444
+   }
+  },
+  {
+   "label": "Base Cards Black Wave",
+   "set": "Base",
+   "parallel": "Black Wave",
+   "odds": {
+    "hobby": 385,
+    "mania": 14
+   }
+  },
+  {
+   "label": "Base Cards Red Refractor",
+   "set": "Base",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 728,
+    "mania": 54
+   }
+  },
+  {
+   "label": "Base Cards Red Mini Diamonds",
+   "set": "Base",
+   "parallel": "Red Mini Diamonds",
+   "odds": {
+    "value": 889
+   }
+  },
+  {
+   "label": "Base Cards Red Wave",
+   "set": "Base",
+   "parallel": "Red Wave",
+   "odds": {
+    "hobby": 728,
+    "mania": 54
+   }
+  },
+  {
+   "label": "Base Cards Frozenfractor",
+   "set": "Base",
+   "parallel": "Frozenfractor",
+   "odds": {
+    "hobby": 833,
+    "value": 6240,
+    "mania": 108
+   }
+  },
+  {
+   "label": "Base Cards Superfractor",
+   "set": "Base",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 4704,
+    "value": 54075,
+    "mania": 78
+   }
+  },
+  {
+   "label": "Patriotic Passion",
+   "set": "Patriotic Passion",
+   "parallel": "",
+   "odds": {
+    "hobby": 24,
+    "value": 18
+   }
+  },
+  {
+   "label": "Patriotic Passion Green Refractor",
+   "set": "Patriotic Passion",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 810,
+    "value": 6587
+   }
+  },
+  {
+   "label": "Patriotic Passion Purple Refractor",
+   "set": "Patriotic Passion",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 1070,
+    "value": 8591
+   }
+  },
+  {
+   "label": "Patriotic Passion Gold Refractor",
+   "set": "Patriotic Passion",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1607,
+    "value": 12887
+   }
+  },
+  {
+   "label": "Patriotic Passion Orange Refractor",
+   "set": "Patriotic Passion",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3197,
+    "value": 25773
+   }
+  },
+  {
+   "label": "Patriotic Passion Black Refractor",
+   "set": "Patriotic Passion",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 8032,
+    "value": 65863
+   }
+  },
+  {
+   "label": "Patriotic Passion Red Refractor",
+   "set": "Patriotic Passion",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 16063,
+    "value": 118552
+   }
+  },
+  {
+   "label": "Patriotic Passion Superfractor",
+   "set": "Patriotic Passion",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 73174,
+    "value": 865200
+   }
+  },
+  {
+   "label": "Rhythm of the Game",
+   "set": "Rhythm of the Game",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "value": 6
+   }
+  },
+  {
+   "label": "Rhythm of the Game Green Refractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 270,
+    "value": 2180
+   }
+  },
+  {
+   "label": "Rhythm of the Game Purple Refractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 357,
+    "value": 2878
+   }
+  },
+  {
+   "label": "Rhythm of the Game Gold Refractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 535,
+    "value": 4296
+   }
+  },
+  {
+   "label": "Rhythm of the Game Orange Refractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1070,
+    "value": 8591
+   }
+  },
+  {
+   "label": "Rhythm of the Game Black Refractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2678,
+    "value": 21955
+   }
+  },
+  {
+   "label": "Rhythm of the Game Red Refractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5355,
+    "value": 42340
+   }
+  },
+  {
+   "label": "Rhythm of the Game Superfractor",
+   "set": "Rhythm of the Game",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 26343,
+    "value": 216300
+   }
+  },
+  {
+   "label": "Tide Turner",
+   "set": "Tide Turner",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "value": 6
+   }
+  },
+  {
+   "label": "Tide Turner Green Refractor",
+   "set": "Tide Turner",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 270,
+    "value": 2180
+   }
+  },
+  {
+   "label": "Tide Turner Purple Refractor",
+   "set": "Tide Turner",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 357,
+    "value": 2878
+   }
+  },
+  {
+   "label": "Tide Turner Gold Refractor",
+   "set": "Tide Turner",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 535,
+    "value": 4296
+   }
+  },
+  {
+   "label": "Tide Turner Orange Refractor",
+   "set": "Tide Turner",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1070,
+    "value": 8591
+   }
+  },
+  {
+   "label": "Tide Turner Black Refractor",
+   "set": "Tide Turner",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2678,
+    "value": 21955
+   }
+  },
+  {
+   "label": "Tide Turner Red Refractor",
+   "set": "Tide Turner",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5355,
+    "value": 42340
+   }
+  },
+  {
+   "label": "Tide Turner Superfractor",
+   "set": "Tide Turner",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 26343,
+    "value": 216300
+   }
+  },
+  {
+   "label": "Wonderkids",
+   "set": "Wonderkids",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "value": 6
+   }
+  },
+  {
+   "label": "Wonderkids Green Refractor",
+   "set": "Wonderkids",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 270,
+    "value": 2180
+   }
+  },
+  {
+   "label": "Wonderkids Purple Refractor",
+   "set": "Wonderkids",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 357,
+    "value": 2878
+   }
+  },
+  {
+   "label": "Wonderkids Gold Refractor",
+   "set": "Wonderkids",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 535,
+    "value": 4296
+   }
+  },
+  {
+   "label": "Wonderkids Orange Refractor",
+   "set": "Wonderkids",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1070,
+    "value": 8591
+   }
+  },
+  {
+   "label": "Wonderkids Black Refractor",
+   "set": "Wonderkids",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2678,
+    "value": 21955
+   }
+  },
+  {
+   "label": "Wonderkids Red Refractor",
+   "set": "Wonderkids",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5355,
+    "value": 42340
+   }
+  },
+  {
+   "label": "Wonderkids Superfractor",
+   "set": "Wonderkids",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 26343,
+    "value": 216300
+   }
+  },
+  {
+   "label": "Chrome Anime",
+   "set": "Chrome Anime",
+   "parallel": "",
+   "odds": {
+    "hobby": 1937,
+    "value": 78655,
+    "mania": 386
+   }
+  },
+  {
+   "label": "Chrome Anime Black Refractor",
+   "set": "Chrome Anime",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 16464,
+    "value": 144200,
+    "mania": 900
+   }
+  },
+  {
+   "label": "Chrome Anime Red Refractor",
+   "set": "Chrome Anime",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 36587,
+    "value": 216300,
+    "mania": 1350
+   }
+  },
+  {
+   "label": "Chrome Anime Superfractor",
+   "set": "Chrome Anime",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 219520,
+    "value": 865200,
+    "mania": 2700
+   }
+  },
+  {
+   "label": "Helix",
+   "set": "Helix",
+   "parallel": "",
+   "odds": {
+    "hobby": 3360,
+    "value": 26219,
+    "mania": 270
+   }
+  },
+  {
+   "label": "Helix Superfractor",
+   "set": "Helix",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 219520,
+    "value": 865200,
+    "mania": 2700
+   }
+  },
+  {
+   "label": "Pearlers",
+   "set": "Pearlers",
+   "parallel": "",
+   "odds": {
+    "hobby": 373,
+    "value": 2622,
+    "mania": 540
+   }
+  },
+  {
+   "label": "Pearlers Cherry Pearl",
+   "set": "Pearlers",
+   "parallel": "Cherry Pearl",
+   "odds": {
+    "hobby": 4142,
+    "value": 32045,
+    "mania": 540
+   }
+  },
+  {
+   "label": "Pearlers White Pearl",
+   "set": "Pearlers",
+   "parallel": "White Pearl",
+   "odds": {
+    "hobby": 8232,
+    "value": 66554,
+    "mania": 1350
+   }
+  },
+  {
+   "label": "Pearlers Golden Pearl",
+   "set": "Pearlers",
+   "parallel": "Golden Pearl",
+   "odds": {
+    "hobby": 43904,
+    "value": 288400,
+    "mania": 2700
+   }
+  },
+  {
+   "label": "Shadow Etch",
+   "set": "Shadow Etch",
+   "parallel": "",
+   "odds": {
+    "hobby": 243,
+    "value": 787
+   }
+  },
+  {
+   "label": "Shadow Etch Superfractor",
+   "set": "Shadow Etch",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 43904,
+    "value": 288400,
+    "mania": 2700
+   }
+  },
+  {
+   "label": "Topps x Sesame Street",
+   "set": "Topps x Sesame Street",
+   "parallel": "",
+   "odds": {
+    "hobby": 6333,
+    "value": 86520,
+    "mania": 540
+   }
+  },
+  {
+   "label": "Topps x Sesame Street Character Color-Match Refractor",
+   "set": "Topps x Sesame Street",
+   "parallel": "Character Color-Match Refractor",
+   "odds": {
+    "hobby": 41160,
+    "value": 144200,
+    "mania": 1350
+   }
+  },
+  {
+   "label": "Topps x Sesame Street Superfractor",
+   "set": "Topps x Sesame Street",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 219520,
+    "value": 865200,
+    "mania": 2700
+   }
+  },
+  {
+   "label": "MLS Trophy Superfractor",
+   "set": "MLS Trophy",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 658560
+   }
+  },
+  {
+   "label": "The Grail",
+   "set": "The Grail",
+   "parallel": "",
+   "odds": {
+    "hobby": 9147
+   }
+  },
+  {
+   "label": "Chrome Autographs",
+   "set": "Chrome Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 423,
+    "value": 342
+   }
+  },
+  {
+   "label": "Chrome Autographs Aqua Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 138,
+    "value": 15179
+   }
+  },
+  {
+   "label": "Chrome Autographs Aqua Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Aqua Wave",
+   "odds": {
+    "hobby": 243
+   }
+  },
+  {
+   "label": "Chrome Autographs Blue Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 91,
+    "value": 11692
+   }
+  },
+  {
+   "label": "Chrome Autographs Blue Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Blue Wave",
+   "odds": {
+    "hobby": 94
+   }
+  },
+  {
+   "label": "Chrome Autographs Green Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 127,
+    "value": 32045
+   }
+  },
+  {
+   "label": "Chrome Autographs Green Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Green Wave",
+   "odds": {
+    "hobby": 132
+   }
+  },
+  {
+   "label": "Chrome Autographs Mania Red/White/Blue X-Fractor",
+   "set": "Chrome Autographs",
+   "parallel": "Mania Red/White/Blue X-Fractor",
+   "odds": {
+    "mania": 12
+   }
+  },
+  {
+   "label": "Chrome Autographs Purple Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 158,
+    "value": 3170
+   }
+  },
+  {
+   "label": "Chrome Autographs Purple Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Purple Wave",
+   "odds": {
+    "hobby": 153
+   }
+  },
+  {
+   "label": "Chrome Autographs Gold Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 236,
+    "value": 1834
+   }
+  },
+  {
+   "label": "Chrome Autographs Gold Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Gold Wave",
+   "odds": {
+    "hobby": 205
+   }
+  },
+  {
+   "label": "Chrome Autographs Mania Red/White/Blue Shimmer",
+   "set": "Chrome Autographs",
+   "parallel": "Mania Red/White/Blue Shimmer",
+   "odds": {
+    "mania": 18
+   }
+  },
+  {
+   "label": "Chrome Autographs Orange Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 490,
+    "value": 2121
+   }
+  },
+  {
+   "label": "Chrome Autographs Orange Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Orange Wave",
+   "odds": {
+    "hobby": 376
+   }
+  },
+  {
+   "label": "Chrome Autographs Mania Red/White/Blue Pulsar",
+   "set": "Chrome Autographs",
+   "parallel": "Mania Red/White/Blue Pulsar",
+   "odds": {
+    "mania": 34
+   }
+  },
+  {
+   "label": "Chrome Autographs Xi Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Xi Refractor",
+   "odds": {
+    "hobby": 842
+   }
+  },
+  {
+   "label": "Chrome Autographs Black Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1087,
+    "value": 7524
+   }
+  },
+  {
+   "label": "Chrome Autographs Black Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Black Wave",
+   "odds": {
+    "hobby": 927
+   }
+  },
+  {
+   "label": "Chrome Autographs Mania Red/White/Blue Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Mania Red/White/Blue Refractor",
+   "odds": {
+    "mania": 82
+   }
+  },
+  {
+   "label": "Chrome Autographs Red Refractor",
+   "set": "Chrome Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 2021,
+    "value": 24720
+   }
+  },
+  {
+   "label": "Chrome Autographs Red Wave",
+   "set": "Chrome Autographs",
+   "parallel": "Red Wave",
+   "odds": {
+    "hobby": 1825
+   }
+  },
+  {
+   "label": "Chrome Autographs Superfractor",
+   "set": "Chrome Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 9408,
+    "value": 288400
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Green Refractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 1136
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Purple Refractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 751
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Gold Refractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 845
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Orange Refractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1689
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Black Refractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 3944
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Red Refractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 7935
+   }
+  },
+  {
+   "label": "Summer Clash Autographs Superfractor",
+   "set": "Summer Clash Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 38739
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Green Sparkle",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Green Sparkle",
+   "odds": {
+    "mania": 42
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Purple Sparkle",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Purple Sparkle",
+   "odds": {
+    "mania": 56
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Gold Sparkle",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Gold Sparkle",
+   "odds": {
+    "mania": 52
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Orange Sparkle",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Orange Sparkle",
+   "odds": {
+    "mania": 88
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Black Sparkle",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Black Sparkle",
+   "odds": {
+    "mania": 219
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Red Sparkle",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Red Sparkle",
+   "odds": {
+    "mania": 437
+   }
+  },
+  {
+   "label": "MLS All-timers Autographs Superfractor",
+   "set": "MLS All-Timers Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "mania": 2135
+   }
+  },
+  {
+   "label": "Mania Autographs",
+   "set": "Mania Autographs",
+   "parallel": "",
+   "odds": {
+    "mania": 688
+   }
+  },
+  {
+   "label": "Mania Autographs Black Prism",
+   "set": "Mania Autographs",
+   "parallel": "Black Prism",
+   "odds": {
+    "mania": 1040
+   }
+  },
+  {
+   "label": "Mania Autographs Red Lava",
+   "set": "Mania Autographs",
+   "parallel": "Red Lava",
+   "odds": {
+    "mania": 2028
+   }
+  },
+  {
+   "label": "Mania Autographs Black Lava",
+   "set": "Mania Autographs",
+   "parallel": "Black Lava",
+   "odds": {
+    "mania": 3380
+   }
+  },
+  {
+   "label": "Mania Autographs Pink Lava",
+   "set": "Mania Autographs",
+   "parallel": "Pink Lava",
+   "odds": {
+    "mania": 5070
+   }
+  },
+  {
+   "label": "Mania Autographs Superfractor",
+   "set": "Mania Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "mania": 10140
+   }
+  },
+  {
+   "label": "MLS Renaissance Autographs",
+   "set": "MLS Renaissance Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 2902,
+    "mania": 624
+   }
+  },
+  {
+   "label": "MLS Renaissance Autographs Gold",
+   "set": "MLS Renaissance Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5629,
+    "mania": 1352
+   }
+  },
+  {
+   "label": "MLS Renaissance Autographs Ruby",
+   "set": "MLS Renaissance Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 11355,
+    "mania": 2704
+   }
+  },
+  {
+   "label": "MLS Renaissance Autographs Platinum",
+   "set": "MLS Renaissance Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 54880,
+    "mania": 13520
+   }
+  },
+  {
+   "label": "Chrome Dual Autographs",
+   "set": "Chrome Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 3245,
+    "value": 21630
+   }
+  },
+  {
+   "label": "Chrome Dual Autographs Orange Refractor",
+   "set": "Chrome Dual Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3008
+   }
+  },
+  {
+   "label": "Chrome Dual Autographs Black Refractor",
+   "set": "Chrome Dual Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 6720
+   }
+  },
+  {
+   "label": "Chrome Dual Autographs Red Refractor",
+   "set": "Chrome Dual Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 13440
+   }
+  },
+  {
+   "label": "Chrome Dual Autographs Superfractor",
+   "set": "Chrome Dual Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 59870
+   }
+  },
+  {
+   "label": "National Pairings Dual Autographs",
+   "set": "National Pairings Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 32928
+   }
+  },
+  {
+   "label": "National Pairings Dual Autographs Red Refractor",
+   "set": "National Pairings Dual Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 43904
+   }
+  },
+  {
+   "label": "National Pairings Dual Autographs Superfractor",
+   "set": "National Pairings Dual Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 219520
+   }
+  },
+  {
+   "label": "MLS Debut Patch Autographs",
+   "set": "MLS Debut Patch Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 17331
+   }
+  },
+  {
+   "label": "MLS Country Patch Autographed Relic Cards",
+   "set": "MLS Country Patch Autographed Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 36587
+   }
+  }
+ ]
+}
