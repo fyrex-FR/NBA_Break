@@ -5,9 +5,10 @@ import os
 import re
 from typing import List, Dict, Optional
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 
+from ..services.admin_guard import require_admin
 from ..services.analysis_engine import load_master_data, enrich_dataframe, normalize_box_type_text
 from ..services.r2_storage import get_r2_config, is_r2_configured, read_r2_json, write_r2_json
 from ..services.sports_config import get_effective_exact_category_by_sport
@@ -189,7 +190,7 @@ def detect_card_types(req: DetectRequest):
     return DetectionResponse(candidates=candidates, files=files)
 
 
-@router.post("/save")
+@router.post("/save", dependencies=[Depends(require_admin)])
 def save_overrides(req: SaveOverridesRequest):
     """Save updated auto_mem and case_hit overrides for a sport."""
     overrides_root = _load_overrides()

@@ -45,6 +45,33 @@ async function fetchJSON<T>(url: string, init?: RequestInit): Promise<T> {
   return res.json()
 }
 
+const ADMIN_TOKEN_KEY = 'noclim-admin-token'
+
+/**
+ * Écriture sur les données partagées (import, détection, odds, Marvel) : l'API
+ * exige le token admin. Demandé une seule fois par appareil, puis mémorisé ;
+ * redemandé s'il est refusé.
+ */
+async function adminFetch<T>(url: string, init: RequestInit): Promise<T> {
+  for (let attempt = 0; ; attempt++) {
+    let token = localStorage.getItem(ADMIN_TOKEN_KEY)
+    if (!token) {
+      token = window.prompt(attempt ? 'Token refusé. Token admin :' : 'Token admin (demandé une seule fois sur cet appareil) :')?.trim() || null
+      if (!token) throw new Error('Token admin requis pour enregistrer.')
+      localStorage.setItem(ADMIN_TOKEN_KEY, token)
+    }
+    const res = await fetch(`${BASE}${url}`, { ...init, headers: { ...init.headers, 'X-Admin-Token': token } })
+    if (res.ok) return res.json()
+    if (res.status === 401) localStorage.removeItem(ADMIN_TOKEN_KEY)
+    if (res.status !== 401 || attempt >= 2) {
+      const body = await res.json().catch(() => ({}))
+      throw new Error(body.detail || `HTTP ${res.status}`)
+    }
+  }
+}
+
+const JSON_HEADERS = { 'Content-Type': 'application/json' }
+
 // ---------------------------------------------------------------------------
 // Sports
 // ---------------------------------------------------------------------------
@@ -211,12 +238,7 @@ export async function uploadChecklist(
   form.append('sport_key', sportKey)
   form.append('overwrite', String(overwrite))
 
-  const res = await fetch(`${BASE}/upload`, { method: 'POST', body: form })
-  if (!res.ok) {
-    const body = await res.json().catch(() => ({}))
-    throw new Error(body.detail || `Upload failed: HTTP ${res.status}`)
-  }
-  return res.json()
+  return adminFetch('/upload', { method: 'POST', body: form })
 }
 
 // ---------------------------------------------------------------------------
@@ -308,7 +330,7 @@ export function smartConfirm(params: {
   rows: { Player: string; Team: string; 'Box Type': string; Numbering: string }[]
   overwrite?: boolean
 }): Promise<{ status: string; checklist_id: string; checklist_name: string; rows: number }> {
-  return fetchJSON('/upload/smart/confirm', { method: 'POST', body: JSON.stringify(params) })
+  return adminFetch('/upload/smart/confirm', { method: 'POST', headers: JSON_HEADERS, body: JSON.stringify(params) })
 }
 
 export function deleteChecklist(sportKey: string, checklistId: string, adminToken: string): Promise<{ status: string; checklist_id: string; rows_removed: number }> {
@@ -338,8 +360,9 @@ export function saveOverrides(
   if (scopedMem) body.scoped_mem = scopedMem
   if (scopedAutoMem) body.scoped_auto_mem = scopedAutoMem
   if (scopedCaseHit) body.scoped_case_hit = scopedCaseHit
-  return fetchJSON('/overrides/save', {
+  return adminFetch('/overrides/save', {
     method: 'POST',
+    headers: JSON_HEADERS,
     body: JSON.stringify(body),
   })
 }
@@ -360,8 +383,9 @@ export function fetchMarvelAttributions(params: {
 }
 
 export function saveMarvelAttributions(items: MarvelAttributionCard[]): Promise<{ status: string; overrides_count: number }> {
-  return fetchJSON('/marvel/attributions/save', {
+  return adminFetch('/marvel/attributions/save', {
     method: 'POST',
+    headers: JSON_HEADERS,
     body: JSON.stringify({ items }),
   })
 }
@@ -420,8 +444,9 @@ export function saveOddsMapping(
   checklistId: string,
   mapping: Record<string, string>,
 ): Promise<OddsMappingSaveResponse> {
-  return fetchJSON('/odds/mapping/save', {
+  return adminFetch('/odds/mapping/save', {
     method: 'POST',
+    headers: JSON_HEADERS,
     body: JSON.stringify({ sport_key: sportKey, checklist_id: checklistId, mapping }),
   })
 }

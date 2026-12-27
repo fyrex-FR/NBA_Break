@@ -4,9 +4,10 @@ import json
 import os
 from typing import Optional
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 
+from ..services.admin_guard import require_admin
 from ..services.analysis_engine import enrich_dataframe
 from ..services.card_logic import HIT_TYPE_AUTO, HIT_TYPE_AUTO_MEM, HIT_TYPE_MEM
 from ..services.checklist_aliases import equivalent_checklist_ids, load_checklist_aliases
@@ -165,7 +166,7 @@ def detect_marvel_attributions(req: MarvelAttributionDetectRequest):
     return MarvelAttributionDetectResponse(cards=cards, overrides_count=len(items))
 
 
-@router.post("/save")
+@router.post("/save", dependencies=[Depends(require_admin)])
 def save_marvel_attribution_overrides(req: MarvelAttributionSaveRequest):
     root = load_marvel_attributions()
     items = attribution_items(root)

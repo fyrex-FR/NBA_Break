@@ -2,9 +2,10 @@
 
 import os
 from io import BytesIO
-from fastapi import APIRouter, HTTPException, UploadFile, File, Form, Header
+from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, Form, Header
 from typing import Optional
 
+from ..services.admin_guard import require_admin
 from ..services.sports_config import get_sport_profile
 from ..services.data_pipeline import (
     read_uploaded_checklist,
@@ -33,7 +34,7 @@ import pandas as pd
 router = APIRouter(prefix="/api", tags=["upload"])
 
 
-@router.post("/upload")
+@router.post("/upload", dependencies=[Depends(require_admin)])
 async def upload_checklist(
     file: UploadFile = File(...),
     sport_key: str = Form(...),

@@ -1,11 +1,12 @@
 """Smart upload via Gemini Flash — preview then confirm."""
 
-from fastapi import APIRouter, HTTPException, UploadFile, File, Form
+from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, Form
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 from typing import Optional
 import pandas as pd
 
+from ..services.admin_guard import require_admin
 from ..services.gemini_parser import parse_with_gemini, parse_excel_beckett
 from ..services.marvel_parser import parse_marvel_checklist
 from ..services.data_pipeline import (
@@ -83,7 +84,7 @@ async def smart_preview(
     }
 
 
-@router.post("/upload/smart/confirm")
+@router.post("/upload/smart/confirm", dependencies=[Depends(require_admin)])
 async def smart_confirm(body: SmartConfirmRequest):
     """Write the confirmed rows to R2 master parquet."""
     config = get_r2_config()

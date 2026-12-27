@@ -1,8 +1,9 @@
 """Odds Topps endpoints — badges de disponibilité, feuille d'odds, mapping Box Type <-> set."""
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 
 from ..models.schemas import OddsBadgesRequest, OddsMappingDetectRequest, OddsMappingSaveRequest
+from ..services.admin_guard import require_admin
 from ..services.analysis_engine import load_master_data
 from ..services.checklist_aliases import canonical_checklist_id, load_checklist_aliases
 from ..services.data_pipeline import master_parquet_key_for_sport
@@ -123,7 +124,7 @@ def detect_odds_mapping(req: OddsMappingDetectRequest):
     return {"sport_key": req.sport_key, "checklists": checklists}
 
 
-@router.post("/mapping/save")
+@router.post("/mapping/save", dependencies=[Depends(require_admin)])
 def save_odds_mapping(req: OddsMappingSaveRequest):
     """Écrit app/odds_mappings.json avec les corrections manuelles Box Type -> set root."""
     mappings_root = load_odds_mappings()

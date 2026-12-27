@@ -7,9 +7,10 @@ import os
 from collections import Counter
 
 import httpx
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
+from ..services.admin_guard import require_admin
 from ..services.voggt_client import VoggtError
 from ..services.audit_engine import audit_show
 from ..services import box_prices
@@ -180,7 +181,7 @@ def get_box_prices():
     return box_prices.get_all()
 
 
-@router.put("/box-prices")
+@router.put("/box-prices", dependencies=[Depends(require_admin)])
 def update_box_prices(data: dict):
     """Replace the box price reference table."""
     box_prices.save_prices(data)
