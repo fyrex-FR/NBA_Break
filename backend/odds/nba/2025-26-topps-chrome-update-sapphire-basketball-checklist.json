@@ -1,0 +1,291 @@
+{
+ "version": 1,
+ "sport": "nba",
+ "checklist_id": "2025-26-topps-chrome-update-sapphire-basketball-checklist",
+ "product_label": "2025-26 Topps Chrome Update Basketball Sapphire",
+ "source": "Topps — feuille d'odds officielle (PDF topps.com/pages/odds)",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Sapphire",
+   "set": "Base",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Base Sapphire Purple",
+   "set": "Base",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Base Sapphire Gold",
+   "set": "Base",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Base Sapphire Orange",
+   "set": "Base",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 17
+   }
+  },
+  {
+   "label": "Base Sapphire Black",
+   "set": "Base",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 42
+   }
+  },
+  {
+   "label": "Base Sapphire Red",
+   "set": "Base",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 84
+   }
+  },
+  {
+   "label": "Base Sapphire Padpardascha",
+   "set": "Base",
+   "parallel": "Padpardascha",
+   "odds": {
+    "hobby": 418
+   }
+  },
+  {
+   "label": "Topps Chrome Autographs Sapphire Gold",
+   "set": "Topps Chrome Autographs",
+   "parallel": "Sapphire Gold",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Topps Chrome Autographs Sapphire Orange",
+   "set": "Topps Chrome Autographs",
+   "parallel": "Sapphire Orange",
+   "odds": {
+    "hobby": 47
+   }
+  },
+  {
+   "label": "Topps Chrome Autographs Sapphire Black",
+   "set": "Topps Chrome Autographs",
+   "parallel": "Sapphire Black",
+   "odds": {
+    "hobby": 103
+   }
+  },
+  {
+   "label": "Topps Chrome Autographs Sapphire Red",
+   "set": "Topps Chrome Autographs",
+   "parallel": "Sapphire Red",
+   "odds": {
+    "hobby": 203
+   }
+  },
+  {
+   "label": "Topps Chrome Autographs Sapphire Padpardascha",
+   "set": "Topps Chrome Autographs",
+   "parallel": "Sapphire Padpardascha",
+   "odds": {
+    "hobby": 1046
+   }
+  },
+  {
+   "label": "Havoc Marks Sapphire Gold",
+   "set": "Havoc Marks",
+   "parallel": "Sapphire Gold",
+   "odds": {
+    "hobby": 77
+   }
+  },
+  {
+   "label": "Havoc Marks Sapphire Orange",
+   "set": "Havoc Marks",
+   "parallel": "Sapphire Orange",
+   "odds": {
+    "hobby": 147
+   }
+  },
+  {
+   "label": "Havoc Marks Sapphire Black",
+   "set": "Havoc Marks",
+   "parallel": "Sapphire Black",
+   "odds": {
+    "hobby": 364
+   }
+  },
+  {
+   "label": "Havoc Marks Sapphire Red",
+   "set": "Havoc Marks",
+   "parallel": "Sapphire Red",
+   "odds": {
+    "hobby": 732
+   }
+  },
+  {
+   "label": "Havoc Marks Sapphire Padpardascha",
+   "set": "Havoc Marks",
+   "parallel": "Sapphire Padpardascha",
+   "odds": {
+    "hobby": 3661
+   }
+  },
+  {
+   "label": "1980-81 Topps Basketball Autographs Sapphire Gold",
+   "set": "1980-81 Topps Basketball Autographs",
+   "parallel": "Sapphire Gold",
+   "odds": {
+    "hobby": 86
+   }
+  },
+  {
+   "label": "1980-81 Topps Basketball Autographs Sapphire Orange",
+   "set": "1980-81 Topps Basketball Autographs",
+   "parallel": "Sapphire Orange",
+   "odds": {
+    "hobby": 88
+   }
+  },
+  {
+   "label": "1980-81 Topps Basketball Autographs Sapphire Black",
+   "set": "1980-81 Topps Basketball Autographs",
+   "parallel": "Sapphire Black",
+   "odds": {
+    "hobby": 192
+   }
+  },
+  {
+   "label": "1980-81 Topps Basketball Autographs Sapphire Red",
+   "set": "1980-81 Topps Basketball Autographs",
+   "parallel": "Sapphire Red",
+   "odds": {
+    "hobby": 375
+   }
+  },
+  {
+   "label": "1980-81 Topps Basketball Autographs Sapphire Padpardascha",
+   "set": "1980-81 Topps Basketball Autographs",
+   "parallel": "Sapphire Padpardascha",
+   "odds": {
+    "hobby": 1873
+   }
+  },
+  {
+   "label": "Future Stars Autographs Sapphire Gold",
+   "set": "Future Stars Autographs",
+   "parallel": "Sapphire Gold",
+   "odds": {
+    "hobby": 162
+   }
+  },
+  {
+   "label": "Future Stars Autographs Sapphire Orange",
+   "set": "Future Stars Autographs",
+   "parallel": "Sapphire Orange",
+   "odds": {
+    "hobby": 230
+   }
+  },
+  {
+   "label": "Future Stars Autographs Sapphire Black",
+   "set": "Future Stars Autographs",
+   "parallel": "Sapphire Black",
+   "odds": {
+    "hobby": 575
+   }
+  },
+  {
+   "label": "Future Stars Autographs Sapphire Red",
+   "set": "Future Stars Autographs",
+   "parallel": "Sapphire Red",
+   "odds": {
+    "hobby": 1074
+   }
+  },
+  {
+   "label": "Future Stars Autographs Sapphire Padpardascha",
+   "set": "Future Stars Autographs",
+   "parallel": "Sapphire Padpardascha",
+   "odds": {
+    "hobby": 5035
+   }
+  },
+  {
+   "label": "Infinite Sapphire",
+   "set": "Infinite Sapphire",
+   "parallel": "",
+   "odds": {
+    "hobby": 160
+   }
+  },
+  {
+   "label": "Sapphire Selections",
+   "set": "Sapphire Selections",
+   "parallel": "",
+   "odds": {
+    "hobby": 11
+   }
+  },
+  {
+   "label": "Sapphire Selections Gold",
+   "set": "Sapphire Selections",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 84
+   }
+  },
+  {
+   "label": "Sapphire Selections Orange",
+   "set": "Sapphire Selections",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 167
+   }
+  },
+  {
+   "label": "Sapphire Selections Black",
+   "set": "Sapphire Selections",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 418
+   }
+  },
+  {
+   "label": "Sapphire Selections Red",
+   "set": "Sapphire Selections",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 835
+   }
+  },
+  {
+   "label": "Sapphire Selections Sapphire Padpardascha",
+   "set": "Sapphire Selections",
+   "parallel": "Sapphire Padpardascha",
+   "odds": {
+    "hobby": 4175
+   }
+  }
+ ]
+}
