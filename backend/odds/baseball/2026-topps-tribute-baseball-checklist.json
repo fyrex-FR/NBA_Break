@@ -1,0 +1,1163 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-tribute-baseball-checklist",
+ "product_label": "2026 Topps Tribute Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 6
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards",
+   "set": "Base Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Base Cards Blue",
+   "set": "Base Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 11
+   }
+  },
+  {
+   "label": "Base Cards Green",
+   "set": "Base Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Base Cards Purple",
+   "set": "Base Cards",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 21
+   }
+  },
+  {
+   "label": "Base Cards Gold",
+   "set": "Base Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Base Cards Orange",
+   "set": "Base Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 62
+   }
+  },
+  {
+   "label": "Base Cards Pink",
+   "set": "Base Cards",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 153
+   }
+  },
+  {
+   "label": "Base Cards Red",
+   "set": "Base Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 306
+   }
+  },
+  {
+   "label": "Base Cards Black",
+   "set": "Base Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 1535
+   }
+  },
+  {
+   "label": "Base Cards Printing Plates",
+   "set": "Base Cards",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 386
+   }
+  },
+  {
+   "label": "Tribute Career Achievement Award Continuity Insert",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds",
+   "parallel": "",
+   "odds": {
+    "hobby": 153
+   }
+  },
+  {
+   "label": "Tribute Career Achievement Award Continuity Insert Orange",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 306
+   }
+  },
+  {
+   "label": "Tribute Career Achievement Award Continuity Insert Pink",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 764
+   }
+  },
+  {
+   "label": "Tribute Career Achievement Award Continuity Insert Red",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1535
+   }
+  },
+  {
+   "label": "Tribute Career Achievement Award Continuity Insert Black",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 8666
+   }
+  },
+  {
+   "label": "Tribute Autographs",
+   "set": "Tribute Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Tribute Autographs Blue",
+   "set": "Tribute Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 17
+   }
+  },
+  {
+   "label": "Tribute Autographs Green",
+   "set": "Tribute Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 21
+   }
+  },
+  {
+   "label": "Tribute Autographs Purple",
+   "set": "Tribute Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Tribute Autographs Gold",
+   "set": "Tribute Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 32
+   }
+  },
+  {
+   "label": "Tribute Autographs Orange",
+   "set": "Tribute Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 58
+   }
+  },
+  {
+   "label": "Tribute Autographs Pink",
+   "set": "Tribute Autographs",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 144
+   }
+  },
+  {
+   "label": "Tribute Autographs Red",
+   "set": "Tribute Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 292
+   }
+  },
+  {
+   "label": "Tribute Autographs Black",
+   "set": "Tribute Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 1431
+   }
+  },
+  {
+   "label": "Tribute Autographs Printing Plates",
+   "set": "Tribute Autographs",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 383
+   }
+  },
+  {
+   "label": "Crest Calligraphy",
+   "set": "Crest Calligraphy",
+   "parallel": "",
+   "odds": {
+    "hobby": 43
+   }
+  },
+  {
+   "label": "Crest Calligraphy Blue",
+   "set": "Crest Calligraphy",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 57
+   }
+  },
+  {
+   "label": "Crest Calligraphy Green",
+   "set": "Crest Calligraphy",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 52
+   }
+  },
+  {
+   "label": "Crest Calligraphy Purple",
+   "set": "Crest Calligraphy",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 65
+   }
+  },
+  {
+   "label": "Crest Calligraphy Gold",
+   "set": "Crest Calligraphy",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 92
+   }
+  },
+  {
+   "label": "Crest Calligraphy Orange",
+   "set": "Crest Calligraphy",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 172
+   }
+  },
+  {
+   "label": "Crest Calligraphy Pink",
+   "set": "Crest Calligraphy",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 427
+   }
+  },
+  {
+   "label": "Crest Calligraphy Red",
+   "set": "Crest Calligraphy",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 852
+   }
+  },
+  {
+   "label": "Crest Calligraphy Black",
+   "set": "Crest Calligraphy",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 5080
+   }
+  },
+  {
+   "label": "Crest Calligraphy Printing Plates",
+   "set": "Crest Calligraphy",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 1281
+   }
+  },
+  {
+   "label": "League Inauguration Autographs",
+   "set": "League Inauguration Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 78
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Purple",
+   "set": "League Inauguration Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 103
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Gold",
+   "set": "League Inauguration Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 155
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Orange",
+   "set": "League Inauguration Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 268
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Pink",
+   "set": "League Inauguration Autographs",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 673
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Red",
+   "set": "League Inauguration Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1328
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Black",
+   "set": "League Inauguration Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 6696
+   }
+  },
+  {
+   "label": "League Inauguration Autographs Printing Plates",
+   "set": "League Inauguration Autographs",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 1674
+   }
+  },
+  {
+   "label": "Tribute to Topps",
+   "set": "Tribute To Topps",
+   "parallel": "",
+   "odds": {
+    "hobby": 427
+   }
+  },
+  {
+   "label": "Tribute to Topps Green",
+   "set": "Tribute To Topps",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 379
+   }
+  },
+  {
+   "label": "Tribute to Topps Purple",
+   "set": "Tribute To Topps",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 507
+   }
+  },
+  {
+   "label": "Tribute to Topps Gold",
+   "set": "Tribute To Topps",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 332
+   }
+  },
+  {
+   "label": "Tribute to Topps Orange",
+   "set": "Tribute To Topps",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 471
+   }
+  },
+  {
+   "label": "Tribute to Topps Pink",
+   "set": "Tribute To Topps",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 933
+   }
+  },
+  {
+   "label": "Tribute to Topps Red",
+   "set": "Tribute To Topps",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1865
+   }
+  },
+  {
+   "label": "Tribute to Topps Black",
+   "set": "Tribute To Topps",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 9207
+   }
+  },
+  {
+   "label": "Tribute to Topps Printing Plates",
+   "set": "Tribute To Topps",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 2376
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Green",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 168
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Purple",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 226
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Gold",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 181
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Orange",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 251
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Pink",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 500
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Red",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 996
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Black",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 4911
+   }
+  },
+  {
+   "label": "Pillars of the Game Autographs Printing Plates",
+   "set": "Pillars Of The Game Autographs",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 1316
+   }
+  },
+  {
+   "label": "Tribute to Cleats",
+   "set": "Tribute To Cleats",
+   "parallel": "",
+   "odds": {
+    "hobby": 302
+   }
+  },
+  {
+   "label": "Tribute to Cleats Gold",
+   "set": "Tribute To Cleats",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 501
+   }
+  },
+  {
+   "label": "Tribute to Cleats Orange",
+   "set": "Tribute To Cleats",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 619
+   }
+  },
+  {
+   "label": "Tribute to Cleats Pink",
+   "set": "Tribute To Cleats",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 1535
+   }
+  },
+  {
+   "label": "Tribute to Cleats Red",
+   "set": "Tribute To Cleats",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 3135
+   }
+  },
+  {
+   "label": "Tribute to Cleats Black",
+   "set": "Tribute To Cleats",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 14732
+   }
+  },
+  {
+   "label": "Tribute to Cleats Printing Plates",
+   "set": "Tribute To Cleats",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 3778
+   }
+  },
+  {
+   "label": "Calling the Shots Dual Autographs",
+   "set": "Calling The Shot Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 392
+   }
+  },
+  {
+   "label": "Calling the Shots Dual Autographs Pink",
+   "set": "Calling The Shot Dual Autographs",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 996
+   }
+  },
+  {
+   "label": "Calling the Shots Dual Autographs Red",
+   "set": "Calling The Shot Dual Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 2075
+   }
+  },
+  {
+   "label": "Calling the Shots Dual Autographs Black",
+   "set": "Calling The Shot Dual Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 9821
+   }
+  },
+  {
+   "label": "True to the Game",
+   "set": "True To The Game",
+   "parallel": "",
+   "odds": {
+    "hobby": 527
+   }
+  },
+  {
+   "label": "True to the Game Pink",
+   "set": "True To The Game",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 2135
+   }
+  },
+  {
+   "label": "True to the Game Red",
+   "set": "True To The Game",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 3877
+   }
+  },
+  {
+   "label": "True to the Game Black",
+   "set": "True To The Game",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 18414
+   }
+  },
+  {
+   "label": "2026 Tribute Career Achievement Award Continuity",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds Auto",
+   "parallel": "",
+   "odds": {
+    "hobby": 752
+   }
+  },
+  {
+   "label": "2026 Tribute Career Achievement Award Continuity Red",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds Auto",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1488
+   }
+  },
+  {
+   "label": "2026 Tribute Career Achievement Award Continuity Black",
+   "set": "Tribute Career Achievement Award Continuity Barry Bonds Auto",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 7366
+   }
+  },
+  {
+   "label": "Tribute Tandem Dual Autographs",
+   "set": "Tribute Tandem Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 454
+   }
+  },
+  {
+   "label": "Tribute Tandem Dual Autographs Pink",
+   "set": "Tribute Tandem Dual Autographs",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 1488
+   }
+  },
+  {
+   "label": "Tribute Tandem Dual Autographs Red",
+   "set": "Tribute Tandem Dual Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 3069
+   }
+  },
+  {
+   "label": "Tribute Tandem Dual Autographs Black",
+   "set": "Tribute Tandem Dual Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 18414
+   }
+  },
+  {
+   "label": "Tribute to Threads Autograph Relics",
+   "set": "Tribute To Threads Autograph Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 75
+   }
+  },
+  {
+   "label": "Tribute to Threads Autograph Relics Orange",
+   "set": "Tribute To Threads Autograph Relics",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 206
+   }
+  },
+  {
+   "label": "Tribute to Threads Autograph Relics Pink",
+   "set": "Tribute To Threads Autograph Relics",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 516
+   }
+  },
+  {
+   "label": "Tribute to Threads Autograph Relics Red",
+   "set": "Tribute To Threads Autograph Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1031
+   }
+  },
+  {
+   "label": "Tribute to Threads Autograph Relics Black",
+   "set": "Tribute To Threads Autograph Relics",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 5080
+   }
+  },
+  {
+   "label": "Autograph Patches",
+   "set": "Autograph Patches",
+   "parallel": "",
+   "odds": {
+    "hobby": 173
+   }
+  },
+  {
+   "label": "Autograph Patches Orange",
+   "set": "Autograph Patches",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 235
+   }
+  },
+  {
+   "label": "Autograph Patches Pink",
+   "set": "Autograph Patches",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 556
+   }
+  },
+  {
+   "label": "Autograph Patches Red",
+   "set": "Autograph Patches",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1142
+   }
+  },
+  {
+   "label": "Autograph Patches Black",
+   "set": "Autograph Patches",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 5456
+   }
+  },
+  {
+   "label": "Prime Patch Autograph Relics",
+   "set": "Prime Patch Autograph Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 254
+   }
+  },
+  {
+   "label": "Prime Patch Autograph Relics Red",
+   "set": "Prime Patch Autograph Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 477
+   }
+  },
+  {
+   "label": "Prime Patch Autograph Relics Logo",
+   "set": "Prime Patch Autograph Relics",
+   "parallel": "Logo",
+   "odds": {
+    "hobby": 2167
+   }
+  },
+  {
+   "label": "Stamp of Approval",
+   "set": "Stamp Of Approval",
+   "parallel": "",
+   "odds": {
+    "hobby": 26
+   }
+  },
+  {
+   "label": "Stamp of Approval Blue",
+   "set": "Stamp Of Approval",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 28
+   }
+  },
+  {
+   "label": "Stamp of Approval Green",
+   "set": "Stamp Of Approval",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 41
+   }
+  },
+  {
+   "label": "Stamp of Approval Purple",
+   "set": "Stamp Of Approval",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 53
+   }
+  },
+  {
+   "label": "Stamp of Approval Gold",
+   "set": "Stamp Of Approval",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 79
+   }
+  },
+  {
+   "label": "Stamp of Approval Orange",
+   "set": "Stamp Of Approval",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 158
+   }
+  },
+  {
+   "label": "Stamp of Approval Pink",
+   "set": "Stamp Of Approval",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 394
+   }
+  },
+  {
+   "label": "Stamp of Approval Red",
+   "set": "Stamp Of Approval",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 788
+   }
+  },
+  {
+   "label": "Stamp of Approval Black",
+   "set": "Stamp Of Approval",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 3877
+   }
+  },
+  {
+   "label": "Dual Relics",
+   "set": "Dual Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 38
+   }
+  },
+  {
+   "label": "Dual Relics Blue",
+   "set": "Dual Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 44
+   }
+  },
+  {
+   "label": "Dual Relics Green",
+   "set": "Dual Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 61
+   }
+  },
+  {
+   "label": "Dual Relics Purple",
+   "set": "Dual Relics",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 77
+   }
+  },
+  {
+   "label": "Dual Relics Gold",
+   "set": "Dual Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 116
+   }
+  },
+  {
+   "label": "Dual Relics Orange",
+   "set": "Dual Relics",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 214
+   }
+  },
+  {
+   "label": "Dual Relics Pink",
+   "set": "Dual Relics",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 516
+   }
+  },
+  {
+   "label": "Dual Relics Red",
+   "set": "Dual Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1003
+   }
+  },
+  {
+   "label": "Dual Relics Black",
+   "set": "Dual Relics",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 4911
+   }
+  },
+  {
+   "label": "Jumbo Relic",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "",
+   "odds": {
+    "hobby": 40
+   }
+  },
+  {
+   "label": "Jumbo Relic Blue",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 42
+   }
+  },
+  {
+   "label": "Jumbo Relic Green",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Jumbo Relic Purple",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 61
+   }
+  },
+  {
+   "label": "Jumbo Relic Gold",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 88
+   }
+  },
+  {
+   "label": "Jumbo Relic Orange",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 176
+   }
+  },
+  {
+   "label": "Jumbo Relic Pink",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 440
+   }
+  },
+  {
+   "label": "Jumbo Relic Red",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 910
+   }
+  },
+  {
+   "label": "Jumbo Relic Black",
+   "set": "Tribute Jumbo Relic",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 4464
+   }
+  },
+  {
+   "label": "Triple Relics",
+   "set": "Tribute Triple Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 45
+   }
+  },
+  {
+   "label": "Triple Relics Blue",
+   "set": "Tribute Triple Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 50
+   }
+  },
+  {
+   "label": "Triple Relics Green",
+   "set": "Tribute Triple Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 63
+   }
+  },
+  {
+   "label": "Triple Relics Purple",
+   "set": "Tribute Triple Relics",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 77
+   }
+  },
+  {
+   "label": "Triple Relics Gold",
+   "set": "Tribute Triple Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 107
+   }
+  },
+  {
+   "label": "Triple Relics Orange",
+   "set": "Tribute Triple Relics",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 194
+   }
+  },
+  {
+   "label": "Triple Relics Pink",
+   "set": "Tribute Triple Relics",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 516
+   }
+  },
+  {
+   "label": "Triple Relics Red",
+   "set": "Tribute Triple Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1003
+   }
+  },
+  {
+   "label": "Triple Relics Black",
+   "set": "Tribute Triple Relics",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 4752
+   }
+  },
+  {
+   "label": "Tributaries",
+   "set": "Tributaries",
+   "parallel": "",
+   "odds": {
+    "hobby": 54
+   }
+  },
+  {
+   "label": "Tributaries Blue",
+   "set": "Tributaries",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 53
+   }
+  },
+  {
+   "label": "Tributaries Green",
+   "set": "Tributaries",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 80
+   }
+  },
+  {
+   "label": "Tributaries Purple",
+   "set": "Tributaries",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 105
+   }
+  },
+  {
+   "label": "Tributaries Gold",
+   "set": "Tributaries",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 150
+   }
+  },
+  {
+   "label": "Tributaries Orange",
+   "set": "Tributaries",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 300
+   }
+  },
+  {
+   "label": "Tributaries Pink",
+   "set": "Tributaries",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 748
+   }
+  },
+  {
+   "label": "Tributaries Red",
+   "set": "Tributaries",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1504
+   }
+  },
+  {
+   "label": "Tributaries Black",
+   "set": "Tributaries",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 7366
+   }
+  },
+  {
+   "label": "Milestone Relics",
+   "set": "Milestone Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 500
+   }
+  },
+  {
+   "label": "Milestone Relics Jumbo Black Autograph Variation Black",
+   "set": "Milestone Relics Jumbo Black Autograph",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 7366
+   }
+  }
+ ]
+}

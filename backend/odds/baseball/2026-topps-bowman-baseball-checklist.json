@@ -1,0 +1,3686 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-bowman-baseball-checklist",
+ "product_label": "2026 Bowman Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "jumbo",
+   "label": "Jumbo",
+   "channel": "hobby",
+   "group": "jumbo",
+   "packs_per_box": 12
+  },
+  {
+   "key": "breaker",
+   "label": "Breaker",
+   "channel": "hobby",
+   "group": "delight",
+   "packs_per_box": 1
+  },
+  {
+   "key": "mega_cee",
+   "label": "Mega CEE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 6
+  },
+  {
+   "key": "mega_ea",
+   "label": "Mega EA",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 6
+  },
+  {
+   "key": "mega_se",
+   "label": "Mega SE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 6
+  },
+  {
+   "key": "value_cee",
+   "label": "Value CEE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  },
+  {
+   "key": "value_ea",
+   "label": "Value EA",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  },
+  {
+   "key": "value_se",
+   "label": "Value SE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Sky Blue",
+   "set": "Base",
+   "parallel": "Sky Blue",
+   "odds": {
+    "hobby": 268,
+    "jumbo": 77,
+    "value_cee": 214,
+    "value_ea": 213,
+    "value_se": 213
+   }
+  },
+  {
+   "label": "Base Cards Neon Green",
+   "set": "Base",
+   "parallel": "Neon Green",
+   "odds": {
+    "hobby": 335,
+    "jumbo": 97,
+    "value_cee": 266,
+    "value_ea": 267,
+    "value_se": 267
+   }
+  },
+  {
+   "label": "Base Cards Fuchsia",
+   "set": "Base",
+   "parallel": "Fuchsia",
+   "odds": {
+    "hobby": 449,
+    "jumbo": 129,
+    "value_cee": 357,
+    "value_ea": 357,
+    "value_se": 357
+   }
+  },
+  {
+   "label": "Base Cards Purple",
+   "set": "Base",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 536,
+    "jumbo": 155,
+    "value_cee": 431,
+    "value_ea": 427,
+    "value_se": 427
+   }
+  },
+  {
+   "label": "Base Cards Purple Pattern",
+   "set": "Base",
+   "parallel": "Purple Pattern",
+   "odds": {
+    "hobby": 536,
+    "jumbo": 155,
+    "value_cee": 431,
+    "value_ea": 427,
+    "value_se": 427
+   }
+  },
+  {
+   "label": "Base Cards Pink",
+   "set": "Base",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 766,
+    "jumbo": 221,
+    "value_cee": 617,
+    "value_ea": 610,
+    "value_se": 610
+   }
+  },
+  {
+   "label": "Base Cards Blue",
+   "set": "Base",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 894,
+    "jumbo": 257,
+    "value_cee": 713,
+    "value_ea": 711,
+    "value_se": 711
+   }
+  },
+  {
+   "label": "Base Cards Blue Pattern",
+   "set": "Base",
+   "parallel": "Blue Pattern",
+   "odds": {
+    "hobby": 894,
+    "jumbo": 257,
+    "value_cee": 713,
+    "value_ea": 711,
+    "value_se": 711
+   }
+  },
+  {
+   "label": "Base Cards Green",
+   "set": "Base",
+   "parallel": "Green",
+   "odds": {
+    "value_cee": 671,
+    "value_ea": 671,
+    "value_se": 671
+   }
+  },
+  {
+   "label": "Base Cards Green Pattern",
+   "set": "Base",
+   "parallel": "Green Pattern",
+   "odds": {
+    "value_cee": 671,
+    "value_ea": 671,
+    "value_se": 671
+   }
+  },
+  {
+   "label": "Base Cards Yellow",
+   "set": "Base",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 1787,
+    "jumbo": 514,
+    "value_cee": 1425,
+    "value_ea": 1422,
+    "value_se": 1422
+   }
+  },
+  {
+   "label": "Base Cards Yellow Pattern",
+   "set": "Base",
+   "parallel": "Yellow Pattern",
+   "odds": {
+    "hobby": 1787,
+    "jumbo": 514,
+    "value_cee": 1425,
+    "value_ea": 1422,
+    "value_se": 1422
+   }
+  },
+  {
+   "label": "Base Cards Gold",
+   "set": "Base",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2680,
+    "jumbo": 771,
+    "value_cee": 2073,
+    "value_ea": 2133,
+    "value_se": 2132
+   }
+  },
+  {
+   "label": "Base Cards Orange",
+   "set": "Base",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 965
+   }
+  },
+  {
+   "label": "Base Cards Black",
+   "set": "Base",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 2411
+   }
+  },
+  {
+   "label": "Base Cards Black Pattern",
+   "set": "Base",
+   "parallel": "Black Pattern",
+   "odds": {
+    "hobby": 2411
+   }
+  },
+  {
+   "label": "Base Cards Red",
+   "set": "Base",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 26762,
+    "jumbo": 7711,
+    "value_cee": 22800,
+    "value_ea": 21263,
+    "value_se": 21382
+   }
+  },
+  {
+   "label": "Base Cards Platinum Border Rainbow Foil",
+   "set": "Base",
+   "parallel": "Platinum Border Rainbow Foil",
+   "odds": {
+    "hobby": 136956,
+    "jumbo": 38552,
+    "value_ea": 107432,
+    "value_se": 105864
+   }
+  },
+  {
+   "label": "Base Cards Printing Plates",
+   "set": "Base",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 33743,
+    "jumbo": 9638,
+    "value_cee": 22800,
+    "value_ea": 26510,
+    "value_se": 26629
+   }
+  },
+  {
+   "label": "Paper Prospects",
+   "set": "Base - Prospects",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "jumbo": 1,
+    "mega_cee": 1,
+    "mega_ea": 1,
+    "mega_se": 1,
+    "value_cee": 1,
+    "value_ea": 1,
+    "value_se": 1
+   }
+  },
+  {
+   "label": "Paper Prospects Sky Blue",
+   "set": "Base - Prospects",
+   "parallel": "Sky Blue",
+   "odds": {
+    "hobby": 178,
+    "jumbo": 52,
+    "value_cee": 143,
+    "value_ea": 142,
+    "value_se": 142
+   }
+  },
+  {
+   "label": "Paper Prospects Neon Green",
+   "set": "Base - Prospects",
+   "parallel": "Neon Green",
+   "odds": {
+    "hobby": 223,
+    "jumbo": 65,
+    "value_cee": 177,
+    "value_ea": 178,
+    "value_se": 178
+   }
+  },
+  {
+   "label": "Paper Prospects Fuchsia",
+   "set": "Base - Prospects",
+   "parallel": "Fuchsia",
+   "odds": {
+    "hobby": 298,
+    "jumbo": 86,
+    "value_cee": 238,
+    "value_ea": 237,
+    "value_se": 237
+   }
+  },
+  {
+   "label": "Paper Prospects Purple",
+   "set": "Base - Prospects",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 357,
+    "jumbo": 103,
+    "value_cee": 282,
+    "value_ea": 284,
+    "value_se": 284
+   }
+  },
+  {
+   "label": "Paper Prospects Purple Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Purple Pattern",
+   "odds": {
+    "hobby": 360,
+    "jumbo": 104,
+    "value_cee": 287,
+    "value_ea": 287,
+    "value_se": 286
+   }
+  },
+  {
+   "label": "Paper Prospects Pink",
+   "set": "Base - Prospects",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 511,
+    "jumbo": 147,
+    "value_cee": 411,
+    "value_ea": 407,
+    "value_se": 407
+   }
+  },
+  {
+   "label": "Paper Prospects Blue",
+   "set": "Base - Prospects",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 596,
+    "jumbo": 172,
+    "value_cee": 475,
+    "value_ea": 474,
+    "value_se": 474
+   }
+  },
+  {
+   "label": "Paper Prospects Blue Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Blue Pattern",
+   "odds": {
+    "hobby": 596,
+    "jumbo": 172,
+    "value_cee": 475,
+    "value_ea": 474,
+    "value_se": 474
+   }
+  },
+  {
+   "label": "Paper Prospects Green",
+   "set": "Base - Prospects",
+   "parallel": "Green",
+   "odds": {
+    "value_cee": 448,
+    "value_ea": 447,
+    "value_se": 447
+   }
+  },
+  {
+   "label": "Paper Prospects Green Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Green Pattern",
+   "odds": {
+    "value_cee": 448,
+    "value_ea": 447,
+    "value_se": 447
+   }
+  },
+  {
+   "label": "Paper Prospects Yellow",
+   "set": "Base - Prospects",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 1192,
+    "jumbo": 343,
+    "value_cee": 950,
+    "value_ea": 948,
+    "value_se": 948
+   }
+  },
+  {
+   "label": "Paper Prospects Yellow Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Yellow Pattern",
+   "odds": {
+    "hobby": 1192,
+    "jumbo": 343,
+    "value_cee": 950,
+    "value_ea": 948,
+    "value_se": 948
+   }
+  },
+  {
+   "label": "Paper Prospects Gold",
+   "set": "Base - Prospects",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1789,
+    "jumbo": 515,
+    "value_cee": 1520,
+    "value_ea": 1422,
+    "value_se": 1422
+   }
+  },
+  {
+   "label": "Paper Prospects Orange",
+   "set": "Base - Prospects",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 643
+   }
+  },
+  {
+   "label": "Paper Prospects Black",
+   "set": "Base - Prospects",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 1607
+   }
+  },
+  {
+   "label": "Paper Prospects Black Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Black Pattern",
+   "odds": {
+    "hobby": 1607
+   }
+  },
+  {
+   "label": "Paper Prospects Red",
+   "set": "Base - Prospects",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 18049,
+    "jumbo": 5195,
+    "value_cee": 15200,
+    "value_ea": 14175,
+    "value_se": 14255
+   }
+  },
+  {
+   "label": "Paper Prospects Platinum Border Rainbow Foil",
+   "set": "Base - Prospects",
+   "parallel": "Platinum Border Rainbow Foil",
+   "odds": {
+    "hobby": 91304,
+    "jumbo": 27129,
+    "value_ea": 71622,
+    "value_se": 72340
+   }
+  },
+  {
+   "label": "Paper Prospects Printing Plates",
+   "set": "Base - Prospects",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 22496,
+    "jumbo": 6426,
+    "value_cee": 15200,
+    "value_ea": 17906,
+    "value_se": 17862
+   }
+  },
+  {
+   "label": "Chrome Prospects",
+   "set": "Base - Chrome Prospects",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "jumbo": 1,
+    "breaker": 1,
+    "mega_cee": 1,
+    "mega_ea": 1,
+    "mega_se": 1,
+    "value_cee": 1,
+    "value_ea": 1,
+    "value_se": 1
+   }
+  },
+  {
+   "label": "Chrome Prospects League Logofractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "League Logofractor",
+   "odds": {
+    "hobby": 241
+   }
+  },
+  {
+   "label": "Chrome Prospects Mini Diamond",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Mini Diamond",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Chrome Prospects Lazer Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Lazer Refractor",
+   "odds": {
+    "mega_cee": 4,
+    "mega_ea": 3,
+    "mega_se": 3
+   }
+  },
+  {
+   "label": "Chrome Prospects X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "X-Fractor",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Chrome Prospects Gum Ball Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gum Ball Refractor",
+   "odds": {
+    "hobby": 1455
+   }
+  },
+  {
+   "label": "Chrome Prospects Sunflower Seeds Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Sunflower Seeds Refractor",
+   "odds": {
+    "hobby": 1454
+   }
+  },
+  {
+   "label": "Chrome Prospects Peanuts Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Peanuts Refractor",
+   "odds": {
+    "hobby": 1540
+   }
+  },
+  {
+   "label": "Chrome Prospects Pop Corn Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Pop Corn Refractor",
+   "odds": {
+    "hobby": 1540
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Refractor",
+   "odds": {
+    "hobby": 10,
+    "jumbo": 13,
+    "value_cee": 7,
+    "value_ea": 6,
+    "value_se": 7
+   }
+  },
+  {
+   "label": "Chrome Prospects Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 178,
+    "jumbo": 60,
+    "breaker": 29,
+    "value_cee": 139,
+    "value_ea": 139,
+    "value_se": 139
+   }
+  },
+  {
+   "label": "Chrome Prospects Lava",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Lava",
+   "odds": {
+    "hobby": 223,
+    "jumbo": 75,
+    "breaker": 37,
+    "value_cee": 173,
+    "value_ea": 174,
+    "value_se": 174
+   }
+  },
+  {
+   "label": "Chrome Prospects Wave",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Wave",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Chrome Prospects Speckle",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Speckle",
+   "odds": {
+    "hobby": 298,
+    "jumbo": 100,
+    "breaker": 49,
+    "value_cee": 234,
+    "value_ea": 233,
+    "value_se": 233
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 357,
+    "jumbo": 119,
+    "breaker": 58,
+    "value_cee": 282,
+    "value_ea": 278,
+    "value_se": 278
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple Raywave",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple Raywave",
+   "odds": {
+    "hobby": 357,
+    "jumbo": 119,
+    "breaker": 58,
+    "value_cee": 282,
+    "value_ea": 278,
+    "value_se": 278
+   }
+  },
+  {
+   "label": "Chrome Prospects Purple Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Purple Geometric",
+   "odds": {
+    "breaker": 1
+   }
+  },
+  {
+   "label": "Chrome Prospects Fuschia Wave Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Fuschia Wave Refractor",
+   "odds": {
+    "hobby": 172,
+    "jumbo": 49,
+    "breaker": 138
+   }
+  },
+  {
+   "label": "Chrome Prospects Fuschia Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Fuschia Refractor",
+   "odds": {
+    "hobby": 449,
+    "jumbo": 150,
+    "breaker": 73,
+    "value_cee": 354,
+    "value_ea": 350,
+    "value_se": 350
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Fuschia Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Fuschia Refractor",
+   "odds": {
+    "hobby": 449,
+    "jumbo": 150,
+    "breaker": 73,
+    "value_cee": 354,
+    "value_ea": 350,
+    "value_se": 350
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Geometric",
+   "odds": {
+    "breaker": 2
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 596,
+    "jumbo": 199,
+    "breaker": 97,
+    "value_cee": 475,
+    "value_ea": 465,
+    "value_se": 465
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Shimmer",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Shimmer",
+   "odds": {
+    "hobby": 596,
+    "jumbo": 199,
+    "breaker": 97,
+    "value_cee": 475,
+    "value_ea": 465,
+    "value_se": 465
+   }
+  },
+  {
+   "label": "Chrome Prospects Blue Raywave",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Blue Raywave",
+   "odds": {
+    "hobby": 108
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Blue Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Blue Refractor",
+   "odds": {
+    "hobby": 596,
+    "jumbo": 199,
+    "breaker": 97,
+    "value_cee": 475,
+    "value_ea": 465,
+    "value_se": 465
+   }
+  },
+  {
+   "label": "Chrome Prospects Aqua X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Aqua X-Fractor",
+   "odds": {
+    "hobby": 273,
+    "jumbo": 78,
+    "breaker": 219
+   }
+  },
+  {
+   "label": "Chrome Prospects Aqua Shimmer",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Aqua Shimmer",
+   "odds": {
+    "hobby": 273,
+    "jumbo": 78,
+    "breaker": 219
+   }
+  },
+  {
+   "label": "Chrome Prospects Aqua Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Aqua Geometric",
+   "odds": {
+    "breaker": 2
+   }
+  },
+  {
+   "label": "Chrome Prospects Steel Metal",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Steel Metal",
+   "odds": {
+    "hobby": 894,
+    "jumbo": 298,
+    "breaker": 146,
+    "value_cee": 691,
+    "value_ea": 697,
+    "value_se": 697
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 448,
+    "value_ea": 447,
+    "value_se": 447
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Grass",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Grass",
+   "odds": {
+    "hobby": 903,
+    "jumbo": 301,
+    "breaker": 147,
+    "value_cee": 691,
+    "value_ea": 704,
+    "value_se": 704
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Shimmer",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Shimmer",
+   "odds": {
+    "value_cee": 448,
+    "value_ea": 447,
+    "value_se": 447
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Green Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Green Refractor",
+   "odds": {
+    "value_cee": 448,
+    "value_ea": 447,
+    "value_se": 447
+   }
+  },
+  {
+   "label": "Chrome Prospects Green Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Green Geometric",
+   "odds": {
+    "breaker": 3
+   }
+  },
+  {
+   "label": "Chrome Prospects Packfractor Variation",
+   "set": "Chrome Prospect Packfractor Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1711,
+    "jumbo": 571,
+    "breaker": 278,
+    "value_cee": 1342,
+    "value_ea": 1334,
+    "value_se": 1334
+   }
+  },
+  {
+   "label": "Chrome Prospects Yellow Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 1192,
+    "jumbo": 398,
+    "breaker": 194,
+    "value_cee": 950,
+    "value_ea": 929,
+    "value_se": 929
+   }
+  },
+  {
+   "label": "Chrome Prospects Yellow X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Yellow X-Fractor",
+   "odds": {
+    "hobby": 277,
+    "jumbo": 311,
+    "breaker": 368
+   }
+  },
+  {
+   "label": "Chrome Prospects Yellow Wave",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Yellow Wave",
+   "odds": {
+    "hobby": 455,
+    "jumbo": 130,
+    "breaker": 368
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1789,
+    "jumbo": 596,
+    "breaker": 291,
+    "value_cee": 1520,
+    "value_ea": 1393,
+    "value_se": 1393
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Shimmer",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Shimmer",
+   "odds": {
+    "hobby": 1789,
+    "jumbo": 596,
+    "breaker": 291,
+    "value_cee": 1520,
+    "value_ea": 1393,
+    "value_se": 1393
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Gold Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Gold Refractor",
+   "odds": {
+    "hobby": 1789,
+    "jumbo": 596,
+    "breaker": 291,
+    "value_cee": 1520,
+    "value_ea": 1393,
+    "value_se": 1393
+   }
+  },
+  {
+   "label": "Chrome Prospects Gold Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Geometric",
+   "odds": {
+    "breaker": 5
+   }
+  },
+  {
+   "label": "Chrome Prospects Bowman Logofractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Bowman Logofractor",
+   "odds": {
+    "hobby": 2553,
+    "jumbo": 851,
+    "breaker": 419,
+    "value_cee": 1900,
+    "value_ea": 1990,
+    "value_se": 1991
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 643
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Shimmer",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Shimmer",
+   "odds": {
+    "hobby": 643
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Orange Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Orange Refractor",
+   "odds": {
+    "hobby": 643
+   }
+  },
+  {
+   "label": "Chrome Prospects Orange Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Geometric",
+   "odds": {
+    "breaker": 9
+   }
+  },
+  {
+   "label": "Chrome Prospects Black Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 8973,
+    "jumbo": 2978,
+    "breaker": 1496,
+    "value_cee": 7600,
+    "value_ea": 6979,
+    "value_se": 6973
+   }
+  },
+  {
+   "label": "Chrome Prospects Black X-Fractor Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black X-Fractor Refractor",
+   "odds": {
+    "hobby": 8973,
+    "jumbo": 2978,
+    "breaker": 1496,
+    "value_cee": 7600,
+    "value_ea": 6979,
+    "value_se": 6973
+   }
+  },
+  {
+   "label": "Chrome Prospects Black Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black Geometric",
+   "odds": {
+    "breaker": 22
+   }
+  },
+  {
+   "label": "Chrome Prospects Rose Gold",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Rose Gold",
+   "odds": {
+    "hobby": 5970,
+    "jumbo": 1986,
+    "breaker": 952,
+    "value_cee": 5067,
+    "value_ea": 4645,
+    "value_se": 4645
+   }
+  },
+  {
+   "label": "Chrome Prospects Rose Gold X-Fractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Rose Gold X-Fractor",
+   "odds": {
+    "hobby": 5970,
+    "jumbo": 1986,
+    "breaker": 952,
+    "value_cee": 5067,
+    "value_ea": 4645,
+    "value_se": 4645
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Geometric",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Geometric",
+   "odds": {
+    "breaker": 44
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 18049,
+    "jumbo": 5956,
+    "breaker": 2992,
+    "value_cee": 15200,
+    "value_ea": 13886,
+    "value_se": 13979
+   }
+  },
+  {
+   "label": "Chrome Prospects Red Lava",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Lava",
+   "odds": {
+    "hobby": 18049,
+    "jumbo": 5956,
+    "breaker": 2992,
+    "value_cee": 15200,
+    "value_ea": 13886,
+    "value_se": 13979
+   }
+  },
+  {
+   "label": "Chrome Prospects Reptilian Red Refractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Reptilian Red Refractor",
+   "odds": {
+    "hobby": 18049,
+    "jumbo": 5956,
+    "breaker": 2992,
+    "value_cee": 15200,
+    "value_ea": 13886,
+    "value_se": 13979
+   }
+  },
+  {
+   "label": "Chrome Prospects Firefractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Firefractor",
+   "odds": {
+    "value_cee": 15200,
+    "value_ea": 14792,
+    "value_se": 14689
+   }
+  },
+  {
+   "label": "Chrome Prospects Superfractor",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 33743,
+    "jumbo": 12208,
+    "breaker": 2618
+   }
+  },
+  {
+   "label": "Chrome Prospects Printing Plates",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 22496,
+    "jumbo": 7513,
+    "value_cee": 15200,
+    "value_ea": 17447,
+    "value_se": 17432
+   }
+  },
+  {
+   "label": "Chrome Prospects Lazer Refractor Paralle",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Lazer Refractor Paralle",
+   "odds": {
+    "mega_cee": 3,
+    "mega_ea": 4,
+    "mega_se": 3
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "jumbo": 1,
+    "breaker": 2,
+    "value_cee": 3,
+    "value_ea": 3,
+    "value_se": 3
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Mini-Diamond Refractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 894,
+    "jumbo": 298,
+    "breaker": 145,
+    "value_cee": 691,
+    "value_ea": 697,
+    "value_se": 697
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Aqua Refractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 1072,
+    "jumbo": 358,
+    "breaker": 174,
+    "value_cee": 845,
+    "value_ea": 836,
+    "value_se": 836
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Green Refractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 671,
+    "value_ea": 671,
+    "value_se": 671
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Gold Refractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 2680,
+    "jumbo": 894,
+    "breaker": 437,
+    "value_cee": 2073,
+    "value_ea": 2090,
+    "value_se": 2089
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Orange Refractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 965
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Red Refractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 26762,
+    "jumbo": 8933,
+    "breaker": 4488,
+    "value_cee": 22800,
+    "value_ea": 20829,
+    "value_se": 20969
+   }
+  },
+  {
+   "label": "Bowman Scouts' Top 100 Superfractor",
+   "set": "Bowman Scouts Top 100",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 136956,
+    "jumbo": 45780,
+    "breaker": 31410,
+    "value_ea": 107432,
+    "value_se": 105864
+   }
+  },
+  {
+   "label": "Electric Sluggers",
+   "set": "Electric Sluggers",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "jumbo": 2,
+    "breaker": 8,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Electric Sluggers Mini-Diamond Refractor",
+   "set": "Electric Sluggers",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 3577,
+    "jumbo": 1192,
+    "breaker": 582,
+    "value_cee": 2850,
+    "value_ea": 2785,
+    "value_se": 2786
+   }
+  },
+  {
+   "label": "Electric Sluggers Aqua Refractor",
+   "set": "Electric Sluggers",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 4288,
+    "jumbo": 1428,
+    "breaker": 698,
+    "value_cee": 3258,
+    "value_ea": 3341,
+    "value_se": 3344
+   }
+  },
+  {
+   "label": "Electric Sluggers Green Refractor",
+   "set": "Electric Sluggers",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 2534,
+    "value_ea": 2679,
+    "value_se": 2680
+   }
+  },
+  {
+   "label": "Electric Sluggers Gold Refractor",
+   "set": "Electric Sluggers",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10730,
+    "jumbo": 3574,
+    "breaker": 1745,
+    "value_cee": 7600,
+    "value_ea": 8366,
+    "value_se": 8364
+   }
+  },
+  {
+   "label": "Electric Sluggers Orange Refractor",
+   "set": "Electric Sluggers",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3855
+   }
+  },
+  {
+   "label": "Electric Sluggers Red Refractor",
+   "set": "Electric Sluggers",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 105830,
+    "jumbo": 34880,
+    "breaker": 15705,
+    "value_ea": 81648,
+    "value_se": 83470
+   }
+  },
+  {
+   "label": "Electric Sluggers Superfractor",
+   "set": "Electric Sluggers",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 183120,
+    "value_ea": 408240,
+    "value_se": 434040
+   }
+  },
+  {
+   "label": "Electric Sluggers Autograph",
+   "set": "Electric Sluggers Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 8624,
+    "jumbo": 2142,
+    "breaker": 491
+   }
+  },
+  {
+   "label": "Electric Sluggers Autograph Gold Refractor",
+   "set": "Electric Sluggers Autograph Parallel",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 9950,
+    "jumbo": 2483,
+    "breaker": 572
+   }
+  },
+  {
+   "label": "Electric Sluggers Autograph Orange Refractor",
+   "set": "Electric Sluggers Autograph Parallel",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 7231
+   }
+  },
+  {
+   "label": "Electric Sluggers Autograph Red Refractor",
+   "set": "Electric Sluggers Autograph Parallel",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 83152,
+    "jumbo": 20928,
+    "breaker": 5235
+   }
+  },
+  {
+   "label": "Electric Sluggers Autograph Superfractor",
+   "set": "Electric Sluggers Autograph Parallel",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 388040,
+    "jumbo": 104640,
+    "breaker": 31410
+   }
+  },
+  {
+   "label": "Under The Radar",
+   "set": "Under The Radar",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "jumbo": 3,
+    "breaker": 10,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Under The Radar Mini-Diamond Refractor",
+   "set": "Under The Radar",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 4469,
+    "jumbo": 1489,
+    "breaker": 731,
+    "value_cee": 3258,
+    "value_ea": 3484,
+    "value_se": 3481
+   }
+  },
+  {
+   "label": "Under The Radar Aqua Refractor",
+   "set": "Under The Radar",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 5365,
+    "jumbo": 1787,
+    "breaker": 873,
+    "value_cee": 4560,
+    "value_ea": 4183,
+    "value_se": 4178
+   }
+  },
+  {
+   "label": "Under The Radar Green Refractor",
+   "set": "Under The Radar",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 3258,
+    "value_ea": 3347,
+    "value_se": 3350
+   }
+  },
+  {
+   "label": "Under The Radar Gold Refractor",
+   "set": "Under The Radar",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 13381,
+    "jumbo": 4467,
+    "breaker": 2244,
+    "value_cee": 11400,
+    "value_ea": 10468,
+    "value_se": 10434
+   }
+  },
+  {
+   "label": "Under The Radar Orange Refractor",
+   "set": "Under The Radar",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 4811
+   }
+  },
+  {
+   "label": "Under The Radar Red Refractor",
+   "set": "Under The Radar",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 136956,
+    "jumbo": 45780,
+    "breaker": 31410,
+    "value_ea": 107432,
+    "value_se": 105864
+   }
+  },
+  {
+   "label": "Under The Radar Superfractor",
+   "set": "Under The Radar",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 244160,
+    "value_ea": 510300,
+    "value_se": 482267
+   }
+  },
+  {
+   "label": "Under The Radar Autograph",
+   "set": "Under The Radar Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 5029,
+    "jumbo": 1253,
+    "breaker": 289
+   }
+  },
+  {
+   "label": "Under The Radar Autograph Gold Refractor",
+   "set": "Under The Radar Autograph Parallel",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 9950,
+    "jumbo": 2483,
+    "breaker": 572
+   }
+  },
+  {
+   "label": "Under The Radar Autograph Orange Refractor",
+   "set": "Under The Radar Autograph Parallel",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 7231
+   }
+  },
+  {
+   "label": "Under The Radar Autograph Red Refractor",
+   "set": "Under The Radar Autograph Parallel",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 89548,
+    "jumbo": 22890,
+    "breaker": 5235
+   }
+  },
+  {
+   "label": "Under The Radar Autograph Superfractor",
+   "set": "Under The Radar Autograph Parallel",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 465648,
+    "jumbo": 104640,
+    "breaker": 31410
+   }
+  },
+  {
+   "label": "Bowman Sterling",
+   "set": "Bowman Sterling",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "jumbo": 3,
+    "breaker": 13,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Bowman Sterling Mini-Diamond Refractor",
+   "set": "Bowman Sterling",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 5955,
+    "jumbo": 1986,
+    "breaker": 952,
+    "value_cee": 4560,
+    "value_ea": 4640,
+    "value_se": 4643
+   }
+  },
+  {
+   "label": "Bowman Sterling Aqua Refractor",
+   "set": "Bowman Sterling",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 7142,
+    "jumbo": 2379,
+    "breaker": 1164,
+    "value_cee": 5700,
+    "value_ea": 5578,
+    "value_se": 5572
+   }
+  },
+  {
+   "label": "Bowman Sterling Green Refractor",
+   "set": "Bowman Sterling",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 4560,
+    "value_ea": 4467,
+    "value_se": 4461
+   }
+  },
+  {
+   "label": "Bowman Sterling Gold Refractor",
+   "set": "Bowman Sterling",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 17910,
+    "jumbo": 5956,
+    "breaker": 2856,
+    "value_cee": 11400,
+    "value_ea": 13981,
+    "value_se": 13957
+   }
+  },
+  {
+   "label": "Bowman Sterling Orange Refractor",
+   "set": "Bowman Sterling",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 6397
+   }
+  },
+  {
+   "label": "Bowman Sterling Red Refractor",
+   "set": "Bowman Sterling",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 179096,
+    "jumbo": 61040,
+    "breaker": 31410,
+    "value_ea": 136080,
+    "value_se": 140013
+   }
+  },
+  {
+   "label": "Bowman Sterling Superfractor",
+   "set": "Bowman Sterling",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 776080,
+    "jumbo": 244160,
+    "value_ea": 680400,
+    "value_se": 723400
+   }
+  },
+  {
+   "label": "Bowman Sterling Autograph",
+   "set": "Bowman Sterling Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 6634,
+    "jumbo": 1650,
+    "breaker": 379
+   }
+  },
+  {
+   "label": "Bowman Sterling Autograph Gold Refractor",
+   "set": "Bowman Sterling Autograph Parallel",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 13229,
+    "jumbo": 3300,
+    "breaker": 767
+   }
+  },
+  {
+   "label": "Bowman Sterling Autograph Orange Refractor",
+   "set": "Bowman Sterling Autograph Parallel",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 10441
+   }
+  },
+  {
+   "label": "Bowman Sterling Autograph Red Refractor",
+   "set": "Bowman Sterling Autograph Parallel",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 116412,
+    "jumbo": 29300,
+    "breaker": 6282
+   }
+  },
+  {
+   "label": "Bowman Sterling Autograph Superfractor",
+   "set": "Bowman Sterling Autograph Parallel",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 146496,
+    "breaker": 31410
+   }
+  },
+  {
+   "label": "Power Chords",
+   "set": "Power Chords",
+   "parallel": "",
+   "odds": {
+    "hobby": 10,
+    "jumbo": 3,
+    "breaker": 8,
+    "value_cee": 24,
+    "value_ea": 24,
+    "value_se": 24
+   }
+  },
+  {
+   "label": "Power Chords Mini-Diamond Refractor",
+   "set": "Power Chords",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 3577,
+    "jumbo": 1192,
+    "breaker": 582,
+    "value_cee": 2850,
+    "value_ea": 2785,
+    "value_se": 2786
+   }
+  },
+  {
+   "label": "Power Chords Aqua Refractor",
+   "set": "Power Chords",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 4288,
+    "jumbo": 1428,
+    "breaker": 698,
+    "value_cee": 3258,
+    "value_ea": 3341,
+    "value_se": 3344
+   }
+  },
+  {
+   "label": "Power Chords Green Refractor",
+   "set": "Power Chords",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 2534,
+    "value_ea": 2679,
+    "value_se": 2680
+   }
+  },
+  {
+   "label": "Power Chords Gold Refractor",
+   "set": "Power Chords",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 10730,
+    "jumbo": 3574,
+    "breaker": 1745,
+    "value_cee": 7600,
+    "value_ea": 8366,
+    "value_se": 8364
+   }
+  },
+  {
+   "label": "Power Chords Orange Refractor",
+   "set": "Power Chords",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3855
+   }
+  },
+  {
+   "label": "Power Chords Red Refractor",
+   "set": "Power Chords",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 105830,
+    "jumbo": 34880,
+    "breaker": 15705,
+    "value_ea": 81648,
+    "value_se": 83470
+   }
+  },
+  {
+   "label": "Power Chords Superfractor",
+   "set": "Power Chords",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 183120,
+    "value_ea": 408240,
+    "value_se": 434040
+   }
+  },
+  {
+   "label": "Power Chords Autograph",
+   "set": "Power Chords Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 10036,
+    "jumbo": 2500,
+    "breaker": 572
+   }
+  },
+  {
+   "label": "Power Chords Autograph Gold Refractor",
+   "set": "Power Chords Autograph Parallel",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 8529,
+    "jumbo": 2124,
+    "breaker": 491
+   }
+  },
+  {
+   "label": "Power Chords Autograph Orange Refractor",
+   "set": "Power Chords Autograph Parallel",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 6710
+   }
+  },
+  {
+   "label": "Power Chords Autograph Red Refractor",
+   "set": "Power Chords Autograph Parallel",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 77608,
+    "jumbo": 19797,
+    "breaker": 4488
+   }
+  },
+  {
+   "label": "Power Chords Autograph Superfractor",
+   "set": "Power Chords Autograph Parallel",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 388040,
+    "jumbo": 81387
+   }
+  },
+  {
+   "label": "Patchwork",
+   "set": "Patchwork",
+   "parallel": "",
+   "odds": {
+    "hobby": 2233,
+    "jumbo": 744,
+    "breaker": 362,
+    "value_cee": 1754,
+    "value_ea": 1741,
+    "value_se": 1741
+   }
+  },
+  {
+   "label": "Patchwork Red Refractor",
+   "set": "Patchwork",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 89548,
+    "jumbo": 30520,
+    "breaker": 15705,
+    "value_ea": 70387,
+    "value_se": 70007
+   }
+  },
+  {
+   "label": "Patchwork Superfractor",
+   "set": "Patchwork",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 465648,
+    "jumbo": 146496,
+    "value_ea": 340200,
+    "value_se": 361700
+   }
+  },
+  {
+   "label": "Anime",
+   "set": "Anime",
+   "parallel": "",
+   "odds": {
+    "hobby": 1664,
+    "jumbo": 666,
+    "breaker": 53,
+    "value_cee": 2534,
+    "value_ea": 2568,
+    "value_se": 2569
+   }
+  },
+  {
+   "label": "Anime Black Refractor",
+   "set": "Anime",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 25870,
+    "jumbo": 9156,
+    "breaker": 524,
+    "value_ea": 127575,
+    "value_se": 127659
+   }
+  },
+  {
+   "label": "Anime Red Refractor",
+   "set": "Anime",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 46565,
+    "jumbo": 18312,
+    "breaker": 1257,
+    "value_ea": 255150,
+    "value_se": 255318
+   }
+  },
+  {
+   "label": "Anime Superfractor",
+   "set": "Anime",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 211659,
+    "jumbo": 91560,
+    "breaker": 6282,
+    "value_ea": 2041200,
+    "value_se": 1446800
+   }
+  },
+  {
+   "label": "Etched In Glass Variation",
+   "set": "Etched In Glass Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 2914,
+    "jumbo": 971,
+    "breaker": 469,
+    "value_cee": 2280,
+    "value_ea": 2271,
+    "value_se": 2272
+   }
+  },
+  {
+   "label": "Bowman Spotlights",
+   "set": "Bowman Spotlights",
+   "parallel": "",
+   "odds": {
+    "hobby": 5955,
+    "jumbo": 1986,
+    "breaker": 952,
+    "value_cee": 4560,
+    "value_ea": 4640,
+    "value_se": 4643
+   }
+  },
+  {
+   "label": "Bowman Spotlights Red Refractor",
+   "set": "Bowman Spotlights",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 179096,
+    "jumbo": 61040,
+    "breaker": 31410,
+    "value_ea": 136080,
+    "value_se": 140013
+   }
+  },
+  {
+   "label": "Bowman Spotlights Superfractor",
+   "set": "Bowman Spotlights",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 776080,
+    "jumbo": 244160,
+    "value_ea": 680400,
+    "value_se": 723400
+   }
+  },
+  {
+   "label": "Crystallized",
+   "set": "Crystallized",
+   "parallel": "",
+   "odds": {
+    "hobby": 6691,
+    "jumbo": 2234,
+    "breaker": 1084,
+    "value_cee": 5700,
+    "value_ea": 5221,
+    "value_se": 5224
+   }
+  },
+  {
+   "label": "Crystallized Gold Refractor",
+   "set": "Crystallized",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 13381,
+    "jumbo": 4467,
+    "breaker": 2244,
+    "value_cee": 11400,
+    "value_ea": 10468,
+    "value_se": 10434
+   }
+  },
+  {
+   "label": "Crystallized Orange Refractor",
+   "set": "Crystallized",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 4811
+   }
+  },
+  {
+   "label": "Crystallized Red Refractor",
+   "set": "Crystallized",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 136956,
+    "jumbo": 45780,
+    "breaker": 31410,
+    "value_ea": 107432,
+    "value_se": 105864
+   }
+  },
+  {
+   "label": "Crystallized Superfractor",
+   "set": "Crystallized",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 244160,
+    "value_ea": 510300,
+    "value_se": 482267
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 56,
+    "jumbo": 8,
+    "breaker": 2,
+    "value_cee": 427,
+    "value_ea": 431,
+    "value_se": 431
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 200,
+    "jumbo": 50,
+    "breaker": 12
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Speckle Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Speckle Refractor",
+   "odds": {
+    "hobby": 245,
+    "jumbo": 61,
+    "breaker": 15
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Purple Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 282,
+    "jumbo": 71,
+    "breaker": 17
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Blue Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 477,
+    "jumbo": 119,
+    "breaker": 28
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Blue X- Fractor Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Blue X- Fractor Refractor",
+   "odds": {
+    "hobby": 489,
+    "jumbo": 122,
+    "breaker": 29
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Aqua Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 577,
+    "jumbo": 144,
+    "breaker": 34
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Mini- Diamond Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Mini- Diamond Refractor",
+   "odds": {
+    "hobby": 711,
+    "jumbo": 177,
+    "breaker": 41
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Green Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 798,
+    "value_ea": 793,
+    "value_se": 793
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Green Grass Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Green Grass Refractor",
+   "odds": {
+    "hobby": 1149,
+    "jumbo": 230,
+    "breaker": 29,
+    "value_cee": 3785,
+    "value_ea": 3449,
+    "value_se": 3447
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Reptilian Green Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Reptilian Green Refractor",
+   "odds": {
+    "value_cee": 801,
+    "value_ea": 792,
+    "value_se": 792
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Green Shimmer Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Green Shimmer Refractor",
+   "odds": {
+    "value_cee": 789,
+    "value_ea": 788,
+    "value_se": 788
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Packfractor Variation",
+   "set": "Chrome Prospect Packfractor Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 2948,
+    "jumbo": 590,
+    "breaker": 74,
+    "value_cee": 7600,
+    "value_ea": 8837,
+    "value_se": 8840
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Yellow Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 1536,
+    "jumbo": 308,
+    "breaker": 39,
+    "value_cee": 4978,
+    "value_ea": 4610,
+    "value_se": 4608
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Yellow X- Fractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Yellow X- Fractor",
+   "odds": {
+    "hobby": 1519,
+    "jumbo": 304,
+    "breaker": 38,
+    "value_cee": 4928,
+    "value_ea": 4564,
+    "value_se": 4554
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Gold Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1444,
+    "jumbo": 360,
+    "breaker": 83
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Gold Shimmer Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Gold Shimmer Refractor",
+   "odds": {
+    "hobby": 1410,
+    "jumbo": 351,
+    "breaker": 81
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Bowman Logofractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Bowman Logofractor",
+   "odds": {
+    "hobby": 2052,
+    "jumbo": 512,
+    "breaker": 118
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Orange Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1090
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Orange X- Fractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Orange X- Fractor",
+   "odds": {
+    "hobby": 1098
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Orange Shimmer Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Orange Shimmer Refractor",
+   "odds": {
+    "hobby": 1092
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Black Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 6875,
+    "jumbo": 1709,
+    "breaker": 396
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Black X- Fractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Black X- Fractor",
+   "odds": {
+    "hobby": 6883,
+    "jumbo": 1711,
+    "breaker": 389
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Gum Ball Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Gum Ball Refractor",
+   "odds": {
+    "hobby": 5453
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Sunflower Seeds Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Sunflower Seeds Refractor",
+   "odds": {
+    "hobby": 5454
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Peanuts Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Peanuts Refractor",
+   "odds": {
+    "hobby": 5466
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Pop Corn Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Pop Corn Refractor",
+   "odds": {
+    "hobby": 5479
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Red Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 13903,
+    "jumbo": 3444,
+    "breaker": 801
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Red Lava Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Red Lava Refractor",
+   "odds": {
+    "hobby": 13898,
+    "jumbo": 3436,
+    "breaker": 794
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Firefractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Firefractor",
+   "odds": {
+    "value_cee": 14938,
+    "value_ea": 24766,
+    "value_se": 24728
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Superfractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 65916,
+    "jumbo": 17035,
+    "breaker": 4091
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Printing Plates",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 17282,
+    "jumbo": 4311,
+    "breaker": 977
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph HTA Choice Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "HTA Choice Refractor",
+   "odds": {
+    "breaker": 4
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Green Lava Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Green Lava Refractor",
+   "odds": {
+    "breaker": 4
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Gold Lava Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Gold Lava Refractor",
+   "odds": {
+    "breaker": 8
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Orange Wave Refractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Orange Wave Refractor",
+   "odds": {
+    "breaker": 16
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Red X- Fractor",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Red X- Fractor",
+   "odds": {
+    "breaker": 75
+   }
+  },
+  {
+   "label": "Chrome Prospect Autographs Gold Ink Variation",
+   "set": "Chrome Prospects Autographs Gold Ink Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 14197,
+    "jumbo": 2840,
+    "breaker": 357,
+    "value_cee": 22800,
+    "value_ea": 42525,
+    "value_se": 42553
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "",
+   "odds": {
+    "hobby": 1439,
+    "jumbo": 288,
+    "breaker": 36,
+    "value_cee": 4560,
+    "value_ea": 4316,
+    "value_se": 4315
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 1090,
+    "jumbo": 272,
+    "breaker": 63
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Blue Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 3207,
+    "jumbo": 799,
+    "breaker": 184
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Mini-Diamond Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Mini-Diamond Refractor",
+   "odds": {
+    "hobby": 4791,
+    "jumbo": 1193,
+    "breaker": 276
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Green Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Green Refractor",
+   "odds": {
+    "value_cee": 5700,
+    "value_ea": 5344,
+    "value_se": 5346
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Yellow Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 10488,
+    "jumbo": 2099,
+    "breaker": 262,
+    "value_cee": 22800,
+    "value_ea": 31404,
+    "value_se": 31453
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Gold Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 9866,
+    "jumbo": 2450,
+    "breaker": 561
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Orange Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 7254
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Red Refractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 89548,
+    "jumbo": 22890,
+    "breaker": 5235
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Superfractor",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 465648,
+    "jumbo": 104640,
+    "breaker": 31410
+   }
+  },
+  {
+   "label": "Chrome Rookie Autograph Printing Plates",
+   "set": "Chrome Rookie Autograph",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 116412,
+    "jumbo": 28173,
+    "breaker": 6282
+   }
+  },
+  {
+   "label": "Draft Pick Pairings Autograph",
+   "set": "Draft Pick Pairings Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 13459,
+    "jumbo": 20928,
+    "breaker": 528
+   }
+  },
+  {
+   "label": "Draft Pick Pairings Autograph Red Refractor",
+   "set": "Draft Pick Pairings Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 59699,
+    "jumbo": 48832,
+    "breaker": 1257
+   }
+  },
+  {
+   "label": "Draft Pick Pairings Autograph Superfractor",
+   "set": "Draft Pick Pairings Autographs",
+   "parallel": "Uperfractor",
+   "odds": {
+    "hobby": 465648,
+    "jumbo": 366240,
+    "breaker": 3489
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "",
+   "odds": {
+    "value_cee": 272,
+    "value_ea": 272,
+    "value_se": 272
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Purple",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Purple",
+   "odds": {
+    "value_cee": 912,
+    "value_ea": 929,
+    "value_se": 929
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Blue",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Blue",
+   "odds": {
+    "value_cee": 1520,
+    "value_ea": 1495,
+    "value_se": 1495
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Green",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Green",
+   "odds": {
+    "value_cee": 2280,
+    "value_ea": 2263,
+    "value_se": 2265
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Gold",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Gold",
+   "odds": {
+    "value_cee": 4560,
+    "value_ea": 4192,
+    "value_se": 4190
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Orange",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Orange",
+   "odds": {
+    "value_cee": 7600,
+    "value_ea": 8366,
+    "value_se": 8364
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Red",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Red",
+   "odds": {
+    "value_cee": 22800,
+    "value_ea": 41658,
+    "value_se": 41735
+   }
+  },
+  {
+   "label": "Paper Prospect Retail Autograph Platinum",
+   "set": "Paper Prospect Retail Autograph",
+   "parallel": "Platinum",
+   "odds": {
+    "value_ea": 204120,
+    "value_se": 206686
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "",
+   "odds": {
+    "value_cee": 845,
+    "value_ea": 851,
+    "value_se": 851
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Purple",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Purple",
+   "odds": {
+    "value_cee": 1900,
+    "value_ea": 1856,
+    "value_se": 1857
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Blue",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Blue",
+   "odds": {
+    "value_cee": 1900,
+    "value_ea": 1884,
+    "value_se": 1884
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Green",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Green",
+   "odds": {
+    "value_cee": 2534,
+    "value_ea": 2524,
+    "value_se": 2525
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Gold",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Gold",
+   "odds": {
+    "value_cee": 3800,
+    "value_ea": 3823,
+    "value_se": 3821
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Orange",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Orange",
+   "odds": {
+    "value_cee": 7600,
+    "value_ea": 7423,
+    "value_se": 7420
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Red",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Red",
+   "odds": {
+    "value_cee": 22800,
+    "value_ea": 37113,
+    "value_se": 36784
+   }
+  },
+  {
+   "label": "Paper Rookies And Veterans Retail Autograph Platinum",
+   "set": "Paper Rookies And Veterans Retail Autograph",
+   "parallel": "Platinum",
+   "odds": {
+    "value_ea": 185564,
+    "value_se": 180850
+   }
+  },
+  {
+   "label": "Base Card Rookie Red RC Variation",
+   "set": "Base Cards Rookie Red RC Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 14,
+    "jumbo": 5,
+    "breaker": 1,
+    "mega_cee": 15,
+    "mega_ea": 15,
+    "mega_se": 15,
+    "value_cee": 30,
+    "value_ea": 30,
+    "value_se": 30
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 1,
+    "mega_ea": 1,
+    "mega_se": 1
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Sky Blue",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Sky Blue",
+   "odds": {
+    "mega_cee": 87,
+    "mega_ea": 87,
+    "mega_se": 87
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Neon Green",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Neon Green",
+   "odds": {
+    "mega_cee": 109,
+    "mega_ea": 109,
+    "mega_se": 109
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Fuchsia Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Fuchsia Refractor",
+   "odds": {
+    "mega_cee": 144,
+    "mega_ea": 145,
+    "mega_se": 145
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Burgundy Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Burgundy Refractor",
+   "odds": {
+    "mega_cee": 158,
+    "mega_ea": 158,
+    "mega_se": 158
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Purple Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "mega_cee": 174,
+    "mega_ea": 174,
+    "mega_se": 174
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Pink Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "mega_cee": 220,
+    "mega_ea": 218,
+    "mega_se": 218
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Navy Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Navy Refractor",
+   "odds": {
+    "mega_cee": 245,
+    "mega_ea": 248,
+    "mega_se": 248
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Blue Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "mega_cee": 287,
+    "mega_ea": 289,
+    "mega_se": 289
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Aqua Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "mega_cee": 348,
+    "mega_ea": 347,
+    "mega_se": 347
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Green Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Green Refractor",
+   "odds": {
+    "mega_cee": 440,
+    "mega_ea": 438,
+    "mega_se": 438
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Yellow Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "mega_cee": 600,
+    "mega_ea": 578,
+    "mega_se": 578
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Gold Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "mega_cee": 825,
+    "mega_ea": 867,
+    "mega_se": 867
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Orange Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "mega_cee": 1650,
+    "mega_ea": 1733,
+    "mega_se": 1731
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Black Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Black Refractor",
+   "odds": {
+    "mega_cee": 3300,
+    "mega_ea": 4332,
+    "mega_se": 4320
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Red Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Red Refractor",
+   "odds": {
+    "mega_cee": 6600,
+    "mega_ea": 8575,
+    "mega_se": 8581
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Rose Gold Mojo Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 42015,
+    "mega_se": 42903
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers",
+   "set": "Mega Electric Sluggers",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 19,
+    "mega_ea": 18,
+    "mega_se": 18
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Burgundy Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Burgundy Refractor",
+   "odds": {
+    "mega_cee": 629,
+    "mega_ea": 630,
+    "mega_se": 630
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Purple Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "mega_cee": 695,
+    "mega_ea": 694,
+    "mega_se": 694
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Pink Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "mega_cee": 880,
+    "mega_ea": 871,
+    "mega_se": 871
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Blue Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "mega_cee": 1200,
+    "mega_ea": 1155,
+    "mega_se": 1155
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Green Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Green Refractor",
+   "odds": {
+    "mega_cee": 1650,
+    "mega_ea": 1749,
+    "mega_se": 1749
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Gold Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "mega_cee": 3300,
+    "mega_ea": 3466,
+    "mega_se": 3461
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Orange Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "mega_cee": 6600,
+    "mega_ea": 6917,
+    "mega_se": 6932
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Black Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Black Refractor",
+   "odds": {
+    "mega_cee": 13200,
+    "mega_ea": 17149,
+    "mega_se": 17161
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Red Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Red Refractor",
+   "odds": {
+    "mega_ea": 34298,
+    "mega_se": 34087
+   }
+  },
+  {
+   "label": "Mega Electric Sluggers Rose Gold Mojo Refractor",
+   "set": "Mega Electric Sluggers",
+   "parallel": "Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 168060,
+    "mega_se": 165888
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling",
+   "set": "Mega Bowman Sterling",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 6,
+    "mega_ea": 6,
+    "mega_se": 6
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Purple Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "mega_cee": 1200,
+    "mega_ea": 1155,
+    "mega_se": 1155
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Pink Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "mega_cee": 1467,
+    "mega_ea": 1451,
+    "mega_se": 1451
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Blue Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "mega_cee": 1886,
+    "mega_ea": 1926,
+    "mega_se": 1925
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Green Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Green Refractor",
+   "odds": {
+    "mega_cee": 2640,
+    "mega_ea": 2913,
+    "mega_se": 2914
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Gold Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "mega_cee": 6600,
+    "mega_ea": 5756,
+    "mega_se": 5760
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Orange Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "mega_cee": 13200,
+    "mega_ea": 11511,
+    "mega_se": 11467
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Black Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Black Refractor",
+   "odds": {
+    "mega_ea": 28485,
+    "mega_se": 28602
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Red Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Red Refractor",
+   "odds": {
+    "mega_ea": 56020,
+    "mega_se": 56553
+   }
+  },
+  {
+   "label": "Mega Bowman Sterling Rose Gold Mojo Refractor",
+   "set": "Mega Bowman Sterling",
+   "parallel": "Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 280100,
+    "mega_se": 276480
+   }
+  },
+  {
+   "label": "Mega Base Cards Chrome Prospects Image Variations",
+   "set": "Mega Base Cards Chrome Prospects Image Variation",
+   "parallel": "S",
+   "odds": {
+    "mega_cee": 2640,
+    "mega_ea": 2888,
+    "mega_se": 2887
+   }
+  },
+  {
+   "label": "Mega Base Cards Chrome Prospects Image Variations Rose Gold Mojo Refractor",
+   "set": "Mega Base Cards Chrome Prospects Image Variation",
+   "parallel": "S Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 420150,
+    "mega_se": 414720
+   }
+  },
+  {
+   "label": "Mega Base Cards Chrome Image Variations",
+   "set": "Mega Base Cards Chrome Image Variation",
+   "parallel": "S",
+   "odds": {
+    "mega_cee": 2640,
+    "mega_ea": 2888,
+    "mega_se": 2887
+   }
+  },
+  {
+   "label": "Mega Base Cards Chrome Image Variations Rose Gold Mojo Refractor",
+   "set": "Mega Base Cards Chrome Image Variation",
+   "parallel": "S Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 420150,
+    "mega_se": 414720
+   }
+  },
+  {
+   "label": "Mega Futures",
+   "set": "Mega Futures",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 80,
+    "mega_ea": 80,
+    "mega_se": 80
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs -",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 48,
+    "mega_ea": 48,
+    "mega_se": 48
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Purple Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "mega_cee": 357,
+    "mega_ea": 360,
+    "mega_se": 360
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Blue Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "mega_cee": 489,
+    "mega_ea": 490,
+    "mega_se": 490
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Green Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "mega_cee": 734,
+    "mega_ea": 720,
+    "mega_se": 720
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Gold Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "mega_cee": 1467,
+    "mega_ea": 1461,
+    "mega_se": 1461
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Orange Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "mega_cee": 2640,
+    "mega_ea": 2839,
+    "mega_se": 2841
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Black Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "mega_cee": 6600,
+    "mega_ea": 7092,
+    "mega_se": 7110
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Rose Gold Mojo Refractor",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 73070,
+    "mega_se": 73186
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 3300,
+    "mega_ea": 3539,
+    "mega_se": 3535
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs Orange Refractor",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "mega_cee": 13200,
+    "mega_ea": 16806,
+    "mega_se": 16813
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs Rose Gold Refractor",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "Rose Gold Refractor",
+   "odds": {
+    "mega_ea": 420150,
+    "mega_se": 414720
+   }
+  },
+  {
+   "label": "Mega Image Variations Autographs",
+   "set": "Mega Image Variations Autographs",
+   "parallel": "",
+   "odds": {
+    "mega_ea": 28010,
+    "mega_se": 27959
+   }
+  },
+  {
+   "label": "Mega Image Variations Prospect Autographs",
+   "set": "Mega Image Variations Prospect Autographs",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 13200,
+    "mega_ea": 24009,
+    "mega_se": 23927
+   }
+  },
+  {
+   "label": "2026 Bowman Ultimate Autograph Book Redemption Card -",
+   "set": "2026 Bowman Ultimate Autograph Book Card",
+   "parallel": "Card",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 146496,
+    "breaker": 31410
+   }
+  },
+  {
+   "label": "All-America Game Autographs -",
+   "set": "All America Game Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 29472,
+    "jumbo": 7325,
+    "breaker": 1654
+   }
+  },
+  {
+   "label": "All-America Game Autographs Red Ink -",
+   "set": "All America Game Autographs",
+   "parallel": "Red Ink",
+   "odds": {
+    "hobby": 582060,
+    "jumbo": 183120,
+    "breaker": 31410
+   }
+  },
+  {
+   "label": "Base Cards Gold Pattern",
+   "set": "Base",
+   "parallel": "Gold Pattern",
+   "odds": {
+    "hobby": 2680,
+    "jumbo": 771,
+    "value_cee": 2073,
+    "value_ea": 2133,
+    "value_se": 2132
+   }
+  },
+  {
+   "label": "Base Cards Orange Pattern",
+   "set": "Base",
+   "parallel": "Orange Pattern",
+   "odds": {
+    "hobby": 965
+   }
+  },
+  {
+   "label": "Base Cards Bowman Logo Pattern",
+   "set": "Base",
+   "parallel": "Bowman Logo Pattern",
+   "odds": {
+    "hobby": 1165,
+    "jumbo": 489,
+    "breaker": 21,
+    "mega_cee": 2200,
+    "mega_ea": 2091,
+    "mega_se": 2090,
+    "value_cee": 2534,
+    "value_ea": 2508,
+    "value_se": 2507
+   }
+  },
+  {
+   "label": "Paper Prospects Gold Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Gold Pattern",
+   "odds": {
+    "hobby": 1789,
+    "jumbo": 515,
+    "value_cee": 1520,
+    "value_ea": 1422,
+    "value_se": 1422
+   }
+  },
+  {
+   "label": "Paper Prospects Orange Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Orange Pattern",
+   "odds": {
+    "hobby": 643
+   }
+  },
+  {
+   "label": "Paper Prospects Bowman Logo Pattern",
+   "set": "Base - Prospects",
+   "parallel": "Bowman Logo Pattern",
+   "odds": {
+    "hobby": 699,
+    "jumbo": 367,
+    "breaker": 21,
+    "mega_cee": 2200,
+    "mega_ea": 2091,
+    "mega_se": 2090,
+    "value_cee": 1170,
+    "value_ea": 1165,
+    "value_se": 1164
+   }
+  },
+  {
+   "label": "Anime Kanji Variation",
+   "set": "Anime Kanji Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 232824,
+    "jumbo": 91560,
+    "breaker": 3927,
+    "value_ea": 680400,
+    "value_se": 868080
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Black & White Shimmer Refractor -",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Black & White Shimmer Refractor",
+   "odds": {
+    "hobby": 6195,
+    "jumbo": 1544,
+    "breaker": 358
+   }
+  },
+  {
+   "label": "Chrome Prospect Autograph Black & White Shimmer Refractor -",
+   "set": "Chrome Prospects Autograph Variation",
+   "parallel": "Black & White Shimmer Refractor",
+   "odds": {
+    "hobby": 6170,
+    "jumbo": 1522,
+    "breaker": 345
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Base Cards Black & White Mojo Refractor",
+   "set": "Bowman Mega Chrome Base Cards",
+   "parallel": "Black & White Mojo Refractor",
+   "odds": {
+    "mega_cee": 3300,
+    "mega_ea": 2878,
+    "mega_se": 2880
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Black & White Mojo Refractor -",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Black & White Mojo Refractor",
+   "odds": {
+    "mega_cee": 4400,
+    "mega_ea": 4735,
+    "mega_se": 4740
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Aqua Refractor -",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "mega_cee": 574,
+    "mega_ea": 576,
+    "mega_se": 576
+   }
+  },
+  {
+   "label": "Bowman Prospect Mega Autographs Red Mojo Refractor -",
+   "set": "Bowman Prospect Mega Autographs",
+   "parallel": "Red Mojo Refractor",
+   "odds": {
+    "mega_cee": 13200,
+    "mega_ea": 14123,
+    "mega_se": 14059
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs Black & White Mojo Refractor",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "Black & White Mojo Refractor",
+   "odds": {
+    "mega_ea": 28010,
+    "mega_se": 27959
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs Gold Refractor",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "mega_cee": 6600,
+    "mega_ea": 8446,
+    "mega_se": 8464
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs Black Mojo Refractor",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "Black Mojo Refractor",
+   "odds": {
+    "mega_ea": 42015,
+    "mega_se": 42175
+   }
+  },
+  {
+   "label": "Bowman Rookies Mega Autographs Red Mojo Refractor",
+   "set": "Bowman Rookies Mega Autographs",
+   "parallel": "Red Mojo Refractor",
+   "odds": {
+    "mega_ea": 84030,
+    "mega_se": 82944
+   }
+  },
+  {
+   "label": "Final Draft",
+   "set": "Final Draft",
+   "parallel": "",
+   "odds": {
+    "hobby": 3350,
+    "jumbo": 1117,
+    "breaker": 158,
+    "value_cee": 2850,
+    "value_ea": 2778,
+    "value_se": 2777
+   }
+  },
+  {
+   "label": "Final Draft Red Refractor",
+   "set": "Final Draft",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 77608,
+    "jumbo": 24416,
+    "breaker": 1014,
+    "value_ea": 1020600,
+    "value_se": 1446800
+   }
+  },
+  {
+   "label": "Final Draft Superfractor",
+   "set": "Final Draft",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 465648,
+    "jumbo": 146496,
+    "breaker": 6282,
+    "value_ea": 1020600,
+    "value_se": 1446800
+   }
+  },
+  {
+   "label": "Final Draft Black Refractor",
+   "set": "Final Draft",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 42332,
+    "jumbo": 13318,
+    "breaker": 403,
+    "value_ea": 1020600,
+    "value_se": 1446800
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "",
+   "odds": {
+    "mega_cee": 1,
+    "mega_ea": 1,
+    "mega_se": 1
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Sky Blue",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Sky Blue",
+   "odds": {
+    "mega_cee": 87,
+    "mega_ea": 87,
+    "mega_se": 87
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Neon Green",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Neon Green",
+   "odds": {
+    "mega_cee": 109,
+    "mega_ea": 109,
+    "mega_se": 109
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Fuchsia Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Fuchsia Refractor",
+   "odds": {
+    "mega_cee": 144,
+    "mega_ea": 145,
+    "mega_se": 145
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Burgundy Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Burgundy Refractor",
+   "odds": {
+    "mega_cee": 158,
+    "mega_ea": 158,
+    "mega_se": 158
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Purple Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "mega_cee": 174,
+    "mega_ea": 174,
+    "mega_se": 174
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Pink Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "mega_cee": 220,
+    "mega_ea": 218,
+    "mega_se": 218
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Navy Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Navy Refractor",
+   "odds": {
+    "mega_cee": 245,
+    "mega_ea": 248,
+    "mega_se": 248
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Blue Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "mega_cee": 287,
+    "mega_ea": 289,
+    "mega_se": 289
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Aqua Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "mega_cee": 348,
+    "mega_ea": 347,
+    "mega_se": 347
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Green Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Green Refractor",
+   "odds": {
+    "mega_cee": 440,
+    "mega_ea": 438,
+    "mega_se": 438
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Yellow Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "mega_cee": 600,
+    "mega_ea": 578,
+    "mega_se": 578
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Gold Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "mega_cee": 825,
+    "mega_ea": 867,
+    "mega_se": 867
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Orange Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "mega_cee": 1650,
+    "mega_ea": 1733,
+    "mega_se": 1731
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Black Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Black Refractor",
+   "odds": {
+    "mega_cee": 3300,
+    "mega_ea": 4332,
+    "mega_se": 4320
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Red Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Red Refractor",
+   "odds": {
+    "mega_cee": 6600,
+    "mega_ea": 8575,
+    "mega_se": 8581
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Rose Gold Mojo Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Rose Gold Mojo Refractor",
+   "odds": {
+    "mega_ea": 42015,
+    "mega_se": 42903
+   }
+  },
+  {
+   "label": "Bowman Mega Chrome Prospects Black & White Mojo Refractor",
+   "set": "Bowman Mega Chrome Prospects",
+   "parallel": "Black & White Mojo Refractor",
+   "odds": {
+    "mega_cee": 3300,
+    "mega_ea": 2878,
+    "mega_se": 2880
+   }
+  }
+ ]
+}

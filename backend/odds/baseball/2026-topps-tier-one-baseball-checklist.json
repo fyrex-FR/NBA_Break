@@ -1,0 +1,1659 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-tier-one-baseball-checklist",
+ "product_label": "2026 Topps Tier One Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 1
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Tier 1",
+   "set": "Base - Tier 1",
+   "parallel": "",
+   "odds": {
+    "hobby": 34
+   }
+  },
+  {
+   "label": "Base Tier 1 Holo Gold",
+   "set": "Base - Tier 1",
+   "parallel": "Holo Gold",
+   "odds": {
+    "hobby": 186
+   }
+  },
+  {
+   "label": "Base Tier 1 Silver",
+   "set": "Base - Tier 1",
+   "parallel": "Silver",
+   "odds": {
+    "hobby": 45
+   }
+  },
+  {
+   "label": "Base Tier 1 Purple",
+   "set": "Base - Tier 1",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 67
+   }
+  },
+  {
+   "label": "Base Tier 1 Blue",
+   "set": "Base - Tier 1",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 83
+   }
+  },
+  {
+   "label": "Base Tier 1 Green",
+   "set": "Base - Tier 1",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 111
+   }
+  },
+  {
+   "label": "Base Tier 1 Red",
+   "set": "Base - Tier 1",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 133
+   }
+  },
+  {
+   "label": "Base Tier 1 Holo Silver",
+   "set": "Base - Tier 1",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 331
+   }
+  },
+  {
+   "label": "Base Tier 1 Pink",
+   "set": "Base - Tier 1",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 665
+   }
+  },
+  {
+   "label": "Base Tier 1 Holo Platinum Blue",
+   "set": "Base - Tier 1",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3752
+   }
+  },
+  {
+   "label": "Base Tier 1 Printing Plates",
+   "set": "Base - Tier 1",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 840
+   }
+  },
+  {
+   "label": "Base Tier 2",
+   "set": "Base - Tier 2",
+   "parallel": "",
+   "odds": {
+    "hobby": 11
+   }
+  },
+  {
+   "label": "Base Tier 2 Bronze Parallel",
+   "set": "Base - Tier 2",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Base Tier 2 Holo Gold",
+   "set": "Base - Tier 2",
+   "parallel": "Holo Gold",
+   "odds": {
+    "hobby": 75
+   }
+  },
+  {
+   "label": "Base Tier 2 Silver",
+   "set": "Base - Tier 2",
+   "parallel": "Silver",
+   "odds": {
+    "hobby": 14
+   }
+  },
+  {
+   "label": "Base Tier 2 Purple",
+   "set": "Base - Tier 2",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 18
+   }
+  },
+  {
+   "label": "Base Tier 2 Orange",
+   "set": "Base - Tier 2",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 23
+   }
+  },
+  {
+   "label": "Base Tier 2 Blue",
+   "set": "Base - Tier 2",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 27
+   }
+  },
+  {
+   "label": "Base Tier 2 Green",
+   "set": "Base - Tier 2",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 34
+   }
+  },
+  {
+   "label": "Base Tier 2 Red",
+   "set": "Base - Tier 2",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 53
+   }
+  },
+  {
+   "label": "Base Tier 2 Holo Silver",
+   "set": "Base - Tier 2",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 133
+   }
+  },
+  {
+   "label": "Base Tier 2 Pink",
+   "set": "Base - Tier 2",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 266
+   }
+  },
+  {
+   "label": "Base Tier 2 Holo Platinum Blue",
+   "set": "Base - Tier 2",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1357
+   }
+  },
+  {
+   "label": "Base Tier 2 Printing Plates",
+   "set": "Base - Tier 2",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 331
+   }
+  },
+  {
+   "label": "Base Tier 3 Bronze Parallel",
+   "set": "Base - Tier 3",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Base Tier 3 Holo Gold",
+   "set": "Base - Tier 3",
+   "parallel": "Holo Gold",
+   "odds": {
+    "hobby": 124
+   }
+  },
+  {
+   "label": "Base Tier 3 Blue",
+   "set": "Base - Tier 3",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 18
+   }
+  },
+  {
+   "label": "Base Tier 3 Green",
+   "set": "Base - Tier 3",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 23
+   }
+  },
+  {
+   "label": "Base Tier 3 Red",
+   "set": "Base - Tier 3",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 45
+   }
+  },
+  {
+   "label": "Base Tier 3 Holo Silver",
+   "set": "Base - Tier 3",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 221
+   }
+  },
+  {
+   "label": "Base Tier 3 Pink",
+   "set": "Base - Tier 3",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 443
+   }
+  },
+  {
+   "label": "Base Tier 3 Holo Platinum Blue",
+   "set": "Base - Tier 3",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2362
+   }
+  },
+  {
+   "label": "Base Tier 3 Printing Plates",
+   "set": "Base - Tier 3",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 560
+   }
+  },
+  {
+   "label": "Base Tier 1 Autographs",
+   "set": "Base - Tier 1 Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 286
+   }
+  },
+  {
+   "label": "Base Tier 1 Autographs Red",
+   "set": "Base - Tier 1 Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 638
+   }
+  },
+  {
+   "label": "Base Tier 1 Autographs Holo Silver",
+   "set": "Base - Tier 1 Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 1160
+   }
+  },
+  {
+   "label": "Base Tier 1 Autographs Holo Platinum Blue",
+   "set": "Base - Tier 1 Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 7086
+   }
+  },
+  {
+   "label": "Base Tier 2 Autographs",
+   "set": "Base - Tier 2 Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 52
+   }
+  },
+  {
+   "label": "Base Tier 2 Autographs Red",
+   "set": "Base - Tier 2 Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 110
+   }
+  },
+  {
+   "label": "Base Tier 2 Autographs Holo Silver",
+   "set": "Base - Tier 2 Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 242
+   }
+  },
+  {
+   "label": "Base Tier 2 Autographs Holo Platinum Blue",
+   "set": "Base - Tier 2 Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2362
+   }
+  },
+  {
+   "label": "Base Tier 3 Autographs",
+   "set": "Base - Tier 3 Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 23
+   }
+  },
+  {
+   "label": "Base Tier 3 Autographs Red",
+   "set": "Base - Tier 3 Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 93
+   }
+  },
+  {
+   "label": "Base Tier 3 Autographs Holo Silver",
+   "set": "Base - Tier 3 Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 266
+   }
+  },
+  {
+   "label": "Base Tier 3 Autographs Holo Platinum Blue",
+   "set": "Base - Tier 3 Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2278
+   }
+  },
+  {
+   "label": "Retro 2011 Base Autographs",
+   "set": "Retro 2011 Base Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 106
+   }
+  },
+  {
+   "label": "Retro 2011 Base Autographs Red",
+   "set": "Retro 2011 Base Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 160
+   }
+  },
+  {
+   "label": "Retro 2011 Base Autographs Holo Silver",
+   "set": "Retro 2011 Base Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 345
+   }
+  },
+  {
+   "label": "Retro 2011 Base Autographs Holo Platinum Blue",
+   "set": "Retro 2011 Base Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3189
+   }
+  },
+  {
+   "label": "Tier One Autographs",
+   "set": "Tier One Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 40
+   }
+  },
+  {
+   "label": "Tier One Autographs Blue",
+   "set": "Tier One Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 62
+   }
+  },
+  {
+   "label": "Tier One Autographs Green",
+   "set": "Tier One Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 100
+   }
+  },
+  {
+   "label": "Tier One Autographs Red",
+   "set": "Tier One Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 175
+   }
+  },
+  {
+   "label": "Tier One Autographs Holo Silver",
+   "set": "Tier One Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 362
+   }
+  },
+  {
+   "label": "Tier One Autographs Holo Platinum Blue",
+   "set": "Tier One Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1933
+   }
+  },
+  {
+   "label": "Tier One Operators",
+   "set": "Tier One Operators",
+   "parallel": "",
+   "odds": {
+    "hobby": 38
+   }
+  },
+  {
+   "label": "Tier One Operators Blue",
+   "set": "Tier One Operators",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 56
+   }
+  },
+  {
+   "label": "Tier One Operators Green",
+   "set": "Tier One Operators",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 93
+   }
+  },
+  {
+   "label": "Tier One Operators Red",
+   "set": "Tier One Operators",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 191
+   }
+  },
+  {
+   "label": "Tier One Operators Holo Silver",
+   "set": "Tier One Operators",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 443
+   }
+  },
+  {
+   "label": "Tier One Operators Holo Platinum Blue",
+   "set": "Tier One Operators",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3357
+   }
+  },
+  {
+   "label": "Top Shelf Signatures",
+   "set": "Top Shelf Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 49
+   }
+  },
+  {
+   "label": "Top Shelf Signatures Blue",
+   "set": "Top Shelf Signatures",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 74
+   }
+  },
+  {
+   "label": "Top Shelf Signatures Green",
+   "set": "Top Shelf Signatures",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 115
+   }
+  },
+  {
+   "label": "Top Shelf Signatures Red",
+   "set": "Top Shelf Signatures",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 194
+   }
+  },
+  {
+   "label": "Top Shelf Signatures Holo Silver",
+   "set": "Top Shelf Signatures",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 378
+   }
+  },
+  {
+   "label": "Top Shelf Signatures Holo Platinum Blue",
+   "set": "Top Shelf Signatures",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3357
+   }
+  },
+  {
+   "label": "Connoisseurs",
+   "set": "Connoisseurs",
+   "parallel": "",
+   "odds": {
+    "hobby": 33
+   }
+  },
+  {
+   "label": "Connoisseurs Blue",
+   "set": "Connoisseurs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 143
+   }
+  },
+  {
+   "label": "Connoisseurs Green",
+   "set": "Connoisseurs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 99
+   }
+  },
+  {
+   "label": "Connoisseurs Red",
+   "set": "Connoisseurs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 197
+   }
+  },
+  {
+   "label": "Connoisseurs Holo Silver",
+   "set": "Connoisseurs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 443
+   }
+  },
+  {
+   "label": "Connoisseurs Holo Platinum Blue",
+   "set": "Connoisseurs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3543
+   }
+  },
+  {
+   "label": "Tier One Rookie Class",
+   "set": "Tier One Rookie Class",
+   "parallel": "",
+   "odds": {
+    "hobby": 64
+   }
+  },
+  {
+   "label": "Tier One Rookie Class Blue",
+   "set": "Tier One Rookie Class",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 154
+   }
+  },
+  {
+   "label": "Tier One Rookie Class Green",
+   "set": "Tier One Rookie Class",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 131
+   }
+  },
+  {
+   "label": "Tier One Rookie Class Red",
+   "set": "Tier One Rookie Class",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 252
+   }
+  },
+  {
+   "label": "Tier One Rookie Class Holo Silver",
+   "set": "Tier One Rookie Class",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 555
+   }
+  },
+  {
+   "label": "Tier One Rookie Class Holo Platinum Blue",
+   "set": "Tier One Rookie Class",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3752
+   }
+  },
+  {
+   "label": "Tier One Xplosion Autographs",
+   "set": "Tier One Xplosion Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Tier One Xplosion Autographs Blue",
+   "set": "Tier One Xplosion Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 52
+   }
+  },
+  {
+   "label": "Tier One Xplosion Autographs Green",
+   "set": "Tier One Xplosion Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 52
+   }
+  },
+  {
+   "label": "Tier One Xplosion Autographs Red",
+   "set": "Tier One Xplosion Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 89
+   }
+  },
+  {
+   "label": "Tier One Xplosion Autographs Holo Silver",
+   "set": "Tier One Xplosion Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 192
+   }
+  },
+  {
+   "label": "Tier One Xplosion Autographs Holo Platinum Blue",
+   "set": "Tier One Xplosion Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1679
+   }
+  },
+  {
+   "label": "Break out Autographs",
+   "set": "Break Out Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Break out Autographs Blue",
+   "set": "Break Out Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Break out Autographs Green",
+   "set": "Break Out Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Break out Autographs Red",
+   "set": "Break Out Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 34
+   }
+  },
+  {
+   "label": "Break out Autographs Holo Silver",
+   "set": "Break Out Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 75
+   }
+  },
+  {
+   "label": "Break out Autographs Holo Platinum Blue",
+   "set": "Break Out Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 742
+   }
+  },
+  {
+   "label": "City Connect Signatures",
+   "set": "City Connect Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 52
+   }
+  },
+  {
+   "label": "City Connect Signatures Blue",
+   "set": "City Connect Signatures",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 74
+   }
+  },
+  {
+   "label": "City Connect Signatures Green",
+   "set": "City Connect Signatures",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 131
+   }
+  },
+  {
+   "label": "City Connect Signatures Red",
+   "set": "City Connect Signatures",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 257
+   }
+  },
+  {
+   "label": "City Connect Signatures Holo Silver",
+   "set": "City Connect Signatures",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 532
+   }
+  },
+  {
+   "label": "City Connect Signatures Holo Platinum Blue",
+   "set": "City Connect Signatures",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3986
+   }
+  },
+  {
+   "label": "Tier One Shots",
+   "set": "Tier One Shots",
+   "parallel": "",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Tier One Shots Blue",
+   "set": "Tier One Shots",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 68
+   }
+  },
+  {
+   "label": "Tier One Shots Green",
+   "set": "Tier One Shots",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 116
+   }
+  },
+  {
+   "label": "Tier One Shots Red",
+   "set": "Tier One Shots",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 200
+   }
+  },
+  {
+   "label": "Tier One Shots Holo Silver",
+   "set": "Tier One Shots",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 431
+   }
+  },
+  {
+   "label": "Tier One Shots Holo Platinum Blue",
+   "set": "Tier One Shots",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 3543
+   }
+  },
+  {
+   "label": "Tier One Talent Autographs",
+   "set": "Tier One Talent Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 18
+   }
+  },
+  {
+   "label": "Tier One Talent Autographs Blue",
+   "set": "Tier One Talent Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 29
+   }
+  },
+  {
+   "label": "Tier One Talent Autographs Green",
+   "set": "Tier One Talent Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 51
+   }
+  },
+  {
+   "label": "Tier One Talent Autographs Red",
+   "set": "Tier One Talent Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 88
+   }
+  },
+  {
+   "label": "Tier One Talent Autographs Holo Silver",
+   "set": "Tier One Talent Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 192
+   }
+  },
+  {
+   "label": "Tier One Talent Autographs Holo Platinum Blue",
+   "set": "Tier One Talent Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1772
+   }
+  },
+  {
+   "label": "Dual Autographs Red",
+   "set": "Dual Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 319
+   }
+  },
+  {
+   "label": "Dual Autographs Holo Silver",
+   "set": "Dual Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 751
+   }
+  },
+  {
+   "label": "Dual Autographs Holo Platinum Blue",
+   "set": "Dual Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 7086
+   }
+  },
+  {
+   "label": "Prime Performers Autographs",
+   "set": "Prime Performers Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Prime Performers Autographs Blue",
+   "set": "Prime Performers Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Prime Performers Autographs Green",
+   "set": "Prime Performers Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 29
+   }
+  },
+  {
+   "label": "Prime Performers Autographs Red",
+   "set": "Prime Performers Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 54
+   }
+  },
+  {
+   "label": "Prime Performers Autographs Holo Silver",
+   "set": "Prime Performers Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 125
+   }
+  },
+  {
+   "label": "Prime Performers Autographs Holo Platinum Blue",
+   "set": "Prime Performers Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1081
+   }
+  },
+  {
+   "label": "Triple Autographs Holo Silver",
+   "set": "Triple Autographs",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 3189
+   }
+  },
+  {
+   "label": "Triple Autographs Holo Platinum Blue",
+   "set": "Triple Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 31885
+   }
+  },
+  {
+   "label": "Clearly Perfect Autographs",
+   "set": "Clearly Perfect Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 49
+   }
+  },
+  {
+   "label": "Machined Signatures",
+   "set": "Machined Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 85
+   }
+  },
+  {
+   "label": "Cut Signature Relics",
+   "set": "Cut Signature Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 4906
+   }
+  },
+  {
+   "label": "Cut Signatures",
+   "set": "Cut Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 1081
+   }
+  },
+  {
+   "label": "Autographed Tier One Jumbo Relics",
+   "set": "Autographed Tier One Jumbo Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Autographed Tier One Jumbo Relics Blue",
+   "set": "Autographed Tier One Jumbo Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 15
+   }
+  },
+  {
+   "label": "Autographed Tier One Jumbo Relics Green",
+   "set": "Autographed Tier One Jumbo Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 26
+   }
+  },
+  {
+   "label": "Autographed Tier One Jumbo Relics Patch",
+   "set": "Autographed Tier One Jumbo Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 122
+   }
+  },
+  {
+   "label": "Autographed Tier One Jumbo Relics Button",
+   "set": "Autographed Tier One Jumbo Relics",
+   "parallel": "Button",
+   "odds": {
+    "hobby": 237
+   }
+  },
+  {
+   "label": "Autographed Tier One Jumbo Relics Laundry Tag",
+   "set": "Autographed Tier One Jumbo Relics",
+   "parallel": "Laundry Tag",
+   "odds": {
+    "hobby": 1181
+   }
+  },
+  {
+   "label": "Gripping Autograph Relics",
+   "set": "Gripping Autographed Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 258
+   }
+  },
+  {
+   "label": "Gripping Autograph Relics Holo Platinum Blue",
+   "set": "Gripping Autographed Relics",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2551
+   }
+  },
+  {
+   "label": "Hickory and Hide Autographs",
+   "set": "Hickory And Hide Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 709
+   }
+  },
+  {
+   "label": "Hickory and Hide Autographs Holo Platinum Blue",
+   "set": "Hickory And Hide Autographs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 7086
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics",
+   "set": "Autographed Tier One Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Dual",
+   "set": "Autographed Tier One Relics",
+   "parallel": "Dual",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Triple",
+   "set": "Autographed Tier One Relics",
+   "parallel": "Triple",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Dual Patch",
+   "set": "Autographed Tier One Relics",
+   "parallel": "Dual Patch",
+   "odds": {
+    "hobby": 79
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Button",
+   "set": "Autographed Tier One Relics",
+   "parallel": "Button",
+   "odds": {
+    "hobby": 163
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Triple Patch",
+   "set": "Autographed Tier One Relics",
+   "parallel": "Triple Patch",
+   "odds": {
+    "hobby": 778
+   }
+  },
+  {
+   "label": "Autographed Dual Relics Bat",
+   "set": "Autographed Dual Relics Bat",
+   "parallel": "",
+   "odds": {
+    "hobby": 536
+   }
+  },
+  {
+   "label": "Autographed Dual Relics Bat Holo Platinum Blue",
+   "set": "Autographed Dual Relics Bat",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 5315
+   }
+  },
+  {
+   "label": "Autographed Prodigious Patches",
+   "set": "Autographed Prodigious Patches",
+   "parallel": "",
+   "odds": {
+    "hobby": 169
+   }
+  },
+  {
+   "label": "Autographed Prodigious Patches Holo Platinum Blue",
+   "set": "Autographed Prodigious Patches",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1679
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Die-Cut Book",
+   "set": "Autographed Tier One Relics Die Cut Book",
+   "parallel": "",
+   "odds": {
+    "hobby": 53
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Die-Cut Book Red",
+   "set": "Autographed Tier One Relics Die Cut Book",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 88
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Die-Cut Book Holo Silver",
+   "set": "Autographed Tier One Relics Die Cut Book",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 237
+   }
+  },
+  {
+   "label": "Autographed Tier One Relics Die-Cut Book Holo Platinum Blue",
+   "set": "Autographed Tier One Relics Die Cut Book",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2362
+   }
+  },
+  {
+   "label": "Tier One Autographed Bat Knobs",
+   "set": "Tier One Autographed Bat Knobs",
+   "parallel": "",
+   "odds": {
+    "hobby": 694
+   }
+  },
+  {
+   "label": "MLB Bat Knob Sticker Autograph Cards",
+   "set": "MLB Bat Knob Sticker Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 5798
+   }
+  },
+  {
+   "label": "Tier One Autographed Limited Lumber",
+   "set": "Tier One Autographed Limited Lumber",
+   "parallel": "",
+   "odds": {
+    "hobby": 769
+   }
+  },
+  {
+   "label": "Tier One Relics",
+   "set": "Tier One Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Tier One Relics Purple",
+   "set": "Tier One Relics",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Tier One Relics Duals",
+   "set": "Tier One Relics",
+   "parallel": "Duals",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Tier One Relics Triples",
+   "set": "Tier One Relics",
+   "parallel": "Triples",
+   "odds": {
+    "hobby": 17
+   }
+  },
+  {
+   "label": "Tier One Relics Dual Patch",
+   "set": "Tier One Relics",
+   "parallel": "Dual Patch",
+   "odds": {
+    "hobby": 33
+   }
+  },
+  {
+   "label": "Tier One Relics Button",
+   "set": "Tier One Relics",
+   "parallel": "Button",
+   "odds": {
+    "hobby": 166
+   }
+  },
+  {
+   "label": "Tier One Relics Triple Patch",
+   "set": "Tier One Relics",
+   "parallel": "Triple Patch",
+   "odds": {
+    "hobby": 808
+   }
+  },
+  {
+   "label": "Dual Player Relics",
+   "set": "Dual Player Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 15
+   }
+  },
+  {
+   "label": "Dual Player Relics Blue",
+   "set": "Dual Player Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Dual Player Relics Green",
+   "set": "Dual Player Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 60
+   }
+  },
+  {
+   "label": "Dual Player Relics Holo Silver",
+   "set": "Dual Player Relics",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 290
+   }
+  },
+  {
+   "label": "Dual Player Relics Holo Platinum Blue",
+   "set": "Dual Player Relics",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2899
+   }
+  },
+  {
+   "label": "Rookie Relics",
+   "set": "Rookie Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 36
+   }
+  },
+  {
+   "label": "Rookie Relics Blue",
+   "set": "Rookie Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 72
+   }
+  },
+  {
+   "label": "Rookie Relics Green",
+   "set": "Rookie Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 130
+   }
+  },
+  {
+   "label": "Rookie Relics Holo Silver",
+   "set": "Rookie Relics",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 580
+   }
+  },
+  {
+   "label": "Rookie Relics Holo Platinum Blue",
+   "set": "Rookie Relics",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 5798
+   }
+  },
+  {
+   "label": "Tier One Legends Relics",
+   "set": "Tier One Legend Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 15
+   }
+  },
+  {
+   "label": "Tier One Legends Relics Blue",
+   "set": "Tier One Legend Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Tier One Legends Relics Green",
+   "set": "Tier One Legend Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 60
+   }
+  },
+  {
+   "label": "Tier One Legends Relics Dual Relic",
+   "set": "Tier One Legend Relics",
+   "parallel": "Dual Relic",
+   "odds": {
+    "hobby": 272
+   }
+  },
+  {
+   "label": "Tier One Legends Relics Triple Relic",
+   "set": "Tier One Legend Relics",
+   "parallel": "Triple Relic",
+   "odds": {
+    "hobby": 5798
+   }
+  },
+  {
+   "label": "Tier One Relics Die-Cut",
+   "set": "Tier One Relics Die Cut",
+   "parallel": "",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Tier One Relics Die-Cut Blue",
+   "set": "Tier One Relics Die Cut",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Tier One Relics Die-Cut Green",
+   "set": "Tier One Relics Die Cut",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 40
+   }
+  },
+  {
+   "label": "Tier One Relics Die-Cut Holo Silver",
+   "set": "Tier One Relics Die Cut",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 194
+   }
+  },
+  {
+   "label": "Tier One Relics Die-Cut Holo Platinum Blue",
+   "set": "Tier One Relics Die Cut",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1933
+   }
+  },
+  {
+   "label": "Gripping Relics",
+   "set": "Gripping Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 215
+   }
+  },
+  {
+   "label": "Gripping Relics Holo Platinum Blue",
+   "set": "Gripping Relics",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2126
+   }
+  },
+  {
+   "label": "Prodigious Patches",
+   "set": "Prodigious Patches",
+   "parallel": "",
+   "odds": {
+    "hobby": 145
+   }
+  },
+  {
+   "label": "Prodigious Patches Holo Platinum Blue",
+   "set": "Prodigious Patches",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1450
+   }
+  },
+  {
+   "label": "Jersey Number Relics",
+   "set": "Jersey Number Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 25
+   }
+  },
+  {
+   "label": "Jersey Number Relics Green",
+   "set": "Jersey Number Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 51
+   }
+  },
+  {
+   "label": "Jersey Number Relics Red",
+   "set": "Jersey Number Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 99
+   }
+  },
+  {
+   "label": "Jersey Number Relics Holo Silver",
+   "set": "Jersey Number Relics",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 246
+   }
+  },
+  {
+   "label": "Jersey Number Relics Holo Platinum Blue",
+   "set": "Jersey Number Relics",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 2453
+   }
+  },
+  {
+   "label": "Shadow Relics",
+   "set": "Shadow Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Shadow Relics Green",
+   "set": "Shadow Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Shadow Relics Red",
+   "set": "Shadow Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 76
+   }
+  },
+  {
+   "label": "Shadow Relics Holo Silver",
+   "set": "Shadow Relics",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 187
+   }
+  },
+  {
+   "label": "Shadow Relics Holo Platinum Blue",
+   "set": "Shadow Relics",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 1876
+   }
+  },
+  {
+   "label": "Tier One Talent Relics",
+   "set": "Tier One Talent Relic",
+   "parallel": "s",
+   "odds": {
+    "hobby": 33
+   }
+  },
+  {
+   "label": "Tier One Talent Relics Green",
+   "set": "Tier One Talent Relic",
+   "parallel": "s Green",
+   "odds": {
+    "hobby": 66
+   }
+  },
+  {
+   "label": "Tier One Talent Relics Red",
+   "set": "Tier One Talent Relic",
+   "parallel": "s Red",
+   "odds": {
+    "hobby": 128
+   }
+  },
+  {
+   "label": "Tier One Talent Relics Holo Silver",
+   "set": "Tier One Talent Relic",
+   "parallel": "s Holo Silver",
+   "odds": {
+    "hobby": 319
+   }
+  },
+  {
+   "label": "Tier One Talent Relics Holo Platinum Blue",
+   "set": "Tier One Talent Relic",
+   "parallel": "s Holo Platinum Blue",
+   "odds": {
+    "hobby": 3189
+   }
+  },
+  {
+   "label": "Tier One Bat Knobs Holo Platinum Blue",
+   "set": "Tier One Bat Knobs",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 733
+   }
+  },
+  {
+   "label": "Tier One Limited Lumber Holo Platinum Blue",
+   "set": "Tier One Limited Lumber",
+   "parallel": "Holo Platinum Blue",
+   "odds": {
+    "hobby": 357
+   }
+  },
+  {
+   "label": "Milestone Material Autograph Relic",
+   "set": "Milestone Material Autograph Relic",
+   "parallel": "",
+   "odds": {
+    "hobby": 1276
+   }
+  },
+  {
+   "label": "Milestone Material Autograph Relic Red",
+   "set": "Milestone Material Autograph Relic",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 2551
+   }
+  },
+  {
+   "label": "Milestone Material Autograph Relic Holo Silver",
+   "set": "Milestone Material Autograph Relic",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 6377
+   }
+  },
+  {
+   "label": "Milestone Material Autograph Relic Pink",
+   "set": "Milestone Material Autograph Relic",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 12754
+   }
+  },
+  {
+   "label": "Milestone Material Autograph Relic Laundry Tag",
+   "set": "Milestone Material Autograph Relic",
+   "parallel": "Laundry Tag",
+   "odds": {
+    "hobby": 63769
+   }
+  },
+  {
+   "label": "Milestone Material Autograph Relic Nike Logo",
+   "set": "Milestone Material Autograph Relic",
+   "parallel": "Nike Logo",
+   "odds": {
+    "hobby": 63769
+   }
+  }
+ ]
+}

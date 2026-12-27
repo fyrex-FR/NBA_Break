@@ -1,0 +1,1231 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-cosmic-chrome-baseball-checklist",
+ "product_label": "2026 Topps Cosmic Chrome Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "lunar",
+   "label": "Lunar",
+   "channel": "special",
+   "group": "lunar",
+   "packs_per_box": 20
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Refractor",
+   "set": "Base",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 10,
+    "lunar": 10
+   }
+  },
+  {
+   "label": "Base Cards Nucleus Refractor",
+   "set": "Base",
+   "parallel": "Nucleus Refractor",
+   "odds": {
+    "hobby": 20,
+    "lunar": 20
+   }
+  },
+  {
+   "label": "Base Cards White Hole Refractor",
+   "set": "Base",
+   "parallel": "White Hole Refractor",
+   "odds": {
+    "hobby": 40,
+    "lunar": 40
+   }
+  },
+  {
+   "label": "Base Cards Magenta Cosmos Refractor",
+   "set": "Base",
+   "parallel": "Magenta Cosmos Refractor",
+   "odds": {
+    "hobby": 25,
+    "lunar": 25
+   }
+  },
+  {
+   "label": "Base Cards Aqua Equinox Refractor",
+   "set": "Base",
+   "parallel": "Aqua Equinox Refractor",
+   "odds": {
+    "hobby": 38,
+    "lunar": 38
+   }
+  },
+  {
+   "label": "Base Cards Purple Nebula Refractor",
+   "set": "Base",
+   "parallel": "Purple Nebula Refractor",
+   "odds": {
+    "hobby": 50,
+    "lunar": 50
+   }
+  },
+  {
+   "label": "Base Cards Blue Moon Refractor",
+   "set": "Base",
+   "parallel": "Blue Moon Refractor",
+   "odds": {
+    "hobby": 76,
+    "lunar": 76
+   }
+  },
+  {
+   "label": "Base Cards Green Space Dust Refractor",
+   "set": "Base",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 101,
+    "lunar": 100
+   }
+  },
+  {
+   "label": "Base Cards Gold Interstellar Refractor",
+   "set": "Base",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 151,
+    "lunar": 151
+   }
+  },
+  {
+   "label": "Base Cards Orange Galactic Refractor",
+   "set": "Base",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 303,
+    "lunar": 301
+   }
+  },
+  {
+   "label": "Base Cards Black Eclipse Refractor",
+   "set": "Base",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 757,
+    "lunar": 754
+   }
+  },
+  {
+   "label": "Base Cards Lunar Eclipse Refractor",
+   "set": "Base",
+   "parallel": "Lunar Eclipse Refractor",
+   "odds": {
+    "lunar": 2
+   }
+  },
+  {
+   "label": "Base Cards Red Flare Refractor",
+   "set": "Base",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 1513,
+    "lunar": 1507
+   }
+  },
+  {
+   "label": "Base Cards Superfractor",
+   "set": "Base",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 7567,
+    "lunar": 7586
+   }
+  },
+  {
+   "label": "Base Card Anti-Gravity Variation",
+   "set": "Base Cards Anti Gravity Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 961,
+    "lunar": 963
+   }
+  },
+  {
+   "label": "Base Card Anti-Gravity Variation Black Eclipse Refractor",
+   "set": "Base Cards Anti Gravity Variation",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Base Card Anti-Gravity Variation Red Flare Refractor",
+   "set": "Base Cards Anti Gravity Variation",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 12303,
+    "lunar": 12303
+   }
+  },
+  {
+   "label": "Base Card Anti-Gravity Variation Superfractor",
+   "set": "Base Cards Anti Gravity Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66552,
+    "lunar": 66552
+   }
+  },
+  {
+   "label": "Base Card Constellation Varition",
+   "set": "Base Cards Constellation Variation",
+   "parallel": "Varition",
+   "odds": {
+    "hobby": 605,
+    "lunar": 607
+   }
+  },
+  {
+   "label": "Cosmic Dust",
+   "set": "Cosmic Dust",
+   "parallel": "",
+   "odds": {
+    "hobby": 606,
+    "lunar": 607
+   }
+  },
+  {
+   "label": "Dual Star Cluster",
+   "set": "Dual Star Clusters",
+   "parallel": "",
+   "odds": {
+    "hobby": 25,
+    "lunar": 25
+   }
+  },
+  {
+   "label": "Dual Star Cluster Blue Moon Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Blue Moon Refractor",
+   "odds": {
+    "hobby": 1911,
+    "lunar": 1903
+   }
+  },
+  {
+   "label": "Dual Star Cluster Green Space Dust Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 2522,
+    "lunar": 2528
+   }
+  },
+  {
+   "label": "Dual Star Cluster Gold Interstellar Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 3793,
+    "lunar": 3793
+   }
+  },
+  {
+   "label": "Dual Star Cluster Orange Galactic Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 7567,
+    "lunar": 7535
+   }
+  },
+  {
+   "label": "Dual Star Cluster Black Eclipse Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 19265,
+    "lunar": 19265
+   }
+  },
+  {
+   "label": "Dual Star Cluster Lunar Exclipse Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 51
+   }
+  },
+  {
+   "label": "Dual Star Cluster Red Flare Refractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 39571,
+    "lunar": 39571
+   }
+  },
+  {
+   "label": "Dual Star Cluster Superfractor",
+   "set": "Dual Star Clusters",
+   "parallel": "Uperfractor",
+   "odds": {
+    "hobby": 292832,
+    "lunar": 292832
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent",
+   "set": "Extraterrestrial Talent",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "lunar": 6
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Blue Moon Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Blue Moon Refractor",
+   "odds": {
+    "hobby": 437,
+    "lunar": 435
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Green Space Dust Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 577,
+    "lunar": 575
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Gold Interstellar Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 865,
+    "lunar": 862
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Orange Galactic Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 1732,
+    "lunar": 1736
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Black Eclipse Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 4344,
+    "lunar": 4344
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Lunar Exclipse Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 11
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Red Flare Refractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 8715,
+    "lunar": 8715
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Superfractor",
+   "set": "Extraterrestrial Talent",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 45755,
+    "lunar": 45755
+   }
+  },
+  {
+   "label": "Forces Of The Diamond",
+   "set": "Forces Of The Diamond",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "lunar": 8
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Blue Moon Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Blue Moon Refractor",
+   "odds": {
+    "hobby": 612,
+    "lunar": 609
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Green Space Dust Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 808,
+    "lunar": 804
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Gold Interstellar Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 1212,
+    "lunar": 1207
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Orange Galactic Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 2430,
+    "lunar": 2436
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Black Eclipse Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Lunar Exclipse Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 16
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Red Flare Refractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 12303,
+    "lunar": 12303
+   }
+  },
+  {
+   "label": "Forces Of The Diamond Superfractor",
+   "set": "Forces Of The Diamond",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66552,
+    "lunar": 66552
+   }
+  },
+  {
+   "label": "Launched Into Orbit",
+   "set": "Launched Into Orbit",
+   "parallel": "",
+   "odds": {
+    "hobby": 40,
+    "lunar": 40
+   }
+  },
+  {
+   "label": "Launched Into Orbit Green Space Dust Refractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 404,
+    "lunar": 402
+   }
+  },
+  {
+   "label": "Launched Into Orbit Gold Interstellar Refractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 605,
+    "lunar": 603
+   }
+  },
+  {
+   "label": "Launched Into Orbit Orange Galactic Refractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 1212,
+    "lunar": 1215
+   }
+  },
+  {
+   "label": "Launched Into Orbit Black Eclipse Refractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 3037,
+    "lunar": 3037
+   }
+  },
+  {
+   "label": "Launched Into Orbit Lunar Exclipse Refractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 8
+   }
+  },
+  {
+   "label": "Launched Into Orbit Red Flare Refractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Launched Into Orbit Superfractor",
+   "set": "Launched Into Orbit",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 31152,
+    "lunar": 31152
+   }
+  },
+  {
+   "label": "Mars Attacks MLB",
+   "set": "Mars Attacks MLB",
+   "parallel": "",
+   "odds": {
+    "hobby": 1513,
+    "lunar": 1517
+   }
+  },
+  {
+   "label": "Planetarium",
+   "set": "Planetarium",
+   "parallel": "",
+   "odds": {
+    "hobby": 961,
+    "lunar": 963
+   }
+  },
+  {
+   "label": "Planetarium Black Eclipse Refractor",
+   "set": "Planetarium",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Planetarium Red Flare Refractor",
+   "set": "Planetarium",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 12303,
+    "lunar": 12303
+   }
+  },
+  {
+   "label": "Planetarium Superfractor",
+   "set": "Planetarium",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66552,
+    "lunar": 66552
+   }
+  },
+  {
+   "label": "Planetary Pursuit Sun",
+   "set": "Planetary Pursuit",
+   "parallel": "Sun",
+   "odds": {
+    "hobby": 120,
+    "lunar": 120
+   }
+  },
+  {
+   "label": "Planetary Pursuit Mercury",
+   "set": "Planetary Pursuit",
+   "parallel": "Mercury",
+   "odds": {
+    "hobby": 480,
+    "lunar": 480
+   }
+  },
+  {
+   "label": "Planetary Pursuit Venus",
+   "set": "Planetary Pursuit",
+   "parallel": "Venus",
+   "odds": {
+    "hobby": 720,
+    "lunar": 720
+   }
+  },
+  {
+   "label": "Planetary Pursuit Earth",
+   "set": "Planetary Pursuit",
+   "parallel": "Earth",
+   "odds": {
+    "hobby": 1200,
+    "lunar": 1200
+   }
+  },
+  {
+   "label": "Planetary Pursuit Mars",
+   "set": "Planetary Pursuit",
+   "parallel": "Mars",
+   "odds": {
+    "hobby": 1680,
+    "lunar": 1680
+   }
+  },
+  {
+   "label": "Planetary Pursuit Jupiter",
+   "set": "Planetary Pursuit",
+   "parallel": "Jupiter",
+   "odds": {
+    "hobby": 4800,
+    "lunar": 4800
+   }
+  },
+  {
+   "label": "Planetary Pursuit Saturn",
+   "set": "Planetary Pursuit",
+   "parallel": "Saturn",
+   "odds": {
+    "hobby": 7500,
+    "lunar": 7500
+   }
+  },
+  {
+   "label": "Planetary Pursuit Uranus",
+   "set": "Planetary Pursuit",
+   "parallel": "Uranus",
+   "odds": {
+    "hobby": 12000,
+    "lunar": 12000
+   }
+  },
+  {
+   "label": "Planetary Pursuit Neptune",
+   "set": "Planetary Pursuit",
+   "parallel": "Neptune",
+   "odds": {
+    "hobby": 20000,
+    "lunar": 20000
+   }
+  },
+  {
+   "label": "Planetary Pursuit Pluto",
+   "set": "Planetary Pursuit",
+   "parallel": "Pluto",
+   "odds": {
+    "hobby": 28000,
+    "lunar": 28000
+   }
+  },
+  {
+   "label": "Starfractor",
+   "set": "Starfractor",
+   "parallel": "",
+   "odds": {
+    "hobby": 282,
+    "lunar": 283
+   }
+  },
+  {
+   "label": "Starfractor Orange Refractor",
+   "set": "Starfractor",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 605,
+    "lunar": 603
+   }
+  },
+  {
+   "label": "Starfractor Black Refractor",
+   "set": "Starfractor",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1513,
+    "lunar": 1517
+   }
+  },
+  {
+   "label": "Starfractor Red Refractor",
+   "set": "Starfractor",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 3037,
+    "lunar": 3037
+   }
+  },
+  {
+   "label": "Starfractor Pink Refractor",
+   "set": "Starfractor",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 15251,
+    "lunar": 15251
+   }
+  },
+  {
+   "label": "Stars In The Night",
+   "set": "Stars In The Night",
+   "parallel": "",
+   "odds": {
+    "hobby": 80,
+    "lunar": 80
+   }
+  },
+  {
+   "label": "Stars In The Night Green Space Dust Refractor",
+   "set": "Stars In The Night",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 808,
+    "lunar": 804
+   }
+  },
+  {
+   "label": "Stars In The Night Gold Interstellar Refractor",
+   "set": "Stars In The Night",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 1212,
+    "lunar": 1215
+   }
+  },
+  {
+   "label": "Stars In The Night Orange Galactic Refractor",
+   "set": "Stars In The Night",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 2430,
+    "lunar": 2436
+   }
+  },
+  {
+   "label": "Stars In The Night Black Eclipse Refractor",
+   "set": "Stars In The Night",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Stars In The Night Lunar Exclipse Refractor",
+   "set": "Stars In The Night",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 16
+   }
+  },
+  {
+   "label": "Stars In The Night Red Flare Refractor",
+   "set": "Stars In The Night",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 12303,
+    "lunar": 12303
+   }
+  },
+  {
+   "label": "Stars In The Night Superfractor",
+   "set": "Stars In The Night",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66552,
+    "lunar": 66552
+   }
+  },
+  {
+   "label": "Stella Nova",
+   "set": "Stella Nova",
+   "parallel": "",
+   "odds": {
+    "hobby": 80,
+    "lunar": 80
+   }
+  },
+  {
+   "label": "Stella Nova Green Space Dust Refractor",
+   "set": "Stella Nova",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 808,
+    "lunar": 804
+   }
+  },
+  {
+   "label": "Stella Nova Gold Interstellar Refractor",
+   "set": "Stella Nova",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 1212,
+    "lunar": 1215
+   }
+  },
+  {
+   "label": "Stella Nova Orange Galactic Refractor",
+   "set": "Stella Nova",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 2430,
+    "lunar": 2436
+   }
+  },
+  {
+   "label": "Stella Nova Black Eclipse Refractor",
+   "set": "Stella Nova",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Stella Nova Lunar Exclipse Refractor",
+   "set": "Stella Nova",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 16
+   }
+  },
+  {
+   "label": "Stella Nova Red Flare Refractor",
+   "set": "Stella Nova",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 12303,
+    "lunar": 12303
+   }
+  },
+  {
+   "label": "Stella Nova Superfractor",
+   "set": "Stella Nova",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66552,
+    "lunar": 66552
+   }
+  },
+  {
+   "label": "Stellar Stars",
+   "set": "Stellar Stars",
+   "parallel": "",
+   "odds": {
+    "hobby": 8,
+    "lunar": 8
+   }
+  },
+  {
+   "label": "Stellar Stars Blue Moon Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Blue Moon Refractor",
+   "odds": {
+    "hobby": 612,
+    "lunar": 609
+   }
+  },
+  {
+   "label": "Stellar Stars Green Space Dust Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 808,
+    "lunar": 804
+   }
+  },
+  {
+   "label": "Stellar Stars Gold Interstellar Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 1212,
+    "lunar": 1207
+   }
+  },
+  {
+   "label": "Stellar Stars Orange Galactic Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 2430,
+    "lunar": 2436
+   }
+  },
+  {
+   "label": "Stellar Stars Black Eclipse Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 6100,
+    "lunar": 6100
+   }
+  },
+  {
+   "label": "Stellar Stars Lunar Exclipse Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 16
+   }
+  },
+  {
+   "label": "Stellar Stars Red Flare Refractor",
+   "set": "Stellar Stars",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 12303,
+    "lunar": 12303
+   }
+  },
+  {
+   "label": "Stellar Stars Superfractor",
+   "set": "Stellar Stars",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 66552,
+    "lunar": 66552
+   }
+  },
+  {
+   "label": "Supernova",
+   "set": "Supernova",
+   "parallel": "",
+   "odds": {
+    "hobby": 1214,
+    "lunar": 77
+   }
+  },
+  {
+   "label": "Triple Star Clusters",
+   "set": "Triple Star Clusters",
+   "parallel": "",
+   "odds": {
+    "hobby": 29,
+    "lunar": 29
+   }
+  },
+  {
+   "label": "Triple Star Clusters Blue Moon Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Blue Moon Refractor",
+   "odds": {
+    "hobby": 2186,
+    "lunar": 2177
+   }
+  },
+  {
+   "label": "Triple Star Clusters Green Space Dust Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 2892,
+    "lunar": 2899
+   }
+  },
+  {
+   "label": "Triple Star Clusters Gold Interstellar Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 4344,
+    "lunar": 4344
+   }
+  },
+  {
+   "label": "Triple Star Clusters Orange Galactic Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 8715,
+    "lunar": 8715
+   }
+  },
+  {
+   "label": "Triple Star Clusters Black Eclipse Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 22184,
+    "lunar": 22184
+   }
+  },
+  {
+   "label": "Triple Star Clusters Lunar Exclipse Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 58
+   }
+  },
+  {
+   "label": "Triple Star Clusters Red Flare Refractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 45755,
+    "lunar": 45755
+   }
+  },
+  {
+   "label": "Triple Star Clusters Superfractor",
+   "set": "Triple Star Clusters",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 366040,
+    "lunar": 366040
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 136
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Green Space Dust Refractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 391
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Gold Interstellar Refractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 547
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Orange Galactic Refractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 1079
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Black Eclipse Refractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 2617
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Lunar Exclipse Refractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 37
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Red Flare Refractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 5310
+   }
+  },
+  {
+   "label": "Cosmic Chrome Autograph Variation Superfractor",
+   "set": "Cosmic Chrome Autograph Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 25177
+   }
+  },
+  {
+   "label": "Cosmic Explorers Cut Signature",
+   "set": "Cosmic Explorers Cut Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 85901
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 653
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Green Space Dust Refractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Green Space Dust Refractor",
+   "odds": {
+    "hobby": 1947
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Gold Interstellar Refractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Gold Interstellar Refractor",
+   "odds": {
+    "hobby": 1724
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Orange Galactic Refractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Orange Galactic Refractor",
+   "odds": {
+    "hobby": 3318
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Black Eclipse Refractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 8392
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Lunar Exclipse Refractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Lunar Exclipse Refractor",
+   "odds": {
+    "lunar": 96
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Red Flare Refractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 15702
+   }
+  },
+  {
+   "label": "Extraterrestrial Talent Autograph Variation Superfractor",
+   "set": "Extraterrestrial Talent Autograph Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 76858
+   }
+  },
+  {
+   "label": "Launched Into Orbit Autograph Variation",
+   "set": "Launched Into Orbit Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1051
+   }
+  },
+  {
+   "label": "Launched Into Orbit Autograph Variation Black Eclipse Refractor",
+   "set": "Launched Into Orbit Autograph Variation",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 4867
+   }
+  },
+  {
+   "label": "Launched Into Orbit Autograph Variation Red Flare Refractor",
+   "set": "Launched Into Orbit Autograph Variation",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 9934
+   }
+  },
+  {
+   "label": "Launched Into Orbit Autograph Variation Superfractor",
+   "set": "Launched Into Orbit Autograph Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 47107
+   }
+  },
+  {
+   "label": "Star Clusters Dual Autograph",
+   "set": "Star Clusters Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 15535
+   }
+  },
+  {
+   "label": "Star Clusters Dual Autograph Red Flare Refractor",
+   "set": "Star Clusters Dual Autographs",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 30423
+   }
+  },
+  {
+   "label": "Star Clusters Dual Autograph Superfractor",
+   "set": "Star Clusters Dual Autographs",
+   "parallel": "Uperfractor",
+   "odds": {
+    "hobby": 146032
+   }
+  },
+  {
+   "label": "Stellar Stars Autograph Variation",
+   "set": "Stellar Stars Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1622
+   }
+  },
+  {
+   "label": "Stellar Stars Autograph Variation Black Eclipse Refractor",
+   "set": "Stellar Stars Autograph Variation",
+   "parallel": "Black Eclipse Refractor",
+   "odds": {
+    "hobby": 7338
+   }
+  },
+  {
+   "label": "Stellar Stars Autograph Variation Red Flare Refractor",
+   "set": "Stellar Stars Autograph Variation",
+   "parallel": "Red Flare Refractor",
+   "odds": {
+    "hobby": 14750
+   }
+  },
+  {
+   "label": "Stellar Stars Autograph Variation Superfractor",
+   "set": "Stellar Stars Autograph Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 81128
+   }
+  }
+ ]
+}

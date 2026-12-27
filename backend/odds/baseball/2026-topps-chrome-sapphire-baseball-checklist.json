@@ -1,0 +1,219 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-chrome-sapphire-baseball-checklist",
+ "product_label": "2026 Topps Chrome Baseball Sapphire Edition",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Gold Sapphire",
+   "set": "Base",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Base Cards White Sapphire",
+   "set": "Base",
+   "parallel": "White Sapphire",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Base Cards Orange Sapphire",
+   "set": "Base",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 14
+   }
+  },
+  {
+   "label": "Base Cards Black Sapphire",
+   "set": "Base",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 35
+   }
+  },
+  {
+   "label": "Base Cards Red Sapphire",
+   "set": "Base",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 70
+   }
+  },
+  {
+   "label": "Base Cards Padpardascha",
+   "set": "Base",
+   "parallel": "Padpardascha",
+   "odds": {
+    "hobby": 344
+   }
+  },
+  {
+   "label": "Base Card Image Variations Sapphire",
+   "set": "Base Cards Image Variations",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 28
+   }
+  },
+  {
+   "label": "Base Card Image Variations Gold Sapphire",
+   "set": "Base Cards Image Variations",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 42
+   }
+  },
+  {
+   "label": "Base Card Image Variations Orange Sapphire",
+   "set": "Base Cards Image Variations",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 84
+   }
+  },
+  {
+   "label": "Base Card Image Variations Black Sapphire",
+   "set": "Base Cards Image Variations",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 209
+   }
+  },
+  {
+   "label": "Base Card Image Variations Red Sapphire",
+   "set": "Base Cards Image Variations",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 417
+   }
+  },
+  {
+   "label": "Base Card Image Variations Padpardascha",
+   "set": "Base Cards Image Variations",
+   "parallel": "Padpardascha",
+   "odds": {
+    "hobby": 2064
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs Green",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 35
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs Purple",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographsgold",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 64
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs Orange",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 130
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs Black",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 327
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs Red",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 621
+   }
+  },
+  {
+   "label": "Topps Chrome Sapphire Autographs Padpardascha",
+   "set": "Topps Chrome Sapphire Autographs",
+   "parallel": "Padpardascha",
+   "odds": {
+    "hobby": 3065
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 155
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Orange",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 371
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Black",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 784
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Red",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 1556
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Padpardascha",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Padpardascha",
+   "odds": {
+    "hobby": 7779
+   }
+  }
+ ]
+}

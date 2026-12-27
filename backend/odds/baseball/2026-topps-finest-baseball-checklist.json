@@ -1,0 +1,2647 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-finest-baseball-checklist",
+ "product_label": "2026 Topps Finest Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 6
+  },
+  {
+   "key": "fdi",
+   "label": "First Day Issue",
+   "channel": "hobby",
+   "group": "fdi",
+   "packs_per_box": 6
+  },
+  {
+   "key": "breaker",
+   "label": "Breaker",
+   "channel": "hobby",
+   "group": "delight",
+   "packs_per_box": 1
+  },
+  {
+   "key": "mega",
+   "label": "Mega",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Common Refractor",
+   "set": "Base - Common",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 3,
+    "fdi": 3,
+    "breaker": 2,
+    "mega": 9
+   }
+  },
+  {
+   "label": "Base Cards Common Oil Spill Refractor",
+   "set": "Base - Common",
+   "parallel": "Oil Spill Refractor",
+   "odds": {
+    "hobby": 131,
+    "fdi": 131
+   }
+  },
+  {
+   "label": "Base Cards Common X-Fractor",
+   "set": "Base - Common",
+   "parallel": "X-Fractor",
+   "odds": {
+    "hobby": 2,
+    "fdi": 2
+   }
+  },
+  {
+   "label": "Base Cards Common Purple Refractor",
+   "set": "Base - Common",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 101,
+    "fdi": 85,
+    "breaker": 21,
+    "mega": 722
+   }
+  },
+  {
+   "label": "Base Cards Common Blue Refractor",
+   "set": "Base - Common",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 51,
+    "fdi": 43,
+    "breaker": 11,
+    "mega": 361
+   }
+  },
+  {
+   "label": "Base Cards Common Yellow Refractor",
+   "set": "Base - Common",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 28,
+    "fdi": 23,
+    "breaker": 6,
+    "mega": 197
+   }
+  },
+  {
+   "label": "Base Cards Common Purple X-Fractor",
+   "set": "Base - Common",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "hobby": 55,
+    "fdi": 85
+   }
+  },
+  {
+   "label": "Base Cards Common Green Refractor",
+   "set": "Base - Common",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 77,
+    "fdi": 65,
+    "breaker": 16,
+    "mega": 547
+   }
+  },
+  {
+   "label": "Base Cards Common White X-Fractor",
+   "set": "Base - Common",
+   "parallel": "White X-Fractor",
+   "odds": {
+    "hobby": 138,
+    "fdi": 211
+   }
+  },
+  {
+   "label": "Base Cards Common Gold Refractor",
+   "set": "Base - Common",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 152,
+    "fdi": 127,
+    "breaker": 31,
+    "mega": 1083
+   }
+  },
+  {
+   "label": "Base Cards Common Orange Refractor",
+   "set": "Base - Common",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 303,
+    "fdi": 254,
+    "breaker": 62,
+    "mega": 2166
+   }
+  },
+  {
+   "label": "Base Cards Common Black Refractor",
+   "set": "Base - Common",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 756,
+    "fdi": 610,
+    "breaker": 154,
+    "mega": 5411
+   }
+  },
+  {
+   "label": "Base Cards Common FDI Molten Mercury",
+   "set": "Base - Common",
+   "parallel": "FDI Molten Mercury",
+   "odds": {
+    "fdi": 6
+   }
+  },
+  {
+   "label": "Base Cards Common Red Refractor",
+   "set": "Base - Common",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1511,
+    "fdi": 1220,
+    "breaker": 312,
+    "mega": 14468
+   }
+  },
+  {
+   "label": "Base Cards Common Superfractor",
+   "set": "Base - Common",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 7642,
+    "fdi": 6096,
+    "breaker": 1471,
+    "mega": 10851
+   }
+  },
+  {
+   "label": "Base Cards Common Purple Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Purple Geometric Refractor",
+   "odds": {
+    "breaker": 2
+   }
+  },
+  {
+   "label": "Base Cards Common Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Geometric Refractor",
+   "odds": {
+    "breaker": 2
+   }
+  },
+  {
+   "label": "Base Cards Common Gold Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Gold Geometric Refractor",
+   "odds": {
+    "breaker": 3
+   }
+  },
+  {
+   "label": "Base Cards Common Orange Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Orange Geometric Refractor",
+   "odds": {
+    "breaker": 5
+   }
+  },
+  {
+   "label": "Base Cards Common Black Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Black Geometric Refractor",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Base Cards Common Red Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Red Geometric Refractor",
+   "odds": {
+    "breaker": 22
+   }
+  },
+  {
+   "label": "Base Cards Common Tie-Dye Geometric Refractor",
+   "set": "Base - Common",
+   "parallel": "Tie-Dye Geometric Refractor",
+   "odds": {
+    "breaker": 54
+   }
+  },
+  {
+   "label": "Base Cards Common Pink Refractor",
+   "set": "Base - Common",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 31,
+    "fdi": 26,
+    "breaker": 7,
+    "mega": 217
+   }
+  },
+  {
+   "label": "Base Cards Common Aqua Refractor",
+   "set": "Base - Common",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 38,
+    "fdi": 33,
+    "breaker": 8,
+    "mega": 272
+   }
+  },
+  {
+   "label": "Base Cards Common Green X-Fractor",
+   "set": "Base - Common",
+   "parallel": "Green X-Fractor",
+   "odds": {
+    "hobby": 42,
+    "fdi": 65
+   }
+  },
+  {
+   "label": "Base Cards Common Gold X-Fractor",
+   "set": "Base - Common",
+   "parallel": "Gold X-Fractor",
+   "odds": {
+    "hobby": 83,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Base Cards Common White Refractor",
+   "set": "Base - Common",
+   "parallel": "White Refractor",
+   "odds": {
+    "hobby": 252,
+    "fdi": 211,
+    "breaker": 52,
+    "mega": 1804
+   }
+  },
+  {
+   "label": "Base Cards Common Orange X-Fractor",
+   "set": "Base - Common",
+   "parallel": "Orange X-Fractor",
+   "odds": {
+    "hobby": 165,
+    "fdi": 254
+   }
+  },
+  {
+   "label": "Base Cards Common Black X-Fractor",
+   "set": "Base - Common",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "hobby": 413,
+    "fdi": 610
+   }
+  },
+  {
+   "label": "Base Cards Common Red X-Fractor",
+   "set": "Base - Common",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "hobby": 826,
+    "fdi": 1220
+   }
+  },
+  {
+   "label": "Base Cards Common Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Mini Diamond",
+   "odds": {
+    "mega": 3
+   }
+  },
+  {
+   "label": "Base Cards Common Blue Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Blue Mini Diamond",
+   "odds": {
+    "mega": 138
+   }
+  },
+  {
+   "label": "Base Cards Common Green Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Green Mini Diamond",
+   "odds": {
+    "mega": 208
+   }
+  },
+  {
+   "label": "Base Cards Common Purple Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Purple Mini Diamond",
+   "odds": {
+    "mega": 275
+   }
+  },
+  {
+   "label": "Base Cards Common Gold Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Gold Mini Diamond",
+   "odds": {
+    "mega": 412
+   }
+  },
+  {
+   "label": "Base Cards Common White Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "White Mini Diamond",
+   "odds": {
+    "mega": 686
+   }
+  },
+  {
+   "label": "Base Cards Common Orange Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Orange Mini Diamond",
+   "odds": {
+    "mega": 823
+   }
+  },
+  {
+   "label": "Base Cards Common Black Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Black Mini Diamond",
+   "odds": {
+    "mega": 2057
+   }
+  },
+  {
+   "label": "Base Cards Common Red Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Red Mini Diamond",
+   "odds": {
+    "mega": 4118
+   }
+  },
+  {
+   "label": "Base Cards Common Pink Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Pink Mini Diamond",
+   "odds": {
+    "mega": 83
+   }
+  },
+  {
+   "label": "Base Cards Common Aqua Mini Diamond",
+   "set": "Base - Common",
+   "parallel": "Aqua Mini Diamond",
+   "odds": {
+    "mega": 104
+   }
+  },
+  {
+   "label": "Base Cards Uncommon",
+   "set": "Base - Uncommon",
+   "parallel": "",
+   "odds": {
+    "hobby": 1,
+    "fdi": 1,
+    "mega": 2
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 16,
+    "fdi": 16,
+    "breaker": 3,
+    "mega": 48
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Oil Spill Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Oil Spill Refractor",
+   "odds": {
+    "hobby": 316,
+    "fdi": 316
+   }
+  },
+  {
+   "label": "Base Cards Uncommon X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "X-Fractor",
+   "odds": {
+    "hobby": 4,
+    "fdi": 4
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Purple Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 101,
+    "fdi": 85,
+    "breaker": 21,
+    "mega": 722
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Blue Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 51,
+    "fdi": 43,
+    "breaker": 11,
+    "mega": 361
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Yellow Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 28,
+    "fdi": 24,
+    "breaker": 6,
+    "mega": 197
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Purple X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "hobby": 55,
+    "fdi": 85
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Green Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 77,
+    "fdi": 65,
+    "breaker": 16,
+    "mega": 547
+   }
+  },
+  {
+   "label": "Base Cards Uncommon White X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "White X-Fractor",
+   "odds": {
+    "hobby": 138,
+    "fdi": 211
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Gold Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 152,
+    "fdi": 127,
+    "breaker": 31,
+    "mega": 1082
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Orange Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 303,
+    "fdi": 254,
+    "breaker": 62,
+    "mega": 2166
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Black Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 756,
+    "fdi": 610,
+    "breaker": 154,
+    "mega": 5411
+   }
+  },
+  {
+   "label": "Base Cards Uncommon FDI Molten Mercury",
+   "set": "Base - Uncommon",
+   "parallel": "FDI Molten Mercury",
+   "odds": {
+    "fdi": 6
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Red Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1511,
+    "fdi": 1220,
+    "breaker": 312,
+    "mega": 10851
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Superfractor",
+   "set": "Base - Uncommon",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 7642,
+    "fdi": 6096,
+    "breaker": 1471,
+    "mega": 54534
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Geometric Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Geometric Refractor",
+   "odds": {
+    "breaker": 3
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Gold Geometric Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Gold Geometric Refractor",
+   "odds": {
+    "breaker": 3
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Orange Geometric Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Orange Geometric Refractor",
+   "odds": {
+    "breaker": 5
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Black Geometric Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Black Geometric Refractor",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Red Geometric Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Red Geometric Refractor",
+   "odds": {
+    "breaker": 22
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Tie-Dye Geometric Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Tie-Dye Geometric Refractor",
+   "odds": {
+    "breaker": 54
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Pink Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 31,
+    "fdi": 26,
+    "breaker": 7,
+    "mega": 217
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Aqua Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 38,
+    "fdi": 33,
+    "breaker": 8,
+    "mega": 272
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Green X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "Green X-Fractor",
+   "odds": {
+    "hobby": 42,
+    "fdi": 65
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Gold X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "Gold X-Fractor",
+   "odds": {
+    "hobby": 83,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Base Cards Uncommon White Refractor",
+   "set": "Base - Uncommon",
+   "parallel": "White Refractor",
+   "odds": {
+    "hobby": 252,
+    "fdi": 211,
+    "breaker": 52,
+    "mega": 1804
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Orange X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "Orange X-Fractor",
+   "odds": {
+    "hobby": 165,
+    "fdi": 254
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Black X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "hobby": 413,
+    "fdi": 610
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Red X-Fractor",
+   "set": "Base - Uncommon",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "hobby": 826,
+    "fdi": 1220
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Mini Diamond",
+   "odds": {
+    "mega": 9
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Blue Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Blue Mini Diamond",
+   "odds": {
+    "mega": 138
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Green Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Green Mini Diamond",
+   "odds": {
+    "mega": 208
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Purple Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Purple Mini Diamond",
+   "odds": {
+    "mega": 275
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Gold Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Gold Mini Diamond",
+   "odds": {
+    "mega": 412
+   }
+  },
+  {
+   "label": "Base Cards Uncommon White Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "White Mini Diamond",
+   "odds": {
+    "mega": 686
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Orange Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Orange Mini Diamond",
+   "odds": {
+    "mega": 823
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Black Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Black Mini Diamond",
+   "odds": {
+    "mega": 2057
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Red Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Red Mini Diamond",
+   "odds": {
+    "mega": 4118
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Pink Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Pink Mini Diamond",
+   "odds": {
+    "mega": 83
+   }
+  },
+  {
+   "label": "Base Cards Uncommon Aqua Mini Diamond",
+   "set": "Base - Uncommon",
+   "parallel": "Aqua Mini Diamond",
+   "odds": {
+    "mega": 104
+   }
+  },
+  {
+   "label": "Base Cards Rare",
+   "set": "Base - Rare",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "fdi": 3,
+    "mega": 6
+   }
+  },
+  {
+   "label": "Base Cards Rare Refractor",
+   "set": "Base - Rare",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 48,
+    "fdi": 48,
+    "breaker": 4,
+    "mega": 144
+   }
+  },
+  {
+   "label": "Base Cards Rare Oil Spill Refractor",
+   "set": "Base - Rare",
+   "parallel": "Oil Spill Refractor",
+   "odds": {
+    "hobby": 790,
+    "fdi": 790
+   }
+  },
+  {
+   "label": "Base Cards Rare X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "X-Fractor",
+   "odds": {
+    "hobby": 12,
+    "fdi": 12
+   }
+  },
+  {
+   "label": "Base Cards Rare Purple Refractor",
+   "set": "Base - Rare",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 101,
+    "fdi": 85,
+    "breaker": 21,
+    "mega": 722
+   }
+  },
+  {
+   "label": "Base Cards Rare Blue Refractor",
+   "set": "Base - Rare",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 51,
+    "fdi": 43,
+    "breaker": 11,
+    "mega": 361
+   }
+  },
+  {
+   "label": "Base Cards Rare Yellow Refractor",
+   "set": "Base - Rare",
+   "parallel": "Yellow Refractor",
+   "odds": {
+    "hobby": 28,
+    "fdi": 24,
+    "breaker": 6,
+    "mega": 197
+   }
+  },
+  {
+   "label": "Base Cards Rare Purple X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "Purple X-Fractor",
+   "odds": {
+    "hobby": 55,
+    "fdi": 85
+   }
+  },
+  {
+   "label": "Base Cards Rare Green Refractor",
+   "set": "Base - Rare",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 77,
+    "fdi": 65,
+    "breaker": 16,
+    "mega": 547
+   }
+  },
+  {
+   "label": "Base Cards Rare White X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "White X-Fractor",
+   "odds": {
+    "hobby": 138,
+    "fdi": 211
+   }
+  },
+  {
+   "label": "Base Cards Rare Gold Refractor",
+   "set": "Base - Rare",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 152,
+    "fdi": 127,
+    "breaker": 31,
+    "mega": 1083
+   }
+  },
+  {
+   "label": "Base Cards Rare Orange Refractor",
+   "set": "Base - Rare",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 303,
+    "fdi": 254,
+    "breaker": 62,
+    "mega": 907
+   }
+  },
+  {
+   "label": "Base Cards Rare Black Refractor",
+   "set": "Base - Rare",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 756,
+    "fdi": 610,
+    "breaker": 154,
+    "mega": 7214
+   }
+  },
+  {
+   "label": "Base Cards Rare Red Refractor",
+   "set": "Base - Rare",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1511,
+    "fdi": 1220,
+    "breaker": 312,
+    "mega": 10851
+   }
+  },
+  {
+   "label": "Base Cards Rare Superfractor",
+   "set": "Base - Rare",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 7642,
+    "fdi": 6096,
+    "breaker": 1471,
+    "mega": 54554
+   }
+  },
+  {
+   "label": "Base Cards Rare Geometric Refractor",
+   "set": "Base - Rare",
+   "parallel": "Geometric Refractor",
+   "odds": {
+    "breaker": 4
+   }
+  },
+  {
+   "label": "Base Cards Rare Gold Geometric Refractor",
+   "set": "Base - Rare",
+   "parallel": "Gold Geometric Refractor",
+   "odds": {
+    "breaker": 3
+   }
+  },
+  {
+   "label": "Base Cards Rare Orange Geometric Refractor",
+   "set": "Base - Rare",
+   "parallel": "Orange Geometric Refractor",
+   "odds": {
+    "breaker": 5
+   }
+  },
+  {
+   "label": "Base Cards Rare Black Geometric Refractor",
+   "set": "Base - Rare",
+   "parallel": "Black Geometric Refractor",
+   "odds": {
+    "breaker": 11
+   }
+  },
+  {
+   "label": "Base Cards Rare Red Geometric Refractor",
+   "set": "Base - Rare",
+   "parallel": "Red Geometric Refractor",
+   "odds": {
+    "breaker": 22
+   }
+  },
+  {
+   "label": "Base Cards Rare Tie-Dye Geometric Refractor",
+   "set": "Base - Rare",
+   "parallel": "Tie-Dye Geometric Refractor",
+   "odds": {
+    "breaker": 54
+   }
+  },
+  {
+   "label": "Base Cards Rare Pink Refractor",
+   "set": "Base - Rare",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "hobby": 31,
+    "fdi": 26,
+    "breaker": 7,
+    "mega": 217
+   }
+  },
+  {
+   "label": "Base Cards Rare Aqua Refractor",
+   "set": "Base - Rare",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "hobby": 38,
+    "fdi": 33,
+    "breaker": 8,
+    "mega": 272
+   }
+  },
+  {
+   "label": "Base Cards Rare Green X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "Green X-Fractor",
+   "odds": {
+    "hobby": 42,
+    "fdi": 65
+   }
+  },
+  {
+   "label": "Base Cards Rare Gold X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "Gold X-Fractor",
+   "odds": {
+    "hobby": 83,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Base Cards Rare White Refractor",
+   "set": "Base - Rare",
+   "parallel": "White Refractor",
+   "odds": {
+    "hobby": 252,
+    "fdi": 211,
+    "breaker": 52,
+    "mega": 1804
+   }
+  },
+  {
+   "label": "Base Cards Rare Orange X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "Orange X-Fractor",
+   "odds": {
+    "hobby": 165,
+    "fdi": 254
+   }
+  },
+  {
+   "label": "Base Cards Rare Black X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "Black X-Fractor",
+   "odds": {
+    "hobby": 413,
+    "fdi": 610
+   }
+  },
+  {
+   "label": "Base Cards Rare Red X-Fractor",
+   "set": "Base - Rare",
+   "parallel": "Red X-Fractor",
+   "odds": {
+    "hobby": 826,
+    "fdi": 1220
+   }
+  },
+  {
+   "label": "Base Cards Rare Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Mini Diamond",
+   "odds": {
+    "mega": 27
+   }
+  },
+  {
+   "label": "Base Cards Rare Blue Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Blue Mini Diamond",
+   "odds": {
+    "mega": 138
+   }
+  },
+  {
+   "label": "Base Cards Rare Green Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Green Mini Diamond",
+   "odds": {
+    "mega": 208
+   }
+  },
+  {
+   "label": "Base Cards Rare Purple Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Purple Mini Diamond",
+   "odds": {
+    "mega": 275
+   }
+  },
+  {
+   "label": "Base Cards Rare Gold Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Gold Mini Diamond",
+   "odds": {
+    "mega": 412
+   }
+  },
+  {
+   "label": "Base Cards Rare White Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "White Mini Diamond",
+   "odds": {
+    "mega": 686
+   }
+  },
+  {
+   "label": "Base Cards Rare Orange Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Orange Mini Diamond",
+   "odds": {
+    "mega": 823
+   }
+  },
+  {
+   "label": "Base Cards Rare Black Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Black Mini Diamond",
+   "odds": {
+    "mega": 2057
+   }
+  },
+  {
+   "label": "Base Cards Rare Red Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Red Mini Diamond",
+   "odds": {
+    "mega": 4118
+   }
+  },
+  {
+   "label": "Base Cards Rare Pink Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Pink Mini Diamond",
+   "odds": {
+    "mega": 83
+   }
+  },
+  {
+   "label": "Base Cards Rare Aqua Mini Diamond",
+   "set": "Base - Rare",
+   "parallel": "Aqua Mini Diamond",
+   "odds": {
+    "mega": 104
+   }
+  },
+  {
+   "label": "Arrivals",
+   "set": "Arrivals",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "fdi": 3,
+    "mega": 7
+   }
+  },
+  {
+   "label": "Arrivals Refractor",
+   "set": "Arrivals",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 24,
+    "fdi": 24,
+    "mega": 20
+   }
+  },
+  {
+   "label": "Arrivals Purple Refractor",
+   "set": "Arrivals",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 336,
+    "fdi": 278,
+    "breaker": 52,
+    "mega": 1822
+   }
+  },
+  {
+   "label": "Arrivals Green Refractor",
+   "set": "Arrivals",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 255,
+    "fdi": 218,
+    "breaker": 52,
+    "mega": 2404
+   }
+  },
+  {
+   "label": "Arrivals Gold Refractor",
+   "set": "Arrivals",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 504,
+    "fdi": 436,
+    "breaker": 103,
+    "mega": 3604
+   }
+  },
+  {
+   "label": "Arrivals Orange Refractor",
+   "set": "Arrivals",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 865,
+    "fdi": 762,
+    "breaker": 175,
+    "mega": 6176
+   }
+  },
+  {
+   "label": "Arrivals Black Refractor",
+   "set": "Arrivals",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2166,
+    "fdi": 2032,
+    "breaker": 448,
+    "mega": 15464
+   }
+  },
+  {
+   "label": "Arrivals Red Refractor",
+   "set": "Arrivals",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 4331,
+    "fdi": 3048,
+    "breaker": 858,
+    "mega": 31174
+   }
+  },
+  {
+   "label": "Arrivals Superfractor",
+   "set": "Arrivals",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 21651,
+    "fdi": 6096,
+    "breaker": 5148,
+    "mega": 151071
+   }
+  },
+  {
+   "label": "Finest Timelines",
+   "set": "Finest Timelines",
+   "parallel": "",
+   "odds": {
+    "hobby": 4,
+    "fdi": 4,
+    "mega": 20
+   }
+  },
+  {
+   "label": "Finest Timelines Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 40,
+    "fdi": 40,
+    "mega": 60
+   }
+  },
+  {
+   "label": "Finest Timelines Purple Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 1007,
+    "fdi": 871,
+    "breaker": 206,
+    "mega": 7221
+   }
+  },
+  {
+   "label": "Finest Timelines Green Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 763,
+    "fdi": 871,
+    "breaker": 206,
+    "mega": 7221
+   }
+  },
+  {
+   "label": "Finest Timelines Gold Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 1510,
+    "fdi": 1219,
+    "breaker": 312,
+    "mega": 10850
+   }
+  },
+  {
+   "label": "Finest Timelines Orange Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 3021,
+    "fdi": 3048,
+    "breaker": 606,
+    "mega": 21582
+   }
+  },
+  {
+   "label": "Finest Timelines Black Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 7641,
+    "fdi": 6096,
+    "breaker": 1471,
+    "mega": 54554
+   }
+  },
+  {
+   "label": "Finest Timelines Red Refractor",
+   "set": "Finest Timelines",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 14989,
+    "fdi": 6096,
+    "breaker": 3432,
+    "mega": 109107
+   }
+  },
+  {
+   "label": "Finest Timelines Superfractor",
+   "set": "Finest Timelines",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 77943,
+    "fdi": 6096,
+    "breaker": 10296,
+    "mega": 490980
+   }
+  },
+  {
+   "label": "Topps Team Finest",
+   "set": "Topps Team Finest",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "fdi": 3,
+    "mega": 8
+   }
+  },
+  {
+   "label": "Topps Team Finest Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 24,
+    "fdi": 24,
+    "mega": 24
+   }
+  },
+  {
+   "label": "Topps Team Finest Purple Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 403,
+    "fdi": 339,
+    "breaker": 83,
+    "mega": 2884
+   }
+  },
+  {
+   "label": "Topps Team Finest Green Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 306,
+    "fdi": 254,
+    "breaker": 63,
+    "mega": 2184
+   }
+  },
+  {
+   "label": "Topps Team Finest Gold Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 604,
+    "fdi": 508,
+    "breaker": 123,
+    "mega": 4325
+   }
+  },
+  {
+   "label": "Topps Team Finest Orange Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1207,
+    "fdi": 1016,
+    "breaker": 246,
+    "mega": 8651
+   }
+  },
+  {
+   "label": "Topps Team Finest Black Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 3022,
+    "fdi": 3048,
+    "breaker": 606,
+    "mega": 21582
+   }
+  },
+  {
+   "label": "Topps Team Finest Red Refractor",
+   "set": "Topps Team Finest",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 6090,
+    "fdi": 6096,
+    "breaker": 1287,
+    "mega": 43643
+   }
+  },
+  {
+   "label": "Topps Team Finest Superfractor",
+   "set": "Topps Team Finest",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 29978,
+    "fdi": 6096,
+    "breaker": 5148,
+    "mega": 218214
+   }
+  },
+  {
+   "label": "Worlds Finest",
+   "set": "Worlds Finest",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "fdi": 3,
+    "mega": 6
+   }
+  },
+  {
+   "label": "Worlds Finest Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 24,
+    "fdi": 24,
+    "mega": 18
+   }
+  },
+  {
+   "label": "Worlds Finest Purple Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 288,
+    "fdi": 244,
+    "breaker": 59,
+    "mega": 2061
+   }
+  },
+  {
+   "label": "Worlds Finest Green Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 218,
+    "fdi": 185,
+    "breaker": 45,
+    "mega": 1562
+   }
+  },
+  {
+   "label": "Worlds Finest Gold Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 433,
+    "fdi": 359,
+    "breaker": 88,
+    "mega": 3093
+   }
+  },
+  {
+   "label": "Worlds Finest Orange Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 865,
+    "fdi": 762,
+    "breaker": 175,
+    "mega": 6176
+   }
+  },
+  {
+   "label": "Worlds Finest Black Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2166,
+    "fdi": 2032,
+    "breaker": 448,
+    "mega": 15464
+   }
+  },
+  {
+   "label": "Worlds Finest Red Refractor",
+   "set": "Worlds Finest",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 4331,
+    "fdi": 3048,
+    "breaker": 858,
+    "mega": 31174
+   }
+  },
+  {
+   "label": "Worlds Finest Superfractor",
+   "set": "Worlds Finest",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 21651,
+    "fdi": 6096,
+    "breaker": 5148,
+    "mega": 151071
+   }
+  },
+  {
+   "label": "Aura",
+   "set": "Aura",
+   "parallel": "",
+   "odds": {
+    "hobby": 1143,
+    "fdi": 871,
+    "breaker": 181,
+    "mega": 27277
+   }
+  },
+  {
+   "label": "Aura Superfractor",
+   "set": "Aura",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 55674,
+    "breaker": 10296,
+    "mega": 981960
+   }
+  },
+  {
+   "label": "Gusto",
+   "set": "Gusto",
+   "parallel": "",
+   "odds": {
+    "hobby": 163,
+    "fdi": 122,
+    "breaker": 26,
+    "mega": 3913
+   }
+  },
+  {
+   "label": "Gusto Oil Spill Refractor",
+   "set": "Gusto",
+   "parallel": "Oil Spill Refractor",
+   "odds": {
+    "hobby": 2845,
+    "fdi": 2032,
+    "breaker": 448,
+    "mega": 67722
+   }
+  },
+  {
+   "label": "Gusto Red Refractor",
+   "set": "Gusto",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5732,
+    "fdi": 6096,
+    "breaker": 936,
+    "mega": 140280
+   }
+  },
+  {
+   "label": "Gusto Superfractor",
+   "set": "Gusto",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 27837,
+    "breaker": 5148,
+    "mega": 654640
+   }
+  },
+  {
+   "label": "Headliners",
+   "set": "Headliners",
+   "parallel": "",
+   "odds": {
+    "hobby": 762,
+    "fdi": 555,
+    "breaker": 120,
+    "mega": 18355
+   }
+  },
+  {
+   "label": "Headliners Superfractor",
+   "set": "Headliners",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 35429,
+    "breaker": 5148,
+    "mega": 981960
+   }
+  },
+  {
+   "label": "Nightmare Fuel",
+   "set": "Nightmare Fuel",
+   "parallel": "",
+   "odds": {
+    "hobby": 571,
+    "fdi": 436,
+    "breaker": 90,
+    "mega": 13734
+   }
+  },
+  {
+   "label": "Nightmare Fuel Superfractor",
+   "set": "Nightmare Fuel",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 27837,
+    "breaker": 5148,
+    "mega": 654640
+   }
+  },
+  {
+   "label": "Smashing Through",
+   "set": "Smashing Through",
+   "parallel": "",
+   "odds": {
+    "hobby": 163,
+    "fdi": 122,
+    "breaker": 26,
+    "mega": 3913
+   }
+  },
+  {
+   "label": "Smashing Through Oil Spill Refractor",
+   "set": "Smashing Through",
+   "parallel": "Oil Spill Refractor",
+   "odds": {
+    "hobby": 2845,
+    "fdi": 2032,
+    "breaker": 448,
+    "mega": 67721
+   }
+  },
+  {
+   "label": "Smashing Through Red Refractor",
+   "set": "Smashing Through",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5732,
+    "fdi": 6096,
+    "breaker": 936,
+    "mega": 140280
+   }
+  },
+  {
+   "label": "Smashing Through Superfractor",
+   "set": "Smashing Through",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 27837,
+    "breaker": 5148,
+    "mega": 654640
+   }
+  },
+  {
+   "label": "The Man",
+   "set": "The Man",
+   "parallel": "",
+   "odds": {
+    "hobby": 327,
+    "fdi": 244,
+    "breaker": 52,
+    "mega": 7825
+   }
+  },
+  {
+   "label": "The Man Oil Spill Refractor",
+   "set": "The Man",
+   "parallel": "Oil Spill Refractor",
+   "odds": {
+    "hobby": 5732,
+    "fdi": 6096,
+    "breaker": 936,
+    "mega": 140280
+   }
+  },
+  {
+   "label": "The Man Red Refractor",
+   "set": "The Man",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 11463,
+    "fdi": 6096,
+    "breaker": 1716,
+    "mega": 280560
+   }
+  },
+  {
+   "label": "The Man Superfractor",
+   "set": "The Man",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 55674,
+    "breaker": 10296,
+    "mega": 981960
+   }
+  },
+  {
+   "label": "Finest Autographs",
+   "set": "Finest Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 11,
+    "fdi": 31,
+    "breaker": 4,
+    "mega": 657
+   }
+  },
+  {
+   "label": "Finest Autographs Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Refractor",
+   "odds": {
+    "hobby": 21,
+    "fdi": 62,
+    "breaker": 8,
+    "mega": 1310
+   }
+  },
+  {
+   "label": "Finest Autographs Sky Blue Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Sky Blue Refractor",
+   "odds": {
+    "hobby": 41,
+    "fdi": 122,
+    "breaker": 16,
+    "mega": 2601
+   }
+  },
+  {
+   "label": "Finest Autographs Purple Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "hobby": 45,
+    "fdi": 136,
+    "breaker": 18,
+    "mega": 2893
+   }
+  },
+  {
+   "label": "Finest Autographs Blue Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "hobby": 35,
+    "fdi": 106,
+    "breaker": 14,
+    "mega": 2235
+   }
+  },
+  {
+   "label": "Finest Autographs Green Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 38,
+    "fdi": 113,
+    "breaker": 15,
+    "mega": 2428
+   }
+  },
+  {
+   "label": "Finest Autographs Gold Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 61,
+    "fdi": 180,
+    "breaker": 23,
+    "mega": 3859
+   }
+  },
+  {
+   "label": "Finest Autographs Orange Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 121,
+    "fdi": 359,
+    "breaker": 46,
+    "mega": 7732
+   }
+  },
+  {
+   "label": "Finest Autographs FDI Molten Mercury",
+   "set": "Finest Autographs",
+   "parallel": "FDI Molten Mercury",
+   "odds": {
+    "fdi": 6
+   }
+  },
+  {
+   "label": "Finest Autographs Black Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 320,
+    "fdi": 1016,
+    "breaker": 123,
+    "mega": 20458
+   }
+  },
+  {
+   "label": "Finest Autographs Red Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 622,
+    "fdi": 2032,
+    "breaker": 240,
+    "mega": 40081
+   }
+  },
+  {
+   "label": "Finest Autographs Superfractor",
+   "set": "Finest Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 2953,
+    "fdi": 6096,
+    "breaker": 1144,
+    "mega": 196392
+   }
+  },
+  {
+   "label": "Finest Autographs Gold Geometric Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Gold Geometric Refractor",
+   "odds": {
+    "breaker": 2
+   }
+  },
+  {
+   "label": "Finest Autographs Orange Geometric Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Orange Geometric Refractor",
+   "odds": {
+    "breaker": 4
+   }
+  },
+  {
+   "label": "Finest Autographs Black Geometric Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Black Geometric Refractor",
+   "odds": {
+    "breaker": 8
+   }
+  },
+  {
+   "label": "Finest Autographs Red Geometric Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Red Geometric Refractor",
+   "odds": {
+    "breaker": 15
+   }
+  },
+  {
+   "label": "Finest Autographs Tie-Dye Geometric Refractor",
+   "set": "Finest Autographs",
+   "parallel": "Tie-Dye Geometric Refractor",
+   "odds": {
+    "breaker": 37
+   }
+  },
+  {
+   "label": "Finest Ink",
+   "set": "Finest Ink",
+   "parallel": "",
+   "odds": {
+    "hobby": 111,
+    "fdi": 339,
+    "breaker": 43,
+    "mega": 7116
+   }
+  },
+  {
+   "label": "Finest Ink Green Refractor",
+   "set": "Finest Ink",
+   "parallel": "Green Refractor",
+   "odds": {
+    "hobby": 428,
+    "fdi": 1220,
+    "breaker": 164,
+    "mega": 27661
+   }
+  },
+  {
+   "label": "Finest Ink Gold Refractor",
+   "set": "Finest Ink",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 420,
+    "fdi": 1220,
+    "breaker": 1601,
+    "mega": 26904
+   }
+  },
+  {
+   "label": "Finest Ink Orange Refractor",
+   "set": "Finest Ink",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 768,
+    "fdi": 2032,
+    "breaker": 295,
+    "mega": 49098
+   }
+  },
+  {
+   "label": "Finest Ink Black Refractor",
+   "set": "Finest Ink",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1949,
+    "fdi": 6096,
+    "breaker": 736,
+    "mega": 122745
+   }
+  },
+  {
+   "label": "Finest Ink Red Refractor",
+   "set": "Finest Ink",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 3712,
+    "fdi": 6096,
+    "breaker": 1471,
+    "mega": 245490
+   }
+  },
+  {
+   "label": "Finest Ink Superfractor",
+   "set": "Finest Ink",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 18558,
+    "breaker": 10296,
+    "mega": 981960
+   }
+  },
+  {
+   "label": "Finest Moments Autographs",
+   "set": "Finest Moments Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 69,
+    "fdi": 43
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Gold Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 268,
+    "fdi": 165
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Orange Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 487,
+    "fdi": 291
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Black Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1157,
+    "fdi": 678
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Red Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 2253,
+    "fdi": 1524
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Superfractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 11135
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Orange Geometric Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Orange Geometric Refractor",
+   "odds": {
+    "breaker": 14
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Black Geometric Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Black Geometric Refractor",
+   "odds": {
+    "breaker": 32
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Red Geometric Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Red Geometric Refractor",
+   "odds": {
+    "breaker": 58
+   }
+  },
+  {
+   "label": "Finest Moments Autographs Tie-Dye Geometric Refractor",
+   "set": "Finest Moments Autographs",
+   "parallel": "Tie-Dye Geometric Refractor",
+   "odds": {
+    "breaker": 150
+   }
+  },
+  {
+   "label": "Finest Personality Autographs",
+   "set": "Finest Personality Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 139,
+    "fdi": 407,
+    "breaker": 54,
+    "mega": 8927
+   }
+  },
+  {
+   "label": "Finest Personality Autographs Gold Refractor",
+   "set": "Finest Personality Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 515,
+    "fdi": 1524,
+    "breaker": 198,
+    "mega": 33287
+   }
+  },
+  {
+   "label": "Finest Personality Autographs Orange Refractor",
+   "set": "Finest Personality Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1026,
+    "fdi": 3048,
+    "breaker": 396,
+    "mega": 65464
+   }
+  },
+  {
+   "label": "Finest Personality Autographs Black Refractor",
+   "set": "Finest Personality Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 2764,
+    "fdi": 6096,
+    "breaker": 1030,
+    "mega": 178539
+   }
+  },
+  {
+   "label": "Finest Personality Autographs Red Refractor",
+   "set": "Finest Personality Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 5197,
+    "breaker": 2060,
+    "mega": 327320
+   }
+  },
+  {
+   "label": "Finest Personality Autographs Superfractor",
+   "set": "Finest Personality Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 25981,
+    "breaker": 10296,
+    "mega": 1963920
+   }
+  },
+  {
+   "label": "Gustographs",
+   "set": "Gustographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 424,
+    "fdi": 1220,
+    "breaker": 161,
+    "mega": 27277
+   }
+  },
+  {
+   "label": "Gustographs Black Refractor",
+   "set": "Gustographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 1092,
+    "fdi": 3048,
+    "breaker": 412,
+    "mega": 70140
+   }
+  },
+  {
+   "label": "Gustographs Red Refractor",
+   "set": "Gustographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 2240,
+    "fdi": 6096,
+    "breaker": 858,
+    "mega": 140280
+   }
+  },
+  {
+   "label": "Gustographs Superfractor",
+   "set": "Gustographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 10533,
+    "breaker": 3432,
+    "mega": 654640
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Anniversary Autographs",
+   "set": "Topps Rookie Cup Anniversary Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 708,
+    "fdi": 2032,
+    "breaker": 271,
+    "mega": 45673
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Anniversary Autographs Orange Refractor",
+   "set": "Topps Rookie Cup Anniversary Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "hobby": 1418,
+    "fdi": 6096,
+    "breaker": 542,
+    "mega": 89269
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Anniversary Autographs Black Refractor",
+   "set": "Topps Rookie Cup Anniversary Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 3511,
+    "fdi": 6096,
+    "breaker": 1287,
+    "mega": 218214
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Anniversary Autographs Red Refractor",
+   "set": "Topps Rookie Cup Anniversary Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 6496,
+    "breaker": 2574,
+    "mega": 392784
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Anniversary Autographs Superfractor",
+   "set": "Topps Rookie Cup Anniversary Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 32476,
+    "breaker": 10296,
+    "mega": 1963920
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Dual Autographs",
+   "set": "Topps Rookie Cup Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 1505,
+    "fdi": 6096,
+    "breaker": 572,
+    "mega": 98196
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Dual Autographs Black Refractor",
+   "set": "Topps Rookie Cup Dual Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 3543,
+    "fdi": 6096,
+    "breaker": 1287,
+    "mega": 218214
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Dual Autographs Red Refractor",
+   "set": "Topps Rookie Cup Dual Autographs",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 7354,
+    "breaker": 2574,
+    "mega": 490980
+   }
+  },
+  {
+   "label": "Topps Rookie Cup Dual Autographs Superfractor",
+   "set": "Topps Rookie Cup Dual Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 32476,
+    "breaker": 10296,
+    "mega": 1963920
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s",
+   "odds": {
+    "hobby": 116,
+    "fdi": 339,
+    "breaker": 44,
+    "mega": 7411
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Purple Refractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Purple Refractor",
+   "odds": {
+    "hobby": 218,
+    "fdi": 678,
+    "breaker": 84,
+    "mega": 13929
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Green Refractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Green Refractor",
+   "odds": {
+    "hobby": 231,
+    "fdi": 678,
+    "breaker": 88,
+    "mega": 14767
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Gold Refractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Gold Refractor",
+   "odds": {
+    "hobby": 262,
+    "fdi": 1016,
+    "breaker": 100,
+    "mega": 22381
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Orange Refractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Orange Refractor",
+   "odds": {
+    "hobby": 480,
+    "fdi": 1524,
+    "breaker": 184,
+    "mega": 30687
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Black Refractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Black Refractor",
+   "odds": {
+    "hobby": 1140,
+    "fdi": 3048,
+    "breaker": 429,
+    "mega": 72738
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Red Refractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Red Refractor",
+   "odds": {
+    "hobby": 2293,
+    "fdi": 6096,
+    "breaker": 858,
+    "mega": 151071
+   }
+  },
+  {
+   "label": "Finest Rookie Patch Autographs Superfractor",
+   "set": "Finest Rookie Patch Autograph",
+   "parallel": "s Superfractor",
+   "odds": {
+    "hobby": 10826,
+    "breaker": 3432,
+    "mega": 654640
+   }
+  },
+  {
+   "label": "Finest Mystery Redemption",
+   "set": "Finest Mystery Redemption",
+   "parallel": "",
+   "odds": {
+    "hobby": 4585,
+    "breaker": 1716
+   }
+  },
+  {
+   "label": "Base Cards Super Rare",
+   "set": "Base - Super Rare",
+   "parallel": "",
+   "odds": {
+    "hobby": 54
+   }
+  },
+  {
+   "label": "Base Cards Super Rare Black Refractor",
+   "set": "Base - Super Rare",
+   "parallel": "Black Refractor",
+   "odds": {
+    "hobby": 909,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Base Cards Super Rare Red Refractor",
+   "set": "Base - Super Rare",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 1813,
+    "fdi": 254
+   }
+  },
+  {
+   "label": "Base Cards Super Rare Superfractor",
+   "set": "Base - Super Rare",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 9064,
+    "fdi": 1220
+   }
+  },
+  {
+   "label": "Finest Forces",
+   "set": "Finest Forces",
+   "parallel": "",
+   "odds": {
+    "mega": 240
+   }
+  },
+  {
+   "label": "Finest Forces Gold Mini Diamond",
+   "set": "Finest Forces",
+   "parallel": "Gold Mini Diamond",
+   "odds": {
+    "mega": 1645
+   }
+  },
+  {
+   "label": "Finest Forces Orange Mini Diamond",
+   "set": "Finest Forces",
+   "parallel": "Orange Mini Diamond",
+   "odds": {
+    "mega": 3285
+   }
+  },
+  {
+   "label": "Finest Forces Black Mini Diamond",
+   "set": "Finest Forces",
+   "parallel": "Black Mini Diamond",
+   "odds": {
+    "mega": 8217
+   }
+  },
+  {
+   "label": "Finest Forces Red Mini Diamond",
+   "set": "Finest Forces",
+   "parallel": "Red Mini Diamond",
+   "odds": {
+    "mega": 16504
+   }
+  },
+  {
+   "label": "Finest Forces Superfractor",
+   "set": "Finest Forces",
+   "parallel": "Superfractor",
+   "odds": {
+    "mega": 81830
+   }
+  },
+  {
+   "label": "Finest Futures",
+   "set": "Finest Futures",
+   "parallel": "",
+   "odds": {
+    "mega": 240
+   }
+  },
+  {
+   "label": "Finest Futures Gold Mini Diamond",
+   "set": "Finest Futures",
+   "parallel": "Gold Mini Diamond",
+   "odds": {
+    "mega": 1645
+   }
+  },
+  {
+   "label": "Finest Futures Orange Mini Diamond",
+   "set": "Finest Futures",
+   "parallel": "Orange Mini Diamond",
+   "odds": {
+    "mega": 3285
+   }
+  },
+  {
+   "label": "Finest Futures Black Mini Diamond",
+   "set": "Finest Futures",
+   "parallel": "Black Mini Diamond",
+   "odds": {
+    "mega": 8217
+   }
+  },
+  {
+   "label": "Finest Futures Red Mini Diamond",
+   "set": "Finest Futures",
+   "parallel": "Red Mini Diamond",
+   "odds": {
+    "mega": 16504
+   }
+  },
+  {
+   "label": "Finest Futures Superfractor",
+   "set": "Finest Futures",
+   "parallel": "Superfractor",
+   "odds": {
+    "mega": 81830
+   }
+  },
+  {
+   "label": "Finest Mega Autographs",
+   "set": "Finest Mega Autographs",
+   "parallel": "",
+   "odds": {
+    "mega": 67
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Mini Diamond Refractor",
+   "set": "Finest Mega Autographs",
+   "parallel": "Mini Diamond Refractor",
+   "odds": {
+    "mega": 192
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Aqua Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Aqua Mini Diamond",
+   "odds": {
+    "mega": 214
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Blue Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Blue Mini Diamond",
+   "odds": {
+    "mega": 242
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Green Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Green Mini Diamond",
+   "odds": {
+    "mega": 320
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Purple Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Purple Mini Diamond",
+   "odds": {
+    "mega": 397
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Gold Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Gold Mini Diamond",
+   "odds": {
+    "mega": 493
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Orange Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Orange Mini Diamond",
+   "odds": {
+    "mega": 961
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Black Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Black Mini Diamond",
+   "odds": {
+    "mega": 2319
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Red Mini Diamond",
+   "set": "Finest Mega Autographs",
+   "parallel": "Red Mini Diamond",
+   "odds": {
+    "mega": 4632
+   }
+  },
+  {
+   "label": "Finest Mega Autographs Superfractor",
+   "set": "Finest Mega Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "mega": 23104
+   }
+  },
+  {
+   "label": "Finest Phenoms",
+   "set": "Finest Phenoms",
+   "parallel": "",
+   "odds": {
+    "breaker": 1
+   }
+  },
+  {
+   "label": "Finest Phenoms Gold Geometric Refractor",
+   "set": "Finest Phenoms",
+   "parallel": "Gold Geometric Refractor",
+   "odds": {
+    "breaker": 9
+   }
+  },
+  {
+   "label": "Finest Phenoms Orange Geometric Refractor",
+   "set": "Finest Phenoms",
+   "parallel": "Orange Geometric Refractor",
+   "odds": {
+    "breaker": 18
+   }
+  },
+  {
+   "label": "Finest Phenoms Black Geometric Refractor",
+   "set": "Finest Phenoms",
+   "parallel": "Black Geometric Refractor",
+   "odds": {
+    "breaker": 44
+   }
+  },
+  {
+   "label": "Finest Phenoms Red Geometric Refractor",
+   "set": "Finest Phenoms",
+   "parallel": "Red Geometric Refractor",
+   "odds": {
+    "breaker": 87
+   }
+  },
+  {
+   "label": "Finest Phenoms Tie-Dye Geometric Refractor",
+   "set": "Finest Phenoms",
+   "parallel": "Tie-Dye Geometric Refractor",
+   "odds": {
+    "breaker": 215
+   }
+  },
+  {
+   "label": "Finest Phenoms Superfractor",
+   "set": "Finest Phenoms",
+   "parallel": "Superfractor",
+   "odds": {
+    "breaker": 429
+   }
+  }
+ ]
+}

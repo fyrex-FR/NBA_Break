@@ -1,0 +1,315 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-dynamic-duals-baseball-checklist",
+ "product_label": "2026 Topps Dynamic Duals Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 5
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Card Rainbow Parallel",
+   "set": "Base Cards",
+   "parallel": "Rainbow",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Base Card Black Parallel",
+   "set": "Base Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Base Card Blue Parallel",
+   "set": "Base Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Base Card Red Parallel",
+   "set": "Base Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 59
+   }
+  },
+  {
+   "label": "Base Card Orange Parallel",
+   "set": "Base Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Base Card Gold Parallel",
+   "set": "Base Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 588
+   }
+  },
+  {
+   "label": "Short Print",
+   "set": "Base Cards",
+   "parallel": "Short Print",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Short Print Rainbow Parallel",
+   "set": "Base Cards",
+   "parallel": "Short Print Rainbow",
+   "odds": {
+    "hobby": 60
+   }
+  },
+  {
+   "label": "Short Print Black Parallel",
+   "set": "Base Cards",
+   "parallel": "Short Print Black",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Short Print Blue Parallel",
+   "set": "Base Cards",
+   "parallel": "Short Print Blue",
+   "odds": {
+    "hobby": 235
+   }
+  },
+  {
+   "label": "Short Print Red Parallel",
+   "set": "Base Cards",
+   "parallel": "Short Print Red",
+   "odds": {
+    "hobby": 588
+   }
+  },
+  {
+   "label": "Short Print Orange Parallel",
+   "set": "Base Cards",
+   "parallel": "Short Print Orange",
+   "odds": {
+    "hobby": 1177
+   }
+  },
+  {
+   "label": "Short Print Gold Parallel",
+   "set": "Base Cards",
+   "parallel": "Short Print Gold",
+   "odds": {
+    "hobby": 6281
+   }
+  },
+  {
+   "label": "Super Short Printed Dynamic \"duel\" Pairings",
+   "set": "Dynamic Duels Super Short Printed Pairings",
+   "parallel": "",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Fence Busters",
+   "set": "Fence Busters",
+   "parallel": "",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Fence Busters Red Parallel",
+   "set": "Fence Busters",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 588
+   }
+  },
+  {
+   "label": "Fence Busters Orange Parallel",
+   "set": "Fence Busters",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 1177
+   }
+  },
+  {
+   "label": "Fence Busters Gold Parallel",
+   "set": "Fence Busters",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 6281
+   }
+  },
+  {
+   "label": "Future Forward",
+   "set": "Future Forward",
+   "parallel": "",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Future Forward Red Parallel",
+   "set": "Future Forward",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 588
+   }
+  },
+  {
+   "label": "Future Forward Orange Parallel",
+   "set": "Future Forward",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 1177
+   }
+  },
+  {
+   "label": "Future Forward Gold Parallel",
+   "set": "Future Forward",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 6281
+   }
+  },
+  {
+   "label": "Youth Impact",
+   "set": "Youth Impact",
+   "parallel": "",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Youth Impact Red Parallel",
+   "set": "Youth Impact",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 295
+   }
+  },
+  {
+   "label": "Youth Impact Orange Parallel",
+   "set": "Youth Impact",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 588
+   }
+  },
+  {
+   "label": "Youth Impact Gold Parallel",
+   "set": "Youth Impact",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2692
+   }
+  },
+  {
+   "label": "Dynamic Dozen Autograph Booklet",
+   "set": "Dynamic Dozen Autograph Booklet",
+   "parallel": "",
+   "odds": {
+    "hobby": 18845
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Rainbow Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Rainbow",
+   "odds": {
+    "hobby": 25
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Purple Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Black Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Blue Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Red Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 66
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Orange Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "Base Card Dual Auto Variation Gold Parallel",
+   "set": "Base Card Dual Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 571
+   }
+  },
+  {
+   "label": "Fence Busters Black Parallel",
+   "set": "Fence Busters",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Future Forward Black Parallel",
+   "set": "Future Forward",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Youth Impact Black Parallel",
+   "set": "Youth Impact",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 59
+   }
+  }
+ ]
+}

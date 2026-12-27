@@ -1,0 +1,195 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-mlb-x-kaws-baseball-checklist",
+ "product_label": "2026 Topps MLB x KAWS",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 3
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Unnumbered Parallel",
+   "set": "Base Cards",
+   "parallel": "Unnumbered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base Cards Aqua Parallel",
+   "set": "Base Cards",
+   "parallel": "Aqua",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Base Cards Blue Parallel",
+   "set": "Base Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Base Cards Green Parallel",
+   "set": "Base Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Base Cards Purple Parallel",
+   "set": "Base Cards",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Base Cards Gold Parallel",
+   "set": "Base Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Base Cards Orange Parallel",
+   "set": "Base Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 38
+   }
+  },
+  {
+   "label": "Base Cards Black Parallel",
+   "set": "Base Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 93
+   }
+  },
+  {
+   "label": "Base Cards Red Parallel",
+   "set": "Base Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 186
+   }
+  },
+  {
+   "label": "Base Cards Foilfractor Parallel",
+   "set": "Base Cards",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 916
+   }
+  },
+  {
+   "label": "KAWS Creation Insert",
+   "set": "KAWS Creation",
+   "parallel": "Insert",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "KAWS Creation Insert Foilfractor Parallel",
+   "set": "KAWS Creation",
+   "parallel": "Insert Foilfractor",
+   "odds": {
+    "hobby": 2160
+   }
+  },
+  {
+   "label": "Base Autographs Gold Parallel",
+   "set": "Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 73
+   }
+  },
+  {
+   "label": "Base Autographs Orange Parallel",
+   "set": "Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 95
+   }
+  },
+  {
+   "label": "Base Autographs Black Parallel",
+   "set": "Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 188
+   }
+  },
+  {
+   "label": "Base Autographs Red Parallel",
+   "set": "Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 260
+   }
+  },
+  {
+   "label": "Base Autographs Foilfractor Parallel",
+   "set": "Autographs",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1174
+   }
+  },
+  {
+   "label": "Companion SP",
+   "set": "KAWS Companion SP",
+   "parallel": "",
+   "odds": {
+    "hobby": 78
+   }
+  },
+  {
+   "label": "Companion SP Foilfractor",
+   "set": "KAWS Companion SP",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 5400
+   }
+  },
+  {
+   "label": "KAWS Autographs SSP Black Parallel",
+   "set": "KAWS Companion SSP Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 5400
+   }
+  },
+  {
+   "label": "KAWS Autographs SSP Red Parallel",
+   "set": "KAWS Companion SSP Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 10800
+   }
+  },
+  {
+   "label": "KAWS Autographs SSP Foilfractor Parallel",
+   "set": "KAWS Companion SSP Autographs",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 54000
+   }
+  }
+ ]
+}

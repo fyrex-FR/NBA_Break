@@ -1,0 +1,7120 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-series-1-baseball-checklist",
+ "product_label": "2026 Topps Series 1 Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "jumbo",
+   "label": "Jumbo",
+   "channel": "hobby",
+   "group": "jumbo",
+   "packs_per_box": 10
+  },
+  {
+   "key": "hanger_ea",
+   "label": "Hanger EA",
+   "channel": "retail",
+   "group": "hanger",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hanger_se",
+   "label": "Hanger SE",
+   "channel": "retail",
+   "group": "hanger",
+   "packs_per_box": 1
+  },
+  {
+   "key": "club_super_1",
+   "label": "Club Super Box Bulk 1",
+   "channel": "special",
+   "group": "club"
+  },
+  {
+   "key": "club_super_2",
+   "label": "Club Super Box Bulk 2",
+   "channel": "special",
+   "group": "club"
+  },
+  {
+   "key": "club_super_3",
+   "label": "Club Super Box Bulk 3",
+   "channel": "special",
+   "group": "club"
+  },
+  {
+   "key": "fanatics",
+   "label": "Fanatics",
+   "channel": "special",
+   "group": "fanatics"
+  },
+  {
+   "key": "fat_cee",
+   "label": "Fat Pack CEE",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "fat_ea",
+   "label": "Fat Pack EA",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "fat_se",
+   "label": "Fat Pack SE",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "floor_display",
+   "label": "Floor Display",
+   "channel": "retail",
+   "group": "display"
+  },
+  {
+   "key": "little_league",
+   "label": "Little League",
+   "channel": "special",
+   "group": "little_league"
+  },
+  {
+   "key": "mega_cee",
+   "label": "Mega CEE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 14
+  },
+  {
+   "key": "mega_ea",
+   "label": "Mega EA",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 14
+  },
+  {
+   "key": "mega_se",
+   "label": "Mega SE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 14
+  },
+  {
+   "key": "super_cee",
+   "label": "Super Box CEE",
+   "channel": "special",
+   "group": "super_box",
+   "packs_per_box": 10
+  },
+  {
+   "key": "super_ea",
+   "label": "Super Box EA",
+   "channel": "special",
+   "group": "super_box",
+   "packs_per_box": 10
+  },
+  {
+   "key": "super_se",
+   "label": "Super Box SE",
+   "channel": "special",
+   "group": "super_box",
+   "packs_per_box": 10
+  },
+  {
+   "key": "tin",
+   "label": "Tin",
+   "channel": "retail",
+   "group": "tin"
+  },
+  {
+   "key": "value_cee",
+   "label": "Value CEE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  },
+  {
+   "key": "value_ea",
+   "label": "Value EA",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  },
+  {
+   "key": "value_se",
+   "label": "Value SE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  },
+  {
+   "key": "japan",
+   "label": "Japan Edition",
+   "channel": "special",
+   "group": "japan"
+  },
+  {
+   "key": "club_super_4",
+   "label": "Club Super Box Bulk 4",
+   "channel": "special",
+   "group": "club"
+  },
+  {
+   "key": "celebration",
+   "label": "Celebration Mega",
+   "channel": "special",
+   "group": "celebration"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards First Card",
+   "set": "Base Cards",
+   "parallel": "First Card",
+   "odds": {
+    "hobby": 100458,
+    "jumbo": 25379,
+    "hanger_ea": 26766,
+    "hanger_se": 27889,
+    "club_super_1": 59315,
+    "club_super_2": 68915,
+    "club_super_3": 116686,
+    "fanatics": 144458,
+    "fat_ea": 107352,
+    "fat_se": 132007,
+    "floor_display": 137966,
+    "little_league": 200508,
+    "mega_ea": 150200,
+    "mega_se": 144480,
+    "super_ea": 128658,
+    "super_se": 109432,
+    "tin": 188651,
+    "value_ea": 149098,
+    "value_se": 138269,
+    "japan": 171600,
+    "club_super_4": 153600,
+    "celebration": 115067
+   }
+  },
+  {
+   "label": "Base Cards Silver Crackle",
+   "set": "Base Cards",
+   "parallel": "Silver Crackle",
+   "odds": {
+    "super_cee": 3,
+    "super_ea": 3,
+    "super_se": 3
+   }
+  },
+  {
+   "label": "Base Cards Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Diamante Foil",
+   "odds": {
+    "hanger_ea": 1,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "Base Cards Opening Day",
+   "set": "Base Cards",
+   "parallel": "Opening Day",
+   "odds": {
+    "celebration": 16
+   }
+  },
+  {
+   "label": "Base Cards Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Holo Foil",
+   "odds": {
+    "hanger_ea": 3,
+    "hanger_se": 4,
+    "club_super_1": 11,
+    "club_super_2": 11,
+    "club_super_3": 10,
+    "fanatics": 10,
+    "fat_cee": 6,
+    "fat_ea": 6,
+    "fat_se": 6,
+    "floor_display": 11,
+    "little_league": 11,
+    "mega_cee": 10,
+    "mega_ea": 10,
+    "mega_se": 10,
+    "super_cee": 11,
+    "super_ea": 11,
+    "super_se": 11,
+    "tin": 4,
+    "value_cee": 10,
+    "value_ea": 11,
+    "value_se": 11,
+    "japan": 10,
+    "club_super_4": 10,
+    "celebration": 10
+   }
+  },
+  {
+   "label": "Base Cards Pink Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Pink Diamante Foil",
+   "odds": {
+    "hanger_ea": 11,
+    "hanger_se": 10
+   }
+  },
+  {
+   "label": "Base Cards Gold",
+   "set": "Base Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 49,
+    "jumbo": 13,
+    "hanger_ea": 13,
+    "hanger_se": 13,
+    "club_super_1": 32,
+    "club_super_2": 54,
+    "club_super_3": 54,
+    "fanatics": 63,
+    "fat_cee": 52,
+    "fat_ea": 51,
+    "fat_se": 51,
+    "floor_display": 54,
+    "little_league": 68,
+    "mega_cee": 76,
+    "mega_ea": 75,
+    "mega_se": 75,
+    "super_cee": 54,
+    "super_ea": 54,
+    "super_se": 54,
+    "tin": 85,
+    "value_cee": 63,
+    "value_ea": 63,
+    "value_se": 63,
+    "japan": 63,
+    "club_super_4": 54,
+    "celebration": 54
+   }
+  },
+  {
+   "label": "Base Cards Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Rainbow Foil",
+   "odds": {
+    "hobby": 11,
+    "jumbo": 3,
+    "hanger_ea": 3,
+    "hanger_se": 3,
+    "club_super_1": 9,
+    "club_super_2": 9,
+    "club_super_3": 9,
+    "fanatics": 10,
+    "fat_cee": 5,
+    "fat_ea": 4,
+    "fat_se": 5,
+    "floor_display": 8,
+    "little_league": 11,
+    "mega_cee": 10,
+    "mega_ea": 10,
+    "mega_se": 10,
+    "super_cee": 8,
+    "super_ea": 9,
+    "super_se": 8,
+    "tin": 3,
+    "value_cee": 10,
+    "value_ea": 11,
+    "value_se": 11,
+    "japan": 10,
+    "club_super_4": 8,
+    "celebration": 10
+   }
+  },
+  {
+   "label": "Base Cards Aqua Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Aqua Rainbow Foil",
+   "odds": {
+    "hobby": 251,
+    "jumbo": 51,
+    "hanger_ea": 51,
+    "hanger_se": 51,
+    "club_super_1": 251,
+    "club_super_2": 250,
+    "club_super_3": 251,
+    "fanatics": 250,
+    "fat_cee": 100,
+    "fat_ea": 100,
+    "fat_se": 101,
+    "floor_display": 250,
+    "little_league": 251,
+    "mega_cee": 252,
+    "mega_ea": 250,
+    "mega_se": 250,
+    "super_cee": 250,
+    "super_ea": 251,
+    "super_se": 251,
+    "tin": 51,
+    "value_cee": 249,
+    "value_ea": 251,
+    "value_se": 251,
+    "japan": 251,
+    "club_super_4": 251,
+    "celebration": 251
+   }
+  },
+  {
+   "label": "Base Cards Aqua Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Aqua Holo Foil",
+   "odds": {
+    "hanger_ea": 101,
+    "hanger_se": 101,
+    "club_super_1": 501,
+    "club_super_2": 500,
+    "club_super_3": 501,
+    "fanatics": 502,
+    "fat_cee": 211,
+    "fat_ea": 201,
+    "fat_se": 201,
+    "floor_display": 500,
+    "little_league": 501,
+    "mega_cee": 504,
+    "mega_ea": 501,
+    "mega_se": 500,
+    "super_cee": 549,
+    "super_ea": 501,
+    "super_se": 501,
+    "tin": 101,
+    "value_cee": 511,
+    "value_ea": 501,
+    "value_se": 501,
+    "japan": 251,
+    "club_super_4": 501,
+    "celebration": 251
+   }
+  },
+  {
+   "label": "Base Cards Pink Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Pink Holo Foil",
+   "odds": {
+    "hanger_ea": 18,
+    "hanger_se": 18,
+    "club_super_1": 75,
+    "club_super_2": 75,
+    "club_super_3": 75,
+    "fanatics": 88,
+    "fat_cee": 30,
+    "fat_ea": 30,
+    "fat_se": 30,
+    "floor_display": 75,
+    "little_league": 75,
+    "mega_cee": 75,
+    "mega_ea": 75,
+    "mega_se": 75,
+    "super_cee": 76,
+    "super_ea": 75,
+    "super_se": 75,
+    "tin": 121,
+    "value_cee": 88,
+    "value_ea": 88,
+    "value_se": 88,
+    "japan": 88,
+    "club_super_4": 75,
+    "celebration": 75
+   }
+  },
+  {
+   "label": "Base Cards Yellow Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Yellow Rainbow Foil",
+   "odds": {
+    "hobby": 58,
+    "jumbo": 18
+   }
+  },
+  {
+   "label": "Base Cards Yellow Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Yellow Holo Foil",
+   "odds": {
+    "hanger_ea": 55,
+    "hanger_se": 55,
+    "club_super_1": 229,
+    "club_super_2": 229,
+    "club_super_3": 228,
+    "fanatics": 267,
+    "fat_cee": 91,
+    "fat_ea": 89,
+    "fat_se": 89,
+    "floor_display": 228,
+    "little_league": 228,
+    "mega_cee": 230,
+    "mega_ea": 228,
+    "mega_se": 229,
+    "super_cee": 229,
+    "super_ea": 229,
+    "super_se": 228,
+    "tin": 366,
+    "value_cee": 267,
+    "value_ea": 266,
+    "value_se": 266,
+    "japan": 267,
+    "club_super_4": 228,
+    "celebration": 229
+   }
+  },
+  {
+   "label": "Base Cards Purple Rainbow Holo",
+   "set": "Base Cards",
+   "parallel": "Purple Rainbow Holo",
+   "odds": {
+    "hobby": 93,
+    "jumbo": 28
+   }
+  },
+  {
+   "label": "Base Cards Purple Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Purple Holo Foil",
+   "odds": {
+    "hanger_ea": 88,
+    "hanger_se": 88,
+    "club_super_1": 369,
+    "club_super_2": 369,
+    "club_super_3": 368,
+    "fanatics": 430,
+    "fat_cee": 146,
+    "fat_ea": 144,
+    "fat_se": 144,
+    "floor_display": 368,
+    "little_league": 368,
+    "mega_cee": 369,
+    "mega_ea": 369,
+    "mega_se": 368,
+    "super_cee": 392,
+    "super_ea": 368,
+    "super_se": 368,
+    "tin": 590,
+    "value_cee": 438,
+    "value_ea": 430,
+    "value_se": 430,
+    "japan": 429,
+    "club_super_4": 368,
+    "celebration": 368
+   }
+  },
+  {
+   "label": "Base Cards Blue Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Blue Rainbow Foil",
+   "odds": {
+    "hobby": 155,
+    "jumbo": 47
+   }
+  },
+  {
+   "label": "Base Cards Blue Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Blue Holo Foil",
+   "odds": {
+    "hanger_ea": 146,
+    "hanger_se": 146,
+    "club_super_1": 615,
+    "club_super_2": 616,
+    "club_super_3": 615,
+    "fanatics": 716,
+    "fat_cee": 238,
+    "fat_ea": 239,
+    "fat_se": 239,
+    "floor_display": 614,
+    "little_league": 614,
+    "mega_cee": 608,
+    "mega_ea": 614,
+    "mega_se": 614,
+    "super_cee": 686,
+    "super_ea": 613,
+    "super_se": 614,
+    "tin": 983,
+    "value_cee": 707,
+    "value_ea": 716,
+    "value_se": 716,
+    "japan": 715,
+    "club_super_4": 615,
+    "celebration": 614
+   }
+  },
+  {
+   "label": "Base Cards Green Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Green Rainbow Foil",
+   "odds": {
+    "hobby": 237,
+    "jumbo": 71
+   }
+  },
+  {
+   "label": "Base Cards Green Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Green Holo Foil",
+   "odds": {
+    "hanger_ea": 224,
+    "hanger_se": 224,
+    "club_super_1": 942,
+    "club_super_2": 945,
+    "club_super_3": 942,
+    "fanatics": 1095,
+    "fat_cee": 380,
+    "fat_ea": 367,
+    "fat_se": 366,
+    "floor_display": 945,
+    "little_league": 942,
+    "mega_cee": 939,
+    "mega_ea": 942,
+    "mega_se": 942,
+    "super_cee": 915,
+    "super_ea": 943,
+    "super_se": 942,
+    "tin": 1510,
+    "value_cee": 1149,
+    "value_ea": 1097,
+    "value_se": 1098,
+    "japan": 1100,
+    "club_super_4": 943,
+    "celebration": 942
+   }
+  },
+  {
+   "label": "Base Cards Green Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Green Diamante Foil",
+   "odds": {
+    "hanger_ea": 32,
+    "hanger_se": 32
+   }
+  },
+  {
+   "label": "Base Cards Black",
+   "set": "Base Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 1319,
+    "jumbo": 333,
+    "hanger_ea": 350,
+    "hanger_se": 350,
+    "club_super_1": 860,
+    "club_super_2": 1499,
+    "club_super_3": 1471,
+    "fanatics": 1720,
+    "fat_cee": 1898,
+    "fat_ea": 1395,
+    "fat_se": 1390,
+    "floor_display": 1468,
+    "little_league": 1848,
+    "mega_cee": 2064,
+    "mega_ea": 2058,
+    "mega_se": 2055,
+    "super_cee": 1372,
+    "super_ea": 1471,
+    "super_se": 1469,
+    "tin": 2330,
+    "value_cee": 1838,
+    "value_ea": 1721,
+    "value_se": 1718,
+    "japan": 1716,
+    "club_super_4": 1477,
+    "celebration": 1472
+   }
+  },
+  {
+   "label": "Base Cards 75 Years Of Topps",
+   "set": "Base Cards",
+   "parallel": "75 Years Of Topps",
+   "odds": {
+    "hobby": 1319,
+    "jumbo": 333,
+    "hanger_ea": 350,
+    "hanger_se": 350,
+    "club_super_1": 860,
+    "club_super_2": 1499,
+    "club_super_3": 1471,
+    "fanatics": 1720,
+    "fat_cee": 1898,
+    "fat_ea": 1395,
+    "fat_se": 1390,
+    "floor_display": 1468,
+    "little_league": 1848,
+    "mega_cee": 2064,
+    "mega_ea": 2058,
+    "mega_se": 2055,
+    "super_cee": 1372,
+    "super_ea": 1471,
+    "super_se": 1469,
+    "tin": 2330,
+    "value_cee": 1838,
+    "value_ea": 1721,
+    "value_se": 1718,
+    "japan": 1716,
+    "club_super_4": 1477,
+    "celebration": 1472
+   }
+  },
+  {
+   "label": "Base Cards Gold Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Gold Rainbow Foil",
+   "odds": {
+    "hobby": 457,
+    "jumbo": 137
+   }
+  },
+  {
+   "label": "Base Cards Gold Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Gold Holo Foil",
+   "odds": {
+    "hanger_ea": 430,
+    "hanger_se": 431,
+    "club_super_1": 1826,
+    "club_super_2": 1814,
+    "club_super_3": 1814,
+    "fanatics": 2125,
+    "fat_cee": 760,
+    "fat_ea": 707,
+    "fat_se": 706,
+    "floor_display": 1816,
+    "little_league": 1815,
+    "mega_cee": 1877,
+    "mega_ea": 1821,
+    "mega_se": 1814,
+    "super_cee": 1829,
+    "super_ea": 1813,
+    "super_se": 1817,
+    "tin": 2903,
+    "value_cee": 2042,
+    "value_ea": 2120,
+    "value_se": 2120,
+    "japan": 2119,
+    "club_super_4": 1808,
+    "celebration": 1817
+   }
+  },
+  {
+   "label": "Base Cards Gold Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Gold Diamante Foil",
+   "odds": {
+    "hanger_ea": 63,
+    "hanger_se": 63
+   }
+  },
+  {
+   "label": "Base Cards Canvas",
+   "set": "Base Cards",
+   "parallel": "Canvas",
+   "odds": {
+    "hobby": 1981,
+    "jumbo": 499,
+    "hanger_ea": 525,
+    "hanger_se": 525,
+    "club_super_1": 1290,
+    "club_super_2": 2224,
+    "club_super_3": 2216,
+    "fanatics": 2580,
+    "fat_cee": 1898,
+    "fat_ea": 2105,
+    "fat_se": 2096,
+    "floor_display": 2226,
+    "little_league": 2785,
+    "mega_cee": 3440,
+    "mega_ea": 3066,
+    "mega_se": 3075,
+    "super_cee": 2743,
+    "super_ea": 2219,
+    "super_se": 2211,
+    "tin": 3494,
+    "value_cee": 2626,
+    "value_ea": 2571,
+    "value_se": 2577,
+    "japan": 2581,
+    "club_super_4": 2195,
+    "celebration": 2204
+   }
+  },
+  {
+   "label": "Base Cards Orange Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Orange Rainbow Foil",
+   "odds": {
+    "hobby": 913,
+    "jumbo": 274
+   }
+  },
+  {
+   "label": "Base Cards Orange Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Orange Holo Foil",
+   "odds": {
+    "hanger_ea": 864,
+    "hanger_se": 864,
+    "club_super_1": 3708,
+    "club_super_2": 3829,
+    "club_super_3": 3647,
+    "fanatics": 4249,
+    "fat_cee": 1898,
+    "fat_ea": 1413,
+    "fat_se": 1412,
+    "floor_display": 3631,
+    "little_league": 3646,
+    "mega_cee": 3440,
+    "mega_ea": 3664,
+    "mega_se": 3643,
+    "super_cee": 2743,
+    "super_ea": 3676,
+    "super_se": 3648,
+    "tin": 5896,
+    "value_cee": 4595,
+    "value_ea": 4220,
+    "value_se": 4233,
+    "japan": 4290,
+    "club_super_4": 3658,
+    "celebration": 3634
+   }
+  },
+  {
+   "label": "Base Cards Orange Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Orange Diamante Foil",
+   "odds": {
+    "hanger_ea": 126,
+    "hanger_se": 126
+   }
+  },
+  {
+   "label": "Base Cards Wood",
+   "set": "Base Cards",
+   "parallel": "Wood",
+   "odds": {
+    "hobby": 3961,
+    "jumbo": 1000,
+    "hanger_ea": 1050,
+    "hanger_se": 1050,
+    "club_super_1": 2579,
+    "club_super_2": 4308,
+    "club_super_3": 4432,
+    "fanatics": 5160,
+    "fat_cee": 3796,
+    "fat_ea": 4129,
+    "fat_se": 4191,
+    "floor_display": 4451,
+    "little_league": 5570,
+    "mega_cee": 6880,
+    "mega_ea": 6259,
+    "mega_se": 6192,
+    "super_cee": 5486,
+    "super_ea": 4437,
+    "super_se": 4422,
+    "tin": 6988,
+    "value_cee": 4595,
+    "value_ea": 5202,
+    "value_se": 5153,
+    "japan": 5200,
+    "club_super_4": 4518,
+    "celebration": 4426
+   }
+  },
+  {
+   "label": "Base Cards Black Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Black Rainbow Foil",
+   "odds": {
+    "hobby": 2284,
+    "jumbo": 685
+   }
+  },
+  {
+   "label": "Base Cards Black Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Black Holo Foil",
+   "odds": {
+    "hanger_ea": 2142,
+    "hanger_se": 2170,
+    "club_super_1": 9886,
+    "club_super_2": 8615,
+    "club_super_3": 9213,
+    "fanatics": 10319,
+    "fat_cee": 3796,
+    "fat_ea": 3579,
+    "fat_se": 3568,
+    "floor_display": 9198,
+    "little_league": 9114,
+    "mega_cee": 10320,
+    "mega_ea": 9104,
+    "mega_se": 9030,
+    "super_cee": 5486,
+    "super_ea": 9190,
+    "super_se": 9120,
+    "tin": 14512,
+    "value_cee": 9189,
+    "value_ea": 10650,
+    "value_se": 10637,
+    "japan": 10725,
+    "club_super_4": 9600,
+    "celebration": 9085
+   }
+  },
+  {
+   "label": "Base Cards Black Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Black Diamante Foil",
+   "odds": {
+    "hanger_ea": 314,
+    "hanger_se": 313
+   }
+  },
+  {
+   "label": "Base Cards Red Rainbow Foil",
+   "set": "Base Cards",
+   "parallel": "Red Rainbow Foil",
+   "odds": {
+    "hobby": 4567,
+    "jumbo": 1375
+   }
+  },
+  {
+   "label": "Base Cards Red Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Red Holo Foil",
+   "odds": {
+    "hanger_ea": 4461,
+    "hanger_se": 4339,
+    "club_super_1": 19772,
+    "club_super_2": 17229,
+    "club_super_3": 18425,
+    "fanatics": 24077,
+    "fat_cee": 3796,
+    "fat_ea": 7157,
+    "fat_se": 7136,
+    "floor_display": 17246,
+    "little_league": 18228,
+    "mega_cee": 20640,
+    "mega_ea": 18775,
+    "mega_se": 18060,
+    "super_ea": 18380,
+    "super_se": 18239,
+    "tin": 31442,
+    "value_cee": 18378,
+    "value_ea": 21300,
+    "value_se": 21273,
+    "japan": 26400,
+    "club_super_4": 19200,
+    "celebration": 18169
+   }
+  },
+  {
+   "label": "Base Cards Red Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Red Diamante Foil",
+   "odds": {
+    "hanger_ea": 627,
+    "hanger_se": 626
+   }
+  },
+  {
+   "label": "Base Cards Foilfractor",
+   "set": "Base Cards",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 23022,
+    "jumbo": 6874
+   }
+  },
+  {
+   "label": "Base Cards Rose Gold Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Rose Gold Holo Foil",
+   "odds": {
+    "hanger_ea": 26766,
+    "hanger_se": 21691,
+    "club_super_1": 118629,
+    "club_super_2": 68915,
+    "club_super_3": 87515,
+    "fanatics": 144458,
+    "fat_ea": 35784,
+    "fat_se": 37717,
+    "floor_display": 137966,
+    "little_league": 100254,
+    "mega_ea": 100134,
+    "mega_se": 86688,
+    "super_ea": 128658,
+    "super_se": 109432,
+    "tin": 188651,
+    "value_ea": 111823,
+    "value_se": 103702,
+    "japan": 171600,
+    "club_super_4": 76800,
+    "celebration": 115067
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training",
+   "odds": {
+    "value_cee": 3,
+    "value_ea": 3,
+    "value_se": 3
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training Green",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training Green",
+   "odds": {
+    "value_cee": 225,
+    "value_ea": 223,
+    "value_se": 223
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training Gold",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training Gold",
+   "odds": {
+    "value_cee": 438,
+    "value_ea": 441,
+    "value_se": 441
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training Orange",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training Orange",
+   "odds": {
+    "value_cee": 919,
+    "value_ea": 881,
+    "value_se": 881
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training Black",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training Black",
+   "odds": {
+    "value_cee": 2298,
+    "value_ea": 2204,
+    "value_se": 2201
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training Red",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training Red",
+   "odds": {
+    "value_cee": 4595,
+    "value_ea": 4386,
+    "value_se": 4390
+   }
+  },
+  {
+   "label": "Base Cards Value Box Spring Training Rose Gold",
+   "set": "Base Cards",
+   "parallel": "Value Box Spring Training Rose Gold",
+   "odds": {
+    "value_cee": 18378,
+    "value_ea": 22365,
+    "value_se": 21832
+   }
+  },
+  {
+   "label": "Base Cards Printing Plate",
+   "set": "Base Cards",
+   "parallel": "Printing Plate",
+   "odds": {
+    "hobby": 25115,
+    "jumbo": 6345,
+    "hanger_ea": 6692,
+    "hanger_se": 6508,
+    "club_super_1": 16947,
+    "club_super_2": 34458,
+    "club_super_3": 29172,
+    "fanatics": 36115,
+    "fat_ea": 26838,
+    "fat_se": 26402,
+    "floor_display": 27594,
+    "little_league": 33418,
+    "mega_cee": 20640,
+    "mega_ea": 37550,
+    "mega_se": 39404,
+    "super_ea": 28591,
+    "super_se": 27358,
+    "tin": 47163,
+    "value_cee": 18378,
+    "value_ea": 31950,
+    "value_se": 31909,
+    "japan": 34320,
+    "club_super_4": 25600,
+    "celebration": 27990
+   }
+  },
+  {
+   "label": "Base Cards Independence Day",
+   "set": "Base Cards",
+   "parallel": "Independence Day",
+   "odds": {
+    "hobby": 1302,
+    "jumbo": 328,
+    "hanger_ea": 346,
+    "hanger_se": 345,
+    "club_super_1": 848,
+    "club_super_2": 1467,
+    "club_super_3": 1453,
+    "fanatics": 1700,
+    "fat_cee": 1898,
+    "fat_ea": 1377,
+    "fat_se": 1376,
+    "floor_display": 1453,
+    "little_league": 1823,
+    "mega_cee": 2064,
+    "mega_ea": 2030,
+    "mega_se": 2026,
+    "super_cee": 1372,
+    "super_ea": 1454,
+    "super_se": 1450,
+    "tin": 2301,
+    "value_cee": 1838,
+    "value_ea": 1695,
+    "value_se": 1694,
+    "japan": 1700,
+    "club_super_4": 1450,
+    "celebration": 1451
+   }
+  },
+  {
+   "label": "Base Cards Memorial Day Camo",
+   "set": "Base Cards",
+   "parallel": "Memorial Day Camo",
+   "odds": {
+    "hobby": 3961,
+    "jumbo": 1000,
+    "hanger_ea": 1050,
+    "hanger_se": 1050,
+    "club_super_1": 2579,
+    "club_super_2": 4308,
+    "club_super_3": 4432,
+    "fanatics": 5160,
+    "fat_cee": 3796,
+    "fat_ea": 4129,
+    "fat_se": 4191,
+    "floor_display": 4451,
+    "little_league": 5570,
+    "mega_cee": 6880,
+    "mega_ea": 6259,
+    "mega_se": 6192,
+    "super_cee": 5486,
+    "super_ea": 4437,
+    "super_se": 4422,
+    "tin": 6988,
+    "value_cee": 4595,
+    "value_ea": 5202,
+    "value_se": 5153,
+    "japan": 5200,
+    "club_super_4": 4518,
+    "celebration": 4426
+   }
+  },
+  {
+   "label": "Base Cards Confetti",
+   "set": "Base Cards",
+   "parallel": "Confetti",
+   "odds": {
+    "celebration": 2
+   }
+  },
+  {
+   "label": "Base Cards Confetti Pink",
+   "set": "Base Cards",
+   "parallel": "Confetti Pink",
+   "odds": {
+    "celebration": 108
+   }
+  },
+  {
+   "label": "Base Cards Confetti Lime Green",
+   "set": "Base Cards",
+   "parallel": "Confetti Lime Green",
+   "odds": {
+    "celebration": 215
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter",
+   "set": "Base Cards",
+   "parallel": "Sandglitter",
+   "odds": {
+    "jumbo": 3
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Gold",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Gold",
+   "odds": {
+    "jumbo": 69
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Orange",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Orange",
+   "odds": {
+    "jumbo": 137
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Black",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Black",
+   "odds": {
+    "jumbo": 342
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Red",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Red",
+   "odds": {
+    "jumbo": 682
+   }
+  },
+  {
+   "label": "Base Cards Topps Logo",
+   "set": "Base Cards",
+   "parallel": "Topps Logo",
+   "odds": {
+    "fanatics": 2
+   }
+  },
+  {
+   "label": "Base Cards Gold Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Gold Holo Foil",
+   "odds": {
+    "hanger_ea": 432,
+    "hanger_se": 431,
+    "club_super_1": 1826,
+    "club_super_2": 1814,
+    "club_super_3": 1824,
+    "fanatics": 2125,
+    "fat_cee": 760,
+    "fat_ea": 707,
+    "fat_se": 706,
+    "floor_display": 1816,
+    "little_league": 1823,
+    "mega_cee": 1877,
+    "mega_ea": 1821,
+    "mega_se": 1814,
+    "super_cee": 1829,
+    "super_ea": 1813,
+    "super_se": 1817,
+    "tin": 2948,
+    "value_cee": 2298,
+    "value_ea": 2120,
+    "value_se": 2120,
+    "japan": 2119,
+    "club_super_4": 1829,
+    "celebration": 1817
+   }
+  },
+  {
+   "label": "Base Cards Vintage Stock Variation",
+   "set": "Base Cards Vintage Stock Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 3497,
+    "jumbo": 882,
+    "hanger_ea": 926,
+    "hanger_se": 925,
+    "club_super_1": 2269,
+    "club_super_2": 3891,
+    "club_super_3": 3902,
+    "fanatics": 4555,
+    "fat_cee": 3321,
+    "fat_ea": 3684,
+    "fat_se": 3697,
+    "floor_display": 3895,
+    "little_league": 4891,
+    "mega_cee": 5557,
+    "mega_ea": 5448,
+    "mega_se": 5438,
+    "super_cee": 3840,
+    "super_ea": 3899,
+    "super_se": 3899,
+    "tin": 6114,
+    "value_cee": 4595,
+    "value_ea": 4551,
+    "value_se": 4552,
+    "japan": 4550,
+    "club_super_4": 3896,
+    "celebration": 3898
+   }
+  },
+  {
+   "label": "Base Card Clear Variation",
+   "set": "Base Cards Clear Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 4004
+   }
+  },
+  {
+   "label": "Golden Mirror Image Variations",
+   "set": "Base Cards Golden Mirror Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1141,
+    "jumbo": 288,
+    "hanger_ea": 302,
+    "hanger_se": 303,
+    "club_super_1": 746,
+    "club_super_2": 1281,
+    "club_super_3": 1273,
+    "fanatics": 1479,
+    "fat_cee": 1270,
+    "fat_ea": 1211,
+    "fat_se": 1210,
+    "floor_display": 1276,
+    "little_league": 1598,
+    "mega_cee": 1726,
+    "mega_ea": 1774,
+    "mega_se": 1776,
+    "super_cee": 1376,
+    "super_ea": 1274,
+    "super_se": 1273,
+    "tin": 2014,
+    "value_cee": 1537,
+    "value_ea": 1487,
+    "value_se": 1487,
+    "japan": 1489,
+    "club_super_4": 1276,
+    "celebration": 1272
+   }
+  },
+  {
+   "label": "Golden Mirror Legend Variations",
+   "set": "Golden Mirror Legend Variations",
+   "parallel": "",
+   "odds": {
+    "hobby": 27825,
+    "jumbo": 6999,
+    "hanger_ea": 7348,
+    "hanger_se": 7347,
+    "club_super_1": 18053,
+    "club_super_2": 30150,
+    "club_super_3": 31416,
+    "fanatics": 36115,
+    "fat_ea": 28903,
+    "fat_se": 28877,
+    "floor_display": 30180,
+    "little_league": 38988,
+    "mega_cee": 36120,
+    "mega_ea": 43809,
+    "mega_se": 43344,
+    "super_cee": 19200,
+    "super_ea": 31056,
+    "super_se": 31267,
+    "tin": 50791,
+    "value_cee": 32160,
+    "value_ea": 36408,
+    "value_se": 36071,
+    "japan": 36400,
+    "club_super_4": 31624,
+    "celebration": 30980
+   }
+  },
+  {
+   "label": "Team Color Border Variation",
+   "set": "Base Cards Team Color Border Variation",
+   "parallel": "Border Variation",
+   "odds": {
+    "hobby": 229,
+    "jumbo": 60,
+    "hanger_ea": 228,
+    "hanger_se": 228,
+    "club_super_1": 480,
+    "club_super_2": 240,
+    "club_super_3": 240,
+    "fanatics": 280,
+    "fat_cee": 108,
+    "fat_ea": 108,
+    "fat_se": 108,
+    "floor_display": 240,
+    "little_league": 280,
+    "mega_cee": 320,
+    "mega_ea": 320,
+    "mega_se": 320,
+    "super_cee": 279,
+    "super_ea": 281,
+    "super_se": 280,
+    "tin": 228,
+    "value_cee": 280,
+    "value_ea": 281,
+    "value_se": 281,
+    "japan": 229,
+    "club_super_4": 240,
+    "celebration": 229
+   }
+  },
+  {
+   "label": "Player Number Variation",
+   "set": "Base Cards Player Number Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 2003
+   }
+  },
+  {
+   "label": "True Photo Variations",
+   "set": "Base Cards True Photo Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 3460,
+    "jumbo": 873,
+    "hanger_ea": 917,
+    "hanger_se": 916,
+    "club_super_1": 2257,
+    "club_super_2": 3891,
+    "club_super_3": 3865,
+    "fanatics": 4515,
+    "fat_cee": 3321,
+    "fat_ea": 3648,
+    "fat_se": 3653,
+    "floor_display": 3864,
+    "little_league": 4840,
+    "mega_cee": 5557,
+    "mega_ea": 5392,
+    "mega_se": 5380,
+    "super_cee": 3840,
+    "super_ea": 3866,
+    "super_se": 3860,
+    "tin": 6058,
+    "value_cee": 4595,
+    "value_ea": 4512,
+    "value_se": 4506,
+    "japan": 4516,
+    "club_super_4": 3868,
+    "celebration": 3861
+   }
+  },
+  {
+   "label": "Cover Athletes Cards",
+   "set": "Cover Athletes Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 46043,
+    "jumbo": 11664,
+    "hanger_ea": 12922,
+    "hanger_se": 12892,
+    "club_super_1": 29658,
+    "club_super_2": 60300,
+    "club_super_3": 53270,
+    "fanatics": 63200,
+    "fat_ea": 46967,
+    "fat_se": 48635,
+    "floor_display": 53654,
+    "little_league": 63798,
+    "mega_cee": 72240,
+    "mega_ea": 80877,
+    "mega_se": 82003,
+    "super_ea": 52977,
+    "super_se": 54716,
+    "tin": 73364,
+    "value_cee": 64320,
+    "value_ea": 62621,
+    "value_se": 63817,
+    "japan": 63222,
+    "club_super_4": 53760,
+    "celebration": 54099
+   }
+  },
+  {
+   "label": "2025 All Topps Team",
+   "set": "2025 All Topps Team",
+   "parallel": "",
+   "odds": {
+    "hobby": 34,
+    "jumbo": 9,
+    "hanger_ea": 9,
+    "hanger_se": 9,
+    "club_super_1": 34,
+    "club_super_2": 34,
+    "club_super_3": 34,
+    "fanatics": 34,
+    "fat_cee": 17,
+    "fat_ea": 17,
+    "fat_se": 17,
+    "floor_display": 34,
+    "little_league": 34,
+    "mega_cee": 34,
+    "mega_ea": 34,
+    "mega_se": 34,
+    "super_cee": 34,
+    "super_ea": 34,
+    "super_se": 34,
+    "tin": 34,
+    "value_cee": 34,
+    "value_ea": 34,
+    "value_se": 34,
+    "japan": 34,
+    "club_super_4": 34,
+    "celebration": 34
+   }
+  },
+  {
+   "label": "2025 All Topps Team Pink Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Pink Foil",
+   "odds": {
+    "hobby": 2885,
+    "jumbo": 728,
+    "hanger_ea": 764,
+    "hanger_se": 764,
+    "club_super_1": 1879,
+    "club_super_2": 3216,
+    "club_super_3": 3216,
+    "fanatics": 3774,
+    "fat_cee": 3321,
+    "fat_ea": 3055,
+    "fat_se": 3040,
+    "floor_display": 3220,
+    "little_league": 4045,
+    "mega_cee": 4515,
+    "mega_ea": 4494,
+    "mega_se": 4489,
+    "super_cee": 3200,
+    "super_ea": 3217,
+    "super_se": 3219,
+    "tin": 5080,
+    "value_cee": 3784,
+    "value_ea": 3755,
+    "value_se": 3754,
+    "japan": 3754,
+    "club_super_4": 3220,
+    "celebration": 3217
+   }
+  },
+  {
+   "label": "2025 All Topps Team Blue Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Blue Foil",
+   "odds": {
+    "hobby": 19242,
+    "jumbo": 4852,
+    "hanger_ea": 5064,
+    "hanger_se": 5099,
+    "club_super_1": 12582,
+    "club_super_2": 21928,
+    "club_super_3": 21495,
+    "fanatics": 25280,
+    "fat_cee": 13284,
+    "fat_ea": 19776,
+    "fat_se": 20088,
+    "floor_display": 20995,
+    "little_league": 26992,
+    "mega_cee": 36120,
+    "mega_ea": 30040,
+    "mega_se": 29746,
+    "super_cee": 19200,
+    "super_ea": 21443,
+    "super_se": 21579,
+    "tin": 33014,
+    "value_cee": 21440,
+    "value_ea": 24850,
+    "value_se": 25032,
+    "japan": 25025,
+    "club_super_4": 21504,
+    "celebration": 21448
+   }
+  },
+  {
+   "label": "2025 All Topps Team Green Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 29300,
+    "jumbo": 7355,
+    "hanger_ea": 7648,
+    "hanger_se": 7678,
+    "club_super_1": 18873,
+    "club_super_2": 34458,
+    "club_super_3": 32243,
+    "fanatics": 38893,
+    "fat_ea": 31311,
+    "fat_se": 30802,
+    "floor_display": 32192,
+    "little_league": 41281,
+    "mega_cee": 36120,
+    "mega_ea": 45714,
+    "mega_se": 45285,
+    "super_cee": 19200,
+    "super_ea": 32165,
+    "super_se": 32597,
+    "tin": 50791,
+    "value_cee": 32160,
+    "value_ea": 38184,
+    "value_se": 37957,
+    "japan": 37538,
+    "club_super_4": 33600,
+    "celebration": 32363
+   }
+  },
+  {
+   "label": "2025 All Topps Team Gold Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 57726,
+    "jumbo": 14617,
+    "hanger_ea": 15614,
+    "hanger_se": 15184,
+    "club_super_1": 37746,
+    "club_super_2": 60300,
+    "club_super_3": 64485,
+    "fanatics": 72229,
+    "fat_ea": 62622,
+    "fat_se": 57753,
+    "floor_display": 60360,
+    "little_league": 82562,
+    "mega_cee": 72240,
+    "mega_ea": 87617,
+    "mega_se": 89238,
+    "super_ea": 64329,
+    "super_se": 63835,
+    "tin": 94326,
+    "value_cee": 64320,
+    "value_ea": 74549,
+    "value_se": 75420,
+    "japan": 75075,
+    "club_super_4": 67200,
+    "celebration": 64725
+   }
+  },
+  {
+   "label": "2025 All Topps Team Orange Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 117200,
+    "jumbo": 28868,
+    "hanger_ea": 31227,
+    "hanger_se": 29708,
+    "club_super_1": 83040,
+    "club_super_2": 120600,
+    "club_super_3": 136134,
+    "fanatics": 168534,
+    "fat_ea": 125244,
+    "fat_se": 115506,
+    "floor_display": 120720,
+    "little_league": 155950,
+    "mega_ea": 175234,
+    "mega_se": 178476,
+    "super_ea": 128658,
+    "super_se": 127670,
+    "tin": 220092,
+    "value_ea": 156552,
+    "value_se": 152824,
+    "japan": 150150,
+    "club_super_4": 134400,
+    "celebration": 129450
+   }
+  },
+  {
+   "label": "2025 All Topps Team Black Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 297508,
+    "jumbo": 72169,
+    "hanger_ea": 74944,
+    "hanger_se": 75919,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 306300,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "floor_display": 482880,
+    "little_league": 467850,
+    "mega_ea": 525700,
+    "mega_se": 433440,
+    "super_ea": 300200,
+    "super_se": 306408,
+    "tin": 660276,
+    "value_ea": 391380,
+    "value_se": 362955,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 329510
+   }
+  },
+  {
+   "label": "2025 All Topps Team Red Foil",
+   "set": "2025 All Topps Team",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 552515,
+    "jumbo": 144338,
+    "hanger_ea": 187360,
+    "hanger_se": 136653,
+    "club_super_1": 415200,
+    "club_super_3": 612600,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 924048,
+    "floor_display": 482880,
+    "little_league": 701775,
+    "mega_ea": 1051400,
+    "mega_se": 758520,
+    "super_ea": 900600,
+    "super_se": 510680,
+    "tin": 660276,
+    "value_ea": 782760,
+    "value_se": 725910,
+    "japan": 600600,
+    "club_super_4": 537600,
+    "celebration": 604100
+   }
+  },
+  {
+   "label": "2025 All Topps Team Foilfractor",
+   "set": "2025 All Topps Team",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1933800,
+    "jumbo": 384900,
+    "hanger_se": 683264,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_se": 2903640,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "Topps Profiles",
+   "set": "Topps Profiles",
+   "parallel": "",
+   "odds": {
+    "hobby": 16,
+    "jumbo": 4,
+    "hanger_ea": 4,
+    "hanger_se": 4,
+    "club_super_1": 16,
+    "club_super_2": 16,
+    "club_super_3": 16,
+    "fanatics": 16,
+    "fat_cee": 8,
+    "fat_ea": 8,
+    "fat_se": 8,
+    "floor_display": 16,
+    "little_league": 16,
+    "mega_cee": 16,
+    "mega_ea": 16,
+    "mega_se": 16,
+    "super_cee": 16,
+    "super_ea": 16,
+    "super_se": 16,
+    "tin": 17,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 16,
+    "japan": 16,
+    "club_super_4": 16,
+    "celebration": 16
+   }
+  },
+  {
+   "label": "Topps Profiles Pink Foil",
+   "set": "Topps Profiles",
+   "parallel": "Pink Foil",
+   "odds": {
+    "hobby": 1385,
+    "jumbo": 350,
+    "hanger_ea": 367,
+    "hanger_se": 367,
+    "club_super_1": 901,
+    "club_super_2": 1547,
+    "club_super_3": 1546,
+    "fanatics": 1800,
+    "fat_cee": 1476,
+    "fat_ea": 1462,
+    "fat_se": 1463,
+    "floor_display": 1543,
+    "little_league": 1939,
+    "mega_cee": 2125,
+    "mega_ea": 2151,
+    "mega_se": 2152,
+    "super_cee": 1600,
+    "super_ea": 1545,
+    "super_se": 1545,
+    "tin": 2437,
+    "value_cee": 1787,
+    "value_ea": 1802,
+    "value_se": 1802,
+    "japan": 1801,
+    "club_super_4": 1545,
+    "celebration": 1544
+   }
+  },
+  {
+   "label": "Topps Profiles Blue Foil",
+   "set": "Topps Profiles",
+   "parallel": "Blue Foil",
+   "odds": {
+    "hobby": 9231,
+    "jumbo": 2329,
+    "hanger_ea": 2450,
+    "hanger_se": 2441,
+    "club_super_1": 6018,
+    "club_super_2": 10487,
+    "club_super_3": 10296,
+    "fanatics": 12039,
+    "fat_cee": 13284,
+    "fat_ea": 9635,
+    "fat_se": 9727,
+    "floor_display": 10275,
+    "little_league": 12877,
+    "mega_cee": 14448,
+    "mega_ea": 14403,
+    "mega_se": 14380,
+    "super_cee": 9600,
+    "super_ea": 10352,
+    "super_se": 10283,
+    "tin": 16507,
+    "value_cee": 12864,
+    "value_ea": 12043,
+    "value_se": 12024,
+    "japan": 12012,
+    "club_super_4": 10339,
+    "celebration": 10298
+   }
+  },
+  {
+   "label": "Topps Profiles Green Foil",
+   "set": "Topps Profiles",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 13963,
+    "jumbo": 3532,
+    "hanger_ea": 3711,
+    "hanger_se": 3694,
+    "club_super_1": 9227,
+    "club_super_2": 16080,
+    "club_super_3": 15509,
+    "fanatics": 18058,
+    "fat_cee": 13284,
+    "fat_ea": 15030,
+    "fat_se": 14668,
+    "floor_display": 15577,
+    "little_league": 19494,
+    "mega_cee": 24080,
+    "mega_ea": 21905,
+    "mega_se": 21672,
+    "super_cee": 19200,
+    "super_ea": 15528,
+    "super_se": 15634,
+    "tin": 24455,
+    "value_cee": 16080,
+    "value_ea": 18204,
+    "value_se": 18205,
+    "japan": 18200,
+    "club_super_4": 15812,
+    "celebration": 15624
+   }
+  },
+  {
+   "label": "Topps Profiles Gold Foil",
+   "set": "Topps Profiles",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 27825,
+    "jumbo": 6999,
+    "hanger_ea": 7348,
+    "hanger_se": 7347,
+    "club_super_1": 18053,
+    "club_super_2": 30150,
+    "club_super_3": 31416,
+    "fanatics": 36115,
+    "fat_ea": 28903,
+    "fat_se": 28877,
+    "floor_display": 30180,
+    "little_league": 38988,
+    "mega_cee": 36120,
+    "mega_ea": 43809,
+    "mega_se": 43344,
+    "super_cee": 19200,
+    "super_ea": 31056,
+    "super_se": 31267,
+    "tin": 50791,
+    "value_cee": 32160,
+    "value_ea": 36408,
+    "value_se": 36071,
+    "japan": 36400,
+    "club_super_4": 31624,
+    "celebration": 30980
+   }
+  },
+  {
+   "label": "Topps Profiles Orange Foil",
+   "set": "Topps Profiles",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 55252,
+    "jumbo": 13913,
+    "hanger_ea": 14413,
+    "hanger_se": 14538,
+    "club_super_1": 37746,
+    "club_super_2": 60300,
+    "club_super_3": 61260,
+    "fanatics": 72229,
+    "fat_ea": 62622,
+    "fat_se": 57753,
+    "floor_display": 60360,
+    "little_league": 77975,
+    "mega_cee": 72240,
+    "mega_ea": 87617,
+    "mega_se": 86688,
+    "super_ea": 60040,
+    "super_se": 61282,
+    "tin": 94326,
+    "value_cee": 64320,
+    "value_ea": 71160,
+    "value_se": 71695,
+    "japan": 70659,
+    "club_super_4": 59734,
+    "celebration": 61434
+   }
+  },
+  {
+   "label": "Topps Profiles Black Foil",
+   "set": "Topps Profiles",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 138129,
+    "jumbo": 34991,
+    "hanger_ea": 37472,
+    "hanger_se": 35962,
+    "club_super_1": 83040,
+    "club_super_2": 241200,
+    "club_super_3": 153150,
+    "fanatics": 168534,
+    "fat_ea": 125244,
+    "fat_se": 154008,
+    "floor_display": 160960,
+    "little_league": 200508,
+    "mega_ea": 210280,
+    "mega_se": 216720,
+    "super_ea": 150100,
+    "super_se": 153204,
+    "tin": 220092,
+    "value_ea": 173947,
+    "value_se": 181478,
+    "japan": 171600,
+    "club_super_4": 134400,
+    "celebration": 157592
+   }
+  },
+  {
+   "label": "Topps Profiles Red Foil",
+   "set": "Topps Profiles",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 276258,
+    "jumbo": 72169,
+    "hanger_ea": 74944,
+    "hanger_se": 75919,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 306300,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "floor_display": 482880,
+    "little_league": 350888,
+    "mega_ea": 350467,
+    "mega_se": 433440,
+    "super_ea": 300200,
+    "super_se": 306408,
+    "tin": 660276,
+    "value_ea": 391380,
+    "value_se": 362955,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 302050
+   }
+  },
+  {
+   "label": "Topps Profiles Foilfractor",
+   "set": "Topps Profiles",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1289200,
+    "jumbo": 384900,
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 3034080,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_ea": 1565520,
+    "value_se": 1935760,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "Big Ticket Players",
+   "set": "Big Ticket Players",
+   "parallel": "",
+   "odds": {
+    "hobby": 16,
+    "jumbo": 4,
+    "hanger_ea": 4,
+    "hanger_se": 4,
+    "club_super_1": 16,
+    "club_super_2": 16,
+    "club_super_3": 16,
+    "fanatics": 16,
+    "fat_cee": 8,
+    "fat_ea": 8,
+    "fat_se": 8,
+    "floor_display": 16,
+    "little_league": 16,
+    "mega_cee": 16,
+    "mega_ea": 16,
+    "mega_se": 16,
+    "super_cee": 16,
+    "super_ea": 16,
+    "super_se": 16,
+    "tin": 16,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 16,
+    "japan": 16,
+    "club_super_4": 16,
+    "celebration": 16
+   }
+  },
+  {
+   "label": "Big Ticket Players Pink Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Pink Foil",
+   "odds": {
+    "hobby": 1332,
+    "jumbo": 336,
+    "hanger_ea": 353,
+    "hanger_se": 353,
+    "club_super_1": 865,
+    "club_super_2": 1489,
+    "club_super_3": 1486,
+    "fanatics": 1732,
+    "fat_cee": 1476,
+    "fat_ea": 1408,
+    "fat_se": 1407,
+    "floor_display": 1486,
+    "little_league": 1864,
+    "mega_cee": 2064,
+    "mega_ea": 2070,
+    "mega_se": 2070,
+    "super_cee": 1477,
+    "super_ea": 1484,
+    "super_se": 1485,
+    "tin": 2437,
+    "value_cee": 1739,
+    "value_ea": 1734,
+    "value_se": 1733,
+    "japan": 1734,
+    "club_super_4": 1486,
+    "celebration": 1485
+   }
+  },
+  {
+   "label": "Big Ticket Players Blue Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Blue Foil",
+   "odds": {
+    "hobby": 8871,
+    "jumbo": 2238,
+    "hanger_ea": 2357,
+    "hanger_se": 2348,
+    "club_super_1": 5848,
+    "club_super_2": 10050,
+    "club_super_3": 9881,
+    "fanatics": 11491,
+    "fat_cee": 13284,
+    "fat_ea": 9394,
+    "fat_se": 9334,
+    "floor_display": 9855,
+    "little_league": 12421,
+    "mega_cee": 14448,
+    "mega_ea": 13835,
+    "mega_se": 13792,
+    "super_cee": 9600,
+    "super_ea": 9897,
+    "super_se": 9885,
+    "tin": 16507,
+    "value_cee": 10720,
+    "value_ea": 11512,
+    "value_se": 11546,
+    "japan": 11550,
+    "club_super_4": 9956,
+    "celebration": 9904
+   }
+  },
+  {
+   "label": "Big Ticket Players Green Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 13430,
+    "jumbo": 3387,
+    "hanger_ea": 3569,
+    "hanger_se": 3559,
+    "club_super_1": 8835,
+    "club_super_2": 15075,
+    "club_super_3": 14942,
+    "fanatics": 17435,
+    "fat_cee": 13284,
+    "fat_ea": 14452,
+    "fat_se": 14217,
+    "floor_display": 15090,
+    "little_league": 18714,
+    "mega_cee": 24080,
+    "mega_ea": 21028,
+    "mega_se": 20925,
+    "super_cee": 19200,
+    "super_ea": 15010,
+    "super_se": 15020,
+    "tin": 24455,
+    "value_cee": 16080,
+    "value_ea": 17591,
+    "value_se": 17492,
+    "japan": 17409,
+    "club_super_4": 14934,
+    "celebration": 14978
+   }
+  },
+  {
+   "label": "Big Ticket Players Gold Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 26674,
+    "jumbo": 6714,
+    "hanger_ea": 7071,
+    "hanger_se": 7044,
+    "club_super_1": 17300,
+    "club_super_2": 30150,
+    "club_super_3": 29883,
+    "fanatics": 33707,
+    "fat_ea": 28903,
+    "fat_se": 28002,
+    "floor_display": 30180,
+    "little_league": 36936,
+    "mega_cee": 36120,
+    "mega_ea": 42056,
+    "mega_se": 41563,
+    "super_cee": 19200,
+    "super_ea": 29052,
+    "super_se": 29463,
+    "tin": 50791,
+    "value_cee": 32160,
+    "value_ea": 34790,
+    "value_se": 34775,
+    "japan": 34320,
+    "club_super_4": 29867,
+    "celebration": 29710
+   }
+  },
+  {
+   "label": "Big Ticket Players Orange Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 53717,
+    "jumbo": 13427,
+    "hanger_ea": 13879,
+    "hanger_se": 14235,
+    "club_super_1": 34600,
+    "club_super_2": 60300,
+    "club_super_3": 58343,
+    "fanatics": 72229,
+    "fat_ea": 53676,
+    "fat_se": 57753,
+    "floor_display": 60360,
+    "little_league": 73872,
+    "mega_cee": 72240,
+    "mega_ea": 80877,
+    "mega_se": 82003,
+    "super_ea": 60040,
+    "super_se": 58925,
+    "tin": 94326,
+    "value_cee": 64320,
+    "value_ea": 68067,
+    "value_se": 69135,
+    "japan": 70659,
+    "club_super_4": 59734,
+    "celebration": 59420
+   }
+  },
+  {
+   "label": "Big Ticket Players Black Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 133366,
+    "jumbo": 33962,
+    "hanger_ea": 34066,
+    "hanger_se": 35962,
+    "club_super_1": 83040,
+    "club_super_2": 120600,
+    "club_super_3": 153150,
+    "fanatics": 168534,
+    "fat_ea": 125244,
+    "fat_se": 154008,
+    "floor_display": 160960,
+    "little_league": 175444,
+    "mega_ea": 210280,
+    "mega_se": 202272,
+    "super_ea": 150100,
+    "super_se": 139277,
+    "tin": 220092,
+    "value_ea": 173947,
+    "value_se": 170803,
+    "japan": 171600,
+    "club_super_4": 134400,
+    "celebration": 151025
+   }
+  },
+  {
+   "label": "Big Ticket Players Red Foil",
+   "set": "Big Ticket Players",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 276258,
+    "jumbo": 67924,
+    "hanger_ea": 74944,
+    "hanger_se": 68327,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 306300,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 231012,
+    "floor_display": 482880,
+    "little_league": 350888,
+    "mega_ea": 350467,
+    "mega_se": 433440,
+    "super_ea": 300200,
+    "super_se": 306408,
+    "tin": 660276,
+    "value_ea": 391380,
+    "value_se": 362955,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 302050
+   }
+  },
+  {
+   "label": "Big Ticket Players Foilfractor",
+   "set": "Big Ticket Players",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1289200,
+    "jumbo": 384900,
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 3034080,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_ea": 1565520,
+    "value_se": 1935760,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "2025's Greatest Hits",
+   "set": "2025 Greatest Hits",
+   "parallel": "",
+   "odds": {
+    "hobby": 15,
+    "jumbo": 4,
+    "hanger_ea": 4,
+    "hanger_se": 4,
+    "club_super_1": 15,
+    "club_super_2": 15,
+    "club_super_3": 15,
+    "fanatics": 15,
+    "fat_cee": 8,
+    "fat_ea": 8,
+    "fat_se": 8,
+    "floor_display": 15,
+    "little_league": 15,
+    "mega_cee": 15,
+    "mega_ea": 15,
+    "mega_se": 15,
+    "super_cee": 15,
+    "super_ea": 15,
+    "super_se": 15,
+    "tin": 15,
+    "value_cee": 15,
+    "value_ea": 15,
+    "value_se": 15,
+    "japan": 15,
+    "club_super_4": 15,
+    "celebration": 15
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Pink Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Pink Foil",
+   "odds": {
+    "hobby": 1236,
+    "jumbo": 312,
+    "hanger_ea": 328,
+    "hanger_se": 328,
+    "club_super_1": 805,
+    "club_super_2": 1379,
+    "club_super_3": 1379,
+    "fanatics": 1611,
+    "fat_cee": 1329,
+    "fat_ea": 1305,
+    "fat_se": 1306,
+    "floor_display": 1380,
+    "little_league": 1731,
+    "mega_cee": 1902,
+    "mega_ea": 1923,
+    "mega_se": 1922,
+    "super_cee": 1372,
+    "super_ea": 1378,
+    "super_se": 1378,
+    "tin": 2180,
+    "value_cee": 1608,
+    "value_ea": 1609,
+    "value_se": 1609,
+    "japan": 1609,
+    "club_super_4": 1379,
+    "celebration": 1379
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Blue Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Blue Foil",
+   "odds": {
+    "hobby": 8229,
+    "jumbo": 2077,
+    "hanger_ea": 2179,
+    "hanger_se": 2183,
+    "club_super_1": 5393,
+    "club_super_2": 9277,
+    "club_super_3": 9213,
+    "fanatics": 10758,
+    "fat_cee": 6642,
+    "fat_ea": 8738,
+    "fat_se": 8718,
+    "floor_display": 9111,
+    "little_league": 11505,
+    "mega_cee": 12040,
+    "mega_ea": 12822,
+    "mega_se": 12803,
+    "super_cee": 9600,
+    "super_ea": 9190,
+    "super_se": 9174,
+    "tin": 14354,
+    "value_cee": 10720,
+    "value_ea": 10723,
+    "value_se": 10735,
+    "japan": 10725,
+    "club_super_4": 9112,
+    "celebration": 9200
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Green Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 12477,
+    "jumbo": 3147,
+    "hanger_ea": 3317,
+    "hanger_se": 3301,
+    "club_super_1": 8142,
+    "club_super_2": 14189,
+    "club_super_3": 13923,
+    "fanatics": 16310,
+    "fat_cee": 13284,
+    "fat_ea": 12957,
+    "fat_se": 13201,
+    "floor_display": 13797,
+    "little_league": 17545,
+    "mega_cee": 18060,
+    "mega_ea": 19471,
+    "mega_se": 19450,
+    "super_cee": 19200,
+    "super_ea": 13856,
+    "super_se": 13928,
+    "tin": 22010,
+    "value_cee": 16080,
+    "value_ea": 16308,
+    "value_se": 16267,
+    "japan": 16233,
+    "club_super_4": 14148,
+    "celebration": 13941
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Gold Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 24793,
+    "jumbo": 6242,
+    "hanger_ea": 6575,
+    "hanger_se": 6508,
+    "club_super_1": 15970,
+    "club_super_2": 26800,
+    "club_super_3": 27846,
+    "fanatics": 31600,
+    "fat_cee": 13284,
+    "fat_ea": 26838,
+    "fat_se": 26402,
+    "floor_display": 26827,
+    "little_league": 34233,
+    "mega_cee": 36120,
+    "mega_ea": 38941,
+    "mega_se": 38407,
+    "super_cee": 19200,
+    "super_ea": 27291,
+    "super_se": 27358,
+    "tin": 44019,
+    "value_cee": 32160,
+    "value_ea": 31950,
+    "value_se": 32085,
+    "japan": 32465,
+    "club_super_4": 26880,
+    "celebration": 27669
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Orange Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 49585,
+    "jumbo": 12552,
+    "hanger_ea": 12922,
+    "hanger_se": 13140,
+    "club_super_1": 31939,
+    "club_super_2": 60300,
+    "club_super_3": 53270,
+    "fanatics": 63200,
+    "fat_ea": 53676,
+    "fat_se": 51336,
+    "floor_display": 53654,
+    "little_league": 70178,
+    "mega_cee": 72240,
+    "mega_ea": 75100,
+    "mega_se": 77797,
+    "super_ea": 56288,
+    "super_se": 54716,
+    "tin": 94326,
+    "value_cee": 64320,
+    "value_ea": 65230,
+    "value_se": 64526,
+    "japan": 63222,
+    "club_super_4": 59734,
+    "celebration": 54919
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Black Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 124762,
+    "jumbo": 31209,
+    "hanger_ea": 34066,
+    "hanger_se": 32537,
+    "club_super_1": 83040,
+    "club_super_2": 120600,
+    "club_super_3": 136134,
+    "fanatics": 168534,
+    "fat_ea": 125244,
+    "fat_se": 132007,
+    "floor_display": 160960,
+    "little_league": 175444,
+    "mega_ea": 175234,
+    "mega_se": 189630,
+    "super_ea": 128658,
+    "super_se": 139277,
+    "tin": 220092,
+    "value_ea": 156552,
+    "value_se": 161314,
+    "japan": 171600,
+    "club_super_4": 134400,
+    "celebration": 139408
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Red Foil",
+   "set": "2025 Greatest Hits",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 241725,
+    "jumbo": 64150,
+    "hanger_ea": 62454,
+    "hanger_se": 68327,
+    "club_super_1": 138400,
+    "club_super_2": 241200,
+    "club_super_3": 306300,
+    "fanatics": 252800,
+    "fat_ea": 375732,
+    "fat_se": 231012,
+    "floor_display": 241440,
+    "little_league": 350888,
+    "mega_ea": 350467,
+    "mega_se": 379260,
+    "super_ea": 300200,
+    "super_se": 255340,
+    "tin": 330138,
+    "value_ea": 313104,
+    "value_se": 322627,
+    "japan": 300300,
+    "club_super_4": 268800,
+    "celebration": 278816
+   }
+  },
+  {
+   "label": "2025's Greatest Hits Foilfractor",
+   "set": "2025 Greatest Hits",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1289200,
+    "jumbo": 288675,
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_1": 415200,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 3034080,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_ea": 1565520,
+    "value_se": 1451820,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1208200
+   }
+  },
+  {
+   "label": "First Pitch",
+   "set": "First Pitch",
+   "parallel": "",
+   "odds": {
+    "hobby": 45,
+    "jumbo": 12,
+    "hanger_ea": 12,
+    "hanger_se": 12,
+    "club_super_1": 45,
+    "club_super_2": 45,
+    "club_super_3": 45,
+    "fanatics": 45,
+    "fat_cee": 23,
+    "fat_ea": 23,
+    "fat_se": 23,
+    "floor_display": 45,
+    "little_league": 45,
+    "mega_cee": 45,
+    "mega_ea": 45,
+    "mega_se": 45,
+    "super_cee": 45,
+    "super_ea": 45,
+    "super_se": 45,
+    "tin": 45,
+    "value_cee": 45,
+    "value_ea": 45,
+    "value_se": 45,
+    "japan": 45,
+    "club_super_4": 45,
+    "celebration": 45
+   }
+  },
+  {
+   "label": "First Pitch Pink Foil",
+   "set": "First Pitch",
+   "parallel": "Pink Foil",
+   "odds": {
+    "hobby": 3845,
+    "jumbo": 970,
+    "hanger_ea": 1019,
+    "hanger_se": 1019,
+    "club_super_1": 2502,
+    "club_super_2": 4308,
+    "club_super_3": 4299,
+    "fanatics": 5006,
+    "fat_cee": 4428,
+    "fat_ea": 4041,
+    "fat_se": 4053,
+    "floor_display": 4274,
+    "little_league": 5378,
+    "mega_cee": 6020,
+    "mega_ea": 5974,
+    "mega_se": 5973,
+    "super_cee": 4800,
+    "super_ea": 4289,
+    "super_se": 4292,
+    "tin": 6058,
+    "value_cee": 4948,
+    "value_ea": 5002,
+    "value_se": 5007,
+    "japan": 5005,
+    "club_super_4": 4301,
+    "celebration": 4290
+   }
+  },
+  {
+   "label": "First Pitch Blue Foil",
+   "set": "First Pitch",
+   "parallel": "Blue Foil",
+   "odds": {
+    "hobby": 25614,
+    "jumbo": 6488,
+    "hanger_ea": 6814,
+    "hanger_se": 6765,
+    "club_super_1": 16608,
+    "club_super_2": 30150,
+    "club_super_3": 28494,
+    "fanatics": 33707,
+    "fat_ea": 26838,
+    "fat_se": 27178,
+    "floor_display": 28405,
+    "little_league": 35989,
+    "mega_cee": 36120,
+    "mega_ea": 40439,
+    "mega_se": 39923,
+    "super_cee": 19200,
+    "super_ea": 28144,
+    "super_se": 28372,
+    "tin": 41268,
+    "value_cee": 32160,
+    "value_ea": 33309,
+    "value_se": 33376,
+    "japan": 33367,
+    "club_super_4": 28295,
+    "celebration": 28541
+   }
+  },
+  {
+   "label": "First Pitch Green Foil",
+   "set": "First Pitch",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 39067,
+    "jumbo": 9786,
+    "hanger_ea": 10409,
+    "hanger_se": 10198,
+    "club_super_1": 25950,
+    "club_super_2": 40200,
+    "club_super_3": 43758,
+    "fanatics": 50560,
+    "fat_ea": 41748,
+    "fat_se": 40176,
+    "floor_display": 43899,
+    "little_league": 53983,
+    "mega_cee": 72240,
+    "mega_ea": 61848,
+    "mega_se": 60682,
+    "super_ea": 42886,
+    "super_se": 42557,
+    "tin": 66028,
+    "value_cee": 64320,
+    "value_ea": 50501,
+    "value_se": 50499,
+    "japan": 50050,
+    "club_super_4": 41354,
+    "celebration": 43150
+   }
+  },
+  {
+   "label": "First Pitch Gold Foil",
+   "set": "First Pitch",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 77352,
+    "jumbo": 19572,
+    "hanger_ea": 20818,
+    "hanger_se": 20096,
+    "club_super_1": 51900,
+    "club_super_2": 80400,
+    "club_super_3": 87515,
+    "fanatics": 101120,
+    "fat_ea": 75147,
+    "fat_se": 84005,
+    "floor_display": 80480,
+    "little_league": 107966,
+    "mega_cee": 72240,
+    "mega_ea": 116823,
+    "mega_se": 116696,
+    "super_ea": 81873,
+    "super_se": 85114,
+    "tin": 110046,
+    "value_cee": 64320,
+    "value_ea": 97845,
+    "value_se": 100126,
+    "japan": 100100,
+    "club_super_4": 89600,
+    "celebration": 86300
+   }
+  },
+  {
+   "label": "First Pitch Orange Foil",
+   "set": "First Pitch",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 154704,
+    "jumbo": 38490,
+    "hanger_ea": 41636,
+    "hanger_se": 40192,
+    "club_super_1": 103800,
+    "club_super_2": 241200,
+    "club_super_3": 153150,
+    "fanatics": 168534,
+    "fat_ea": 187866,
+    "fat_se": 154008,
+    "floor_display": 160960,
+    "little_league": 200508,
+    "mega_ea": 262850,
+    "mega_se": 252840,
+    "super_ea": 180120,
+    "super_se": 170227,
+    "tin": 220092,
+    "value_ea": 195690,
+    "value_se": 200252,
+    "japan": 200200,
+    "club_super_4": 179200,
+    "celebration": 172600
+   }
+  },
+  {
+   "label": "First Pitch Black Foil",
+   "set": "First Pitch",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 386760,
+    "jumbo": 96225,
+    "hanger_ea": 93680,
+    "hanger_se": 113878,
+    "club_super_1": 207600,
+    "club_super_3": 408400,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 462024,
+    "floor_display": 482880,
+    "little_league": 467850,
+    "mega_ea": 525700,
+    "mega_se": 606816,
+    "super_ea": 450300,
+    "super_se": 383010,
+    "tin": 660276,
+    "value_ea": 521840,
+    "value_se": 483940,
+    "japan": 600600,
+    "club_super_4": 537600,
+    "celebration": 453075
+   }
+  },
+  {
+   "label": "First Pitch Red Foil",
+   "set": "First Pitch",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 773520,
+    "jumbo": 192450,
+    "hanger_ea": 187360,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_3": 612600,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1011360,
+    "super_ea": 900600,
+    "super_se": 766020,
+    "tin": 660276,
+    "value_ea": 782760,
+    "value_se": 967880,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 906150
+   }
+  },
+  {
+   "label": "First Pitch Foilfractor",
+   "set": "First Pitch",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 3867600,
+    "jumbo": 1154700,
+    "hanger_se": 683264,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_se": 2903640,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "1991 Topps Baseball",
+   "set": "1991 Topps Baseball",
+   "parallel": "",
+   "odds": {
+    "hobby": 4,
+    "jumbo": 1,
+    "hanger_ea": 1,
+    "hanger_se": 1,
+    "club_super_1": 4,
+    "club_super_2": 4,
+    "club_super_3": 4,
+    "fanatics": 4,
+    "fat_cee": 2,
+    "fat_ea": 2,
+    "fat_se": 2,
+    "floor_display": 4,
+    "little_league": 4,
+    "mega_cee": 4,
+    "mega_ea": 4,
+    "mega_se": 4,
+    "super_cee": 4,
+    "super_ea": 4,
+    "super_se": 4,
+    "tin": 1,
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4,
+    "japan": 4,
+    "club_super_4": 4,
+    "celebration": 4
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Pink",
+   "set": "1991 Topps Baseball",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 343,
+    "jumbo": 87,
+    "hanger_ea": 91,
+    "hanger_se": 91,
+    "club_super_1": 223,
+    "club_super_2": 383,
+    "club_super_3": 383,
+    "fanatics": 446,
+    "fat_cee": 360,
+    "fat_ea": 362,
+    "fat_se": 362,
+    "floor_display": 383,
+    "little_league": 481,
+    "mega_cee": 532,
+    "mega_ea": 534,
+    "mega_se": 534,
+    "super_cee": 384,
+    "super_ea": 383,
+    "super_se": 383,
+    "tin": 604,
+    "value_cee": 447,
+    "value_ea": 447,
+    "value_se": 447,
+    "japan": 447,
+    "club_super_4": 383,
+    "celebration": 383
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Crackle Foil",
+   "odds": {
+    "mega_cee": 4,
+    "mega_ea": 4,
+    "mega_se": 4
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Pink Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Pink Crackle Foil",
+   "odds": {
+    "mega_cee": 90,
+    "mega_ea": 91,
+    "mega_se": 90
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Blue Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Blue Crackle Foil",
+   "odds": {
+    "mega_cee": 287,
+    "mega_ea": 288,
+    "mega_se": 288
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Blue",
+   "set": "1991 Topps Baseball",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 2308,
+    "jumbo": 582,
+    "hanger_ea": 612,
+    "hanger_se": 612,
+    "club_super_1": 1499,
+    "club_super_2": 2566,
+    "club_super_3": 2574,
+    "fanatics": 2992,
+    "fat_cee": 2657,
+    "fat_ea": 2440,
+    "fat_se": 2439,
+    "floor_display": 2569,
+    "little_league": 3234,
+    "mega_cee": 3612,
+    "mega_ea": 3589,
+    "mega_se": 3587,
+    "super_cee": 2743,
+    "super_ea": 2574,
+    "super_se": 2575,
+    "tin": 4051,
+    "value_cee": 3063,
+    "value_ea": 3005,
+    "value_se": 3005,
+    "japan": 3003,
+    "club_super_4": 2573,
+    "celebration": 2575
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Green Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Green Crackle Foil",
+   "odds": {
+    "mega_cee": 436,
+    "mega_ea": 436,
+    "mega_se": 436
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Green",
+   "set": "1991 Topps Baseball",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3497,
+    "jumbo": 882,
+    "hanger_ea": 926,
+    "hanger_se": 925,
+    "club_super_1": 2269,
+    "club_super_2": 3891,
+    "club_super_3": 3902,
+    "fanatics": 4555,
+    "fat_cee": 3321,
+    "fat_ea": 3684,
+    "fat_se": 3697,
+    "floor_display": 3895,
+    "little_league": 4891,
+    "mega_cee": 5557,
+    "mega_ea": 5448,
+    "mega_se": 5438,
+    "super_cee": 3840,
+    "super_ea": 3899,
+    "super_se": 3899,
+    "tin": 6114,
+    "value_cee": 4595,
+    "value_ea": 4551,
+    "value_se": 4552,
+    "japan": 4550,
+    "club_super_4": 3896,
+    "celebration": 3898
+   }
+  },
+  {
+   "label": "1991 Topps Baseball \"the Real One\"",
+   "set": "1991 Topps Baseball",
+   "parallel": "\"the Real One\"",
+   "odds": {
+    "hobby": 3845,
+    "jumbo": 970,
+    "hanger_ea": 1008,
+    "hanger_se": 1008,
+    "club_super_1": 2472,
+    "club_super_2": 4232,
+    "club_super_3": 4240,
+    "fanatics": 4957,
+    "fat_cee": 4428,
+    "fat_ea": 3998,
+    "fat_se": 4018,
+    "floor_display": 4236,
+    "little_league": 5337,
+    "mega_cee": 6020,
+    "mega_ea": 5907,
+    "mega_se": 5915,
+    "super_cee": 3840,
+    "super_ea": 4249,
+    "super_se": 4244,
+    "tin": 6738,
+    "value_cee": 4948,
+    "value_ea": 4955,
+    "value_se": 4951,
+    "japan": 4964,
+    "club_super_4": 4234,
+    "celebration": 4245
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Gold",
+   "set": "1991 Topps Baseball",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 6919,
+    "jumbo": 1745,
+    "hanger_ea": 1837,
+    "hanger_se": 1832,
+    "club_super_1": 4465,
+    "club_super_2": 7781,
+    "club_super_3": 7706,
+    "fanatics": 9029,
+    "fat_cee": 6642,
+    "fat_ea": 7368,
+    "fat_se": 7334,
+    "floor_display": 7789,
+    "little_league": 9680,
+    "mega_cee": 10320,
+    "mega_ea": 10729,
+    "mega_se": 10760,
+    "super_cee": 9600,
+    "super_ea": 7698,
+    "super_se": 7738,
+    "tin": 12228,
+    "value_cee": 9189,
+    "value_ea": 8998,
+    "value_se": 9018,
+    "japan": 9032,
+    "club_super_4": 7680,
+    "celebration": 7729
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Gold Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Gold Crackle Foil",
+   "odds": {
+    "mega_cee": 860,
+    "mega_ea": 862,
+    "mega_se": 862
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Orange Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Orange Crackle Foil",
+   "odds": {
+    "mega_cee": 1720,
+    "mega_ea": 1724,
+    "mega_se": 1722
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Orange",
+   "set": "1991 Topps Baseball",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 13813,
+    "jumbo": 3500,
+    "hanger_ea": 3674,
+    "hanger_se": 3674,
+    "club_super_1": 9027,
+    "club_super_2": 15075,
+    "club_super_3": 15315,
+    "fanatics": 18058,
+    "fat_cee": 13284,
+    "fat_ea": 14452,
+    "fat_se": 14668,
+    "floor_display": 15577,
+    "little_league": 19494,
+    "mega_cee": 24080,
+    "mega_ea": 21458,
+    "mega_se": 21519,
+    "super_cee": 19200,
+    "super_ea": 15528,
+    "super_se": 15476,
+    "tin": 24455,
+    "value_cee": 16080,
+    "value_ea": 17995,
+    "value_se": 18036,
+    "japan": 17929,
+    "club_super_4": 15360,
+    "celebration": 15424
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Black Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Black Crackle Foil",
+   "odds": {
+    "mega_cee": 4250,
+    "mega_ea": 4310,
+    "mega_se": 4304
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Black",
+   "set": "1991 Topps Baseball",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 34533,
+    "jumbo": 8748,
+    "hanger_ea": 9140,
+    "hanger_se": 9234,
+    "club_super_1": 23067,
+    "club_super_2": 40200,
+    "club_super_3": 38288,
+    "fanatics": 45964,
+    "fat_ea": 37574,
+    "fat_se": 36962,
+    "floor_display": 40240,
+    "little_league": 48399,
+    "mega_cee": 72240,
+    "mega_ea": 55337,
+    "mega_se": 54180,
+    "super_ea": 39157,
+    "super_se": 39284,
+    "tin": 60026,
+    "value_cee": 64320,
+    "value_ea": 44730,
+    "value_se": 45018,
+    "japan": 44489,
+    "club_super_4": 38400,
+    "celebration": 38560
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Red",
+   "set": "1991 Topps Baseball",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 69065,
+    "jumbo": 17496,
+    "hanger_ea": 17844,
+    "hanger_se": 18467,
+    "club_super_1": 46134,
+    "club_super_2": 80400,
+    "club_super_3": 76575,
+    "fanatics": 84267,
+    "fat_ea": 75147,
+    "fat_se": 71081,
+    "floor_display": 80480,
+    "little_league": 100254,
+    "mega_cee": 72240,
+    "mega_ea": 105140,
+    "mega_se": 108360,
+    "super_ea": 75050,
+    "super_se": 76602,
+    "tin": 110046,
+    "value_cee": 64320,
+    "value_ea": 92090,
+    "value_se": 90739,
+    "japan": 92400,
+    "club_super_4": 76800,
+    "celebration": 77120
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Red Crackle Foil",
+   "set": "1991 Topps Baseball",
+   "parallel": "Red Crackle Foil",
+   "odds": {
+    "mega_cee": 9030,
+    "mega_ea": 8619,
+    "mega_se": 8596
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Foilfractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 351600,
+    "jumbo": 88824,
+    "hanger_ea": 93680,
+    "hanger_se": 97610,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 408400,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "floor_display": 482880,
+    "little_league": 467850,
+    "mega_ea": 525700,
+    "mega_se": 505680,
+    "super_ea": 450300,
+    "super_se": 383010,
+    "tin": 660276,
+    "value_ea": 521840,
+    "value_se": 446714,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 402734
+   }
+  },
+  {
+   "label": "Stars Of MLB",
+   "set": "Stars Of MLB",
+   "parallel": "",
+   "odds": {
+    "hanger_ea": 1,
+    "hanger_se": 1,
+    "club_super_1": 2,
+    "club_super_2": 2,
+    "club_super_3": 2,
+    "fanatics": 2,
+    "fat_cee": 1,
+    "fat_ea": 1,
+    "fat_se": 1,
+    "floor_display": 2,
+    "little_league": 2,
+    "mega_cee": 2,
+    "mega_ea": 2,
+    "mega_se": 2,
+    "super_cee": 2,
+    "super_ea": 2,
+    "super_se": 2,
+    "tin": 2,
+    "value_cee": 2,
+    "value_ea": 2,
+    "value_se": 2,
+    "club_super_4": 2,
+    "celebration": 2
+   }
+  },
+  {
+   "label": "Stars Of MLB Crackle Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Crackle Foil",
+   "odds": {
+    "mega_cee": 287,
+    "mega_ea": 288,
+    "mega_se": 288
+   }
+  },
+  {
+   "label": "Stars Of MLB Green Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Green Foil",
+   "odds": {
+    "hanger_ea": 2532,
+    "hanger_se": 2541,
+    "club_super_1": 10647,
+    "club_super_2": 10487,
+    "club_super_3": 10654,
+    "fanatics": 12640,
+    "fat_cee": 4428,
+    "fat_ea": 4175,
+    "fat_se": 4163,
+    "floor_display": 10731,
+    "little_league": 10715,
+    "mega_cee": 10320,
+    "mega_ea": 10729,
+    "mega_se": 10722,
+    "super_cee": 9600,
+    "super_ea": 10722,
+    "super_se": 10714,
+    "tin": 17376,
+    "value_cee": 12864,
+    "value_ea": 12525,
+    "value_se": 12489,
+    "club_super_4": 10752,
+    "celebration": 10693
+   }
+  },
+  {
+   "label": "Stars Of MLB Gold Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hanger_ea": 5134,
+    "hanger_se": 5138,
+    "club_super_1": 23067,
+    "club_super_2": 24120,
+    "club_super_3": 25005,
+    "fanatics": 25280,
+    "fat_cee": 6642,
+    "fat_ea": 8540,
+    "fat_se": 8556,
+    "floor_display": 21950,
+    "little_league": 21266,
+    "mega_cee": 24080,
+    "mega_ea": 21028,
+    "mega_se": 21218,
+    "super_cee": 19200,
+    "super_ea": 20945,
+    "super_se": 20987,
+    "tin": 33014,
+    "value_cee": 16080,
+    "value_ea": 17790,
+    "value_se": 17706,
+    "club_super_4": 22400,
+    "celebration": 25171
+   }
+  },
+  {
+   "label": "Stars Of MLB Gold Crackle Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Gold Crackle Foil",
+   "odds": {
+    "mega_cee": 2890,
+    "mega_ea": 2873,
+    "mega_se": 2871
+   }
+  },
+  {
+   "label": "Stars Of MLB Orange Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hanger_ea": 10128,
+    "hanger_se": 10048,
+    "club_super_1": 46134,
+    "club_super_2": 48240,
+    "club_super_3": 45378,
+    "fanatics": 50560,
+    "fat_cee": 13284,
+    "fat_ea": 16337,
+    "fat_se": 16501,
+    "floor_display": 43899,
+    "little_league": 42532,
+    "mega_cee": 36120,
+    "mega_ea": 42056,
+    "mega_se": 42140,
+    "super_ea": 42886,
+    "super_se": 42557,
+    "tin": 73364,
+    "value_cee": 32160,
+    "value_ea": 35580,
+    "value_se": 35628,
+    "club_super_4": 41354,
+    "celebration": 50342
+   }
+  },
+  {
+   "label": "Stars Of MLB Orange Crackle Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Orange Crackle Foil",
+   "odds": {
+    "mega_cee": 5557,
+    "mega_ea": 5715,
+    "mega_se": 5725
+   }
+  },
+  {
+   "label": "Stars Of MLB Black Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Black Foil",
+   "odds": {
+    "hanger_ea": 26766,
+    "hanger_se": 26280,
+    "club_super_1": 103800,
+    "club_super_2": 120600,
+    "club_super_3": 102100,
+    "fanatics": 126400,
+    "fat_ea": 41748,
+    "fat_se": 40176,
+    "floor_display": 96576,
+    "little_league": 107966,
+    "mega_cee": 72240,
+    "mega_ea": 105140,
+    "mega_se": 108360,
+    "super_ea": 112575,
+    "super_se": 109432,
+    "tin": 165069,
+    "value_cee": 64320,
+    "value_ea": 86974,
+    "value_se": 87990,
+    "club_super_4": 107520,
+    "celebration": 124987
+   }
+  },
+  {
+   "label": "Stars Of MLB Black Crackle Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Black Crackle Foil",
+   "odds": {
+    "mega_cee": 14448,
+    "mega_ea": 14209,
+    "mega_se": 14312
+   }
+  },
+  {
+   "label": "Stars Of MLB Red Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Red Foil",
+   "odds": {
+    "hanger_ea": 53532,
+    "hanger_se": 48805,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 204200,
+    "fanatics": 252800,
+    "fat_ea": 75147,
+    "fat_se": 84005,
+    "floor_display": 241440,
+    "little_league": 200508,
+    "mega_ea": 210280,
+    "mega_se": 202272,
+    "super_ea": 225150,
+    "super_se": 191505,
+    "tin": 330138,
+    "value_ea": 173947,
+    "value_se": 175979,
+    "club_super_4": 179200,
+    "celebration": 302050
+   }
+  },
+  {
+   "label": "Stars Of MLB Red Crackle Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Red Crackle Foil",
+   "odds": {
+    "mega_cee": 24080,
+    "mega_ea": 28417,
+    "mega_se": 28356
+   }
+  },
+  {
+   "label": "Stars Of MLB Foilfractor",
+   "set": "Stars Of MLB",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hanger_ea": 374720,
+    "hanger_se": 227755,
+    "club_super_3": 1225200,
+    "fat_ea": 375732,
+    "fat_se": 462024,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1011360,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_ea": 782760,
+    "value_se": 829612,
+    "club_super_4": 537600,
+    "celebration": 1208200
+   }
+  },
+  {
+   "label": "Titans Of The Game",
+   "set": "Titans Of The Game",
+   "parallel": "",
+   "odds": {
+    "hanger_ea": 1,
+    "hanger_se": 1,
+    "club_super_1": 3,
+    "club_super_2": 3,
+    "club_super_3": 3,
+    "fanatics": 3,
+    "fat_cee": 2,
+    "fat_ea": 2,
+    "fat_se": 2,
+    "floor_display": 3,
+    "little_league": 3,
+    "mega_cee": 3,
+    "mega_ea": 3,
+    "mega_se": 3,
+    "super_cee": 3,
+    "super_ea": 3,
+    "super_se": 3,
+    "tin": 3,
+    "value_cee": 3,
+    "value_ea": 3,
+    "value_se": 3,
+    "club_super_4": 3,
+    "celebration": 3
+   }
+  },
+  {
+   "label": "Titans Of The Game Crackle Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Crackle Foil",
+   "odds": {
+    "mega_cee": 430,
+    "mega_ea": 431,
+    "mega_se": 431
+   }
+  },
+  {
+   "label": "Titans Of The Game Green Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Green Foil",
+   "odds": {
+    "hanger_ea": 3786,
+    "hanger_se": 3796,
+    "club_super_1": 15970,
+    "club_super_2": 16080,
+    "club_super_3": 16122,
+    "fanatics": 18726,
+    "fat_cee": 6642,
+    "fat_ea": 6263,
+    "fat_se": 6244,
+    "floor_display": 16096,
+    "little_league": 16133,
+    "mega_cee": 14448,
+    "mega_ea": 15931,
+    "mega_se": 16054,
+    "super_cee": 19200,
+    "super_ea": 16083,
+    "super_se": 15959,
+    "tin": 26412,
+    "value_cee": 21440,
+    "value_ea": 18638,
+    "value_se": 18673,
+    "club_super_4": 15812,
+    "celebration": 16039
+   }
+  },
+  {
+   "label": "Titans Of The Game Gold Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hanger_ea": 7495,
+    "hanger_se": 7592,
+    "club_super_1": 31939,
+    "club_super_2": 30150,
+    "club_super_3": 32243,
+    "fanatics": 36115,
+    "fat_cee": 13284,
+    "fat_ea": 12525,
+    "fat_se": 12321,
+    "floor_display": 32192,
+    "little_league": 31899,
+    "mega_cee": 36120,
+    "mega_ea": 31861,
+    "mega_se": 31605,
+    "super_cee": 19200,
+    "super_ea": 32165,
+    "super_se": 31918,
+    "tin": 50791,
+    "value_cee": 32160,
+    "value_ea": 37275,
+    "value_se": 37227,
+    "club_super_4": 31624,
+    "celebration": 31795
+   }
+  },
+  {
+   "label": "Titans Of The Game Gold Crackle Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Gold Crackle Foil",
+   "odds": {
+    "mega_cee": 4250,
+    "mega_ea": 4310,
+    "mega_se": 4304
+   }
+  },
+  {
+   "label": "Titans Of The Game Orange Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hanger_ea": 14989,
+    "hanger_se": 15184,
+    "club_super_1": 69200,
+    "club_super_2": 60300,
+    "club_super_3": 64485,
+    "fanatics": 72229,
+    "fat_cee": 13284,
+    "fat_ea": 25049,
+    "fat_se": 24975,
+    "floor_display": 60360,
+    "little_league": 63798,
+    "mega_cee": 72240,
+    "mega_ea": 65713,
+    "mega_se": 64555,
+    "super_ea": 64329,
+    "super_se": 63835,
+    "tin": 94326,
+    "value_cee": 64320,
+    "value_ea": 74549,
+    "value_se": 74453,
+    "club_super_4": 67200,
+    "celebration": 63590
+   }
+  },
+  {
+   "label": "Titans Of The Game Orange Crackle Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Orange Crackle Foil",
+   "odds": {
+    "mega_cee": 9030,
+    "mega_ea": 8619,
+    "mega_se": 8596
+   }
+  },
+  {
+   "label": "Titans Of The Game Black Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Black Foil",
+   "odds": {
+    "hanger_ea": 37472,
+    "hanger_se": 37960,
+    "club_super_1": 138400,
+    "club_super_2": 241200,
+    "club_super_3": 153150,
+    "fanatics": 168534,
+    "fat_ea": 62622,
+    "fat_se": 61604,
+    "floor_display": 160960,
+    "little_league": 155950,
+    "mega_ea": 150200,
+    "mega_se": 159689,
+    "super_ea": 150100,
+    "super_se": 170227,
+    "tin": 220092,
+    "value_ea": 195690,
+    "value_se": 187332,
+    "club_super_4": 179200,
+    "celebration": 157592
+   }
+  },
+  {
+   "label": "Titans Of The Game Black Crackle Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Black Crackle Foil",
+   "odds": {
+    "mega_cee": 24080,
+    "mega_ea": 21458,
+    "mega_se": 21367
+   }
+  },
+  {
+   "label": "Titans Of The Game Red Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Red Foil",
+   "odds": {
+    "hanger_ea": 74944,
+    "hanger_se": 75919,
+    "club_super_1": 415200,
+    "club_super_2": 241200,
+    "club_super_3": 306300,
+    "fanatics": 505600,
+    "fat_ea": 125244,
+    "fat_se": 115506,
+    "floor_display": 482880,
+    "little_league": 350888,
+    "mega_ea": 350467,
+    "mega_se": 337120,
+    "super_ea": 300200,
+    "super_se": 306408,
+    "tin": 660276,
+    "value_ea": 391380,
+    "value_se": 362955,
+    "club_super_4": 268800,
+    "celebration": 329510
+   }
+  },
+  {
+   "label": "Titans Of The Game Red Crackle Foil",
+   "set": "Titans Of The Game",
+   "parallel": "Red Crackle Foil",
+   "odds": {
+    "mega_cee": 36120,
+    "mega_ea": 42056,
+    "mega_se": 42140
+   }
+  },
+  {
+   "label": "Titans Of The Game Foilfractor",
+   "set": "Titans Of The Game",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_3": 1225200,
+    "fat_ea": 375732,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1517040,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_ea": 1565520,
+    "value_se": 1935760,
+    "club_super_4": 537600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "Homefield Advantage",
+   "set": "Home Field",
+   "parallel": "Advantage",
+   "odds": {
+    "hobby": 3460,
+    "jumbo": 873,
+    "hanger_ea": 971,
+    "hanger_se": 971,
+    "club_super_1": 2257,
+    "club_super_2": 4089,
+    "club_super_3": 4084,
+    "fanatics": 4770,
+    "fat_cee": 3321,
+    "fat_ea": 3648,
+    "fat_se": 3653,
+    "floor_display": 4093,
+    "little_league": 4840,
+    "mega_cee": 6020,
+    "mega_ea": 6149,
+    "mega_se": 6155,
+    "super_cee": 3840,
+    "super_ea": 4094,
+    "super_se": 4086,
+    "tin": 6058,
+    "value_cee": 4948,
+    "value_ea": 4773,
+    "value_se": 4772,
+    "japan": 4767,
+    "club_super_4": 4104,
+    "celebration": 4091
+   }
+  },
+  {
+   "label": "Heavy Lumber",
+   "set": "Heavy Lumber",
+   "parallel": "",
+   "odds": {
+    "hobby": 3460,
+    "jumbo": 873,
+    "hanger_ea": 917,
+    "hanger_se": 916,
+    "club_super_1": 2257,
+    "club_super_2": 3891,
+    "club_super_3": 3865,
+    "fanatics": 4515,
+    "fat_cee": 3321,
+    "fat_ea": 3648,
+    "fat_se": 3653,
+    "floor_display": 3864,
+    "little_league": 4840,
+    "mega_cee": 5557,
+    "mega_ea": 5392,
+    "mega_se": 5380,
+    "super_cee": 3840,
+    "super_ea": 3866,
+    "super_se": 3860,
+    "tin": 6058,
+    "value_cee": 4595,
+    "value_ea": 4512,
+    "value_se": 4506,
+    "japan": 4516,
+    "club_super_4": 3868,
+    "celebration": 3861
+   }
+  },
+  {
+   "label": "All Aces",
+   "set": "All Aces",
+   "parallel": "",
+   "odds": {
+    "hobby": 13836,
+    "jumbo": 3493,
+    "hanger_ea": 3670,
+    "hanger_se": 3670,
+    "club_super_1": 8611,
+    "club_super_2": 8611,
+    "club_super_3": 8611,
+    "fanatics": 17223,
+    "fat_cee": 14567,
+    "fat_ea": 14567,
+    "fat_se": 14567,
+    "floor_display": 13231,
+    "little_league": 19798,
+    "mega_cee": 21632,
+    "mega_ea": 21632,
+    "mega_se": 21632,
+    "super_cee": 15680,
+    "super_ea": 15680,
+    "super_se": 15680,
+    "tin": 8782,
+    "value_cee": 16432,
+    "value_ea": 16432,
+    "value_se": 16432,
+    "japan": 17280,
+    "club_super_4": 8611,
+    "celebration": 6170
+   }
+  },
+  {
+   "label": "All Aces Gold",
+   "set": "All Aces",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 3347040,
+    "jumbo": 1161880,
+    "hanger_ea": 1051880,
+    "hanger_se": 1051880,
+    "mega_cee": 4213632,
+    "mega_ea": 4213632,
+    "mega_se": 4213632,
+    "value_cee": 3322912,
+    "value_ea": 3322912,
+    "value_se": 3322912,
+    "celebration": 1449840
+   }
+  },
+  {
+   "label": "All Kings",
+   "set": "All Kings",
+   "parallel": "",
+   "odds": {
+    "hobby": 9235,
+    "jumbo": 2397,
+    "hanger_ea": 2470,
+    "hanger_se": 2470,
+    "club_super_1": 5911,
+    "club_super_2": 5911,
+    "club_super_3": 5911,
+    "fanatics": 12223,
+    "fat_cee": 9837,
+    "fat_ea": 9837,
+    "fat_se": 9837,
+    "floor_display": 10165,
+    "little_league": 12726,
+    "mega_cee": 14669,
+    "mega_ea": 14669,
+    "mega_se": 14669,
+    "super_cee": 10760,
+    "super_ea": 10760,
+    "super_se": 10760,
+    "tin": 5905,
+    "value_cee": 11919,
+    "value_ea": 11919,
+    "value_se": 11919,
+    "japan": 12208,
+    "club_super_4": 5911
+   }
+  },
+  {
+   "label": "All Kings Gold",
+   "set": "All Kings",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1960280,
+    "jumbo": 576410,
+    "hanger_ea": 524832,
+    "hanger_se": 524832,
+    "mega_cee": 4213632,
+    "mega_ea": 4213632,
+    "mega_se": 4213632,
+    "value_cee": 2442184,
+    "value_ea": 2442184,
+    "value_se": 2442184
+   }
+  },
+  {
+   "label": "Funko Base Cards",
+   "set": "Funko Base Cards",
+   "parallel": "",
+   "odds": {
+    "super_cee": 1011,
+    "super_ea": 1000,
+    "super_se": 1001
+   }
+  },
+  {
+   "label": "Funko Base Cards Autograph",
+   "set": "Funko Pop Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "super_ea": 128658,
+    "super_se": 127670
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 12437,
+    "jumbo": 2601
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Bronze",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 23583,
+    "jumbo": 5202
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Black",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 57726,
+    "jumbo": 12029
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Red",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 110503,
+    "jumbo": 25103
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Platinum",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 552515,
+    "jumbo": 115470
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 2692,
+    "jumbo": 418,
+    "hanger_ea": 2621,
+    "hanger_se": 2618,
+    "club_super_1": 6018,
+    "club_super_2": 4639,
+    "club_super_3": 4624,
+    "fanatics": 12965,
+    "fat_cee": 4428,
+    "fat_ea": 4319,
+    "fat_se": 4298,
+    "floor_display": 10975,
+    "little_league": 11052,
+    "mega_cee": 14448,
+    "mega_ea": 13835,
+    "mega_se": 13855,
+    "super_cee": 9600,
+    "super_ea": 10983,
+    "super_se": 11022,
+    "tin": 20634,
+    "value_cee": 32160,
+    "value_ea": 35580,
+    "value_se": 35628,
+    "japan": 12645,
+    "club_super_4": 11200,
+    "celebration": 11051
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards Green",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2906,
+    "jumbo": 451,
+    "hanger_ea": 2974,
+    "hanger_se": 2971,
+    "club_super_1": 6807,
+    "club_super_2": 5244,
+    "club_super_3": 5259,
+    "fanatics": 14871,
+    "fat_cee": 6642,
+    "fat_ea": 5608,
+    "fat_se": 5601,
+    "floor_display": 12708,
+    "little_league": 12532,
+    "mega_cee": 18060,
+    "mega_ea": 16959,
+    "mega_se": 16951,
+    "super_cee": 19200,
+    "super_ea": 16993,
+    "super_se": 16836,
+    "tin": 23582,
+    "value_cee": 32160,
+    "value_ea": 40142,
+    "value_se": 40329,
+    "japan": 14649,
+    "club_super_4": 12503,
+    "celebration": 18123
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards Gold",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5284,
+    "jumbo": 677,
+    "hanger_ea": 4461,
+    "hanger_se": 4466,
+    "club_super_1": 10127,
+    "club_super_2": 7781,
+    "club_super_3": 7854,
+    "fanatics": 21983,
+    "fat_cee": 6642,
+    "fat_ea": 7368,
+    "fat_se": 7334,
+    "floor_display": 18573,
+    "little_league": 18967,
+    "mega_cee": 18060,
+    "mega_ea": 18775,
+    "mega_se": 18846,
+    "super_cee": 19200,
+    "super_ea": 21966,
+    "super_se": 22204,
+    "tin": 34752,
+    "value_cee": 64320,
+    "value_ea": 60213,
+    "value_se": 60493,
+    "japan": 21840,
+    "club_super_4": 19200,
+    "celebration": 18879
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards Orange",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9917,
+    "jumbo": 1274,
+    "hanger_ea": 8328,
+    "hanger_se": 8436,
+    "club_super_1": 18873,
+    "club_super_2": 15075,
+    "club_super_3": 14762,
+    "fanatics": 42134,
+    "fat_cee": 13284,
+    "fat_ea": 13916,
+    "fat_se": 13792,
+    "floor_display": 34492,
+    "little_league": 35089,
+    "mega_cee": 36120,
+    "mega_ea": 35047,
+    "mega_se": 35696,
+    "super_ea": 40937,
+    "super_se": 41407,
+    "tin": 66028,
+    "value_cee": 64320,
+    "value_ea": 111823,
+    "value_se": 113869,
+    "japan": 41421,
+    "club_super_4": 35840,
+    "celebration": 35536
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards Black",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 28649,
+    "jumbo": 3678,
+    "hanger_ea": 23420,
+    "hanger_se": 24403,
+    "club_super_1": 51900,
+    "club_super_2": 40200,
+    "club_super_3": 43758,
+    "fanatics": 126400,
+    "fat_ea": 41748,
+    "fat_se": 40176,
+    "floor_display": 96576,
+    "little_league": 100254,
+    "mega_cee": 72240,
+    "mega_ea": 105140,
+    "mega_se": 101136,
+    "super_ea": 128658,
+    "super_se": 127670,
+    "tin": 165069,
+    "value_ea": 313104,
+    "value_se": 322627,
+    "japan": 120120,
+    "club_super_4": 107520,
+    "celebration": 103560
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards Red",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 57726,
+    "jumbo": 7355,
+    "hanger_ea": 46840,
+    "hanger_se": 48805,
+    "club_super_1": 103800,
+    "club_super_2": 80400,
+    "club_super_3": 87515,
+    "fanatics": 252800,
+    "fat_ea": 75147,
+    "fat_se": 84005,
+    "floor_display": 241440,
+    "little_league": 200508,
+    "mega_ea": 210280,
+    "mega_se": 202272,
+    "super_ea": 225150,
+    "super_se": 218863,
+    "tin": 330138,
+    "value_ea": 782760,
+    "value_se": 645254,
+    "japan": 240240,
+    "club_super_4": 179200,
+    "celebration": 201367
+   }
+  },
+  {
+   "label": "Major League Material Autograph Cards Platinum",
+   "set": "Major League Material Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 241725,
+    "jumbo": 36085,
+    "hanger_ea": 374720,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 462024,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1011360,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 906150
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Autograph Relic",
+   "set": "City Connect Swatch Collection Autograph Relic",
+   "parallel": "",
+   "odds": {
+    "hobby": 10834,
+    "jumbo": 2607,
+    "hanger_ea": 14413,
+    "hanger_se": 14538,
+    "club_super_1": 34600,
+    "club_super_2": 26800,
+    "club_super_3": 25525,
+    "fanatics": 72229,
+    "fat_cee": 13284,
+    "fat_ea": 23484,
+    "fat_se": 23694,
+    "floor_display": 60360,
+    "little_league": 61024,
+    "mega_cee": 72240,
+    "mega_ea": 116823,
+    "mega_se": 116696,
+    "super_ea": 60040,
+    "super_se": 61282,
+    "tin": 110046,
+    "value_ea": 195690,
+    "value_se": 200252,
+    "japan": 70659,
+    "club_super_4": 59734,
+    "celebration": 120820
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Autograph Relic Gold",
+   "set": "City Connect Swatch Collection Autograph Relic",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 30941,
+    "jumbo": 7309,
+    "hanger_ea": 41636,
+    "hanger_se": 40192,
+    "club_super_1": 83040,
+    "club_super_2": 80400,
+    "club_super_3": 68067,
+    "fanatics": 168534,
+    "fat_ea": 62622,
+    "fat_se": 66004,
+    "floor_display": 160960,
+    "little_league": 175444,
+    "mega_ea": 262850,
+    "mega_se": 252840,
+    "super_ea": 150100,
+    "super_se": 170227,
+    "tin": 330138,
+    "value_ea": 521840,
+    "value_se": 527935,
+    "japan": 200200,
+    "club_super_4": 179200,
+    "celebration": 241640
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Autograph Relic Orange",
+   "set": "City Connect Swatch Collection Autograph Relic",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 34227,
+    "jumbo": 8190,
+    "hanger_ea": 46840,
+    "hanger_se": 45551,
+    "club_super_1": 103800,
+    "club_super_2": 80400,
+    "club_super_3": 81680,
+    "fanatics": 252800,
+    "fat_ea": 75147,
+    "fat_se": 77004,
+    "floor_display": 241440,
+    "little_league": 200508,
+    "mega_ea": 350467,
+    "mega_se": 337120,
+    "super_ea": 180120,
+    "super_se": 191505,
+    "tin": 330138,
+    "value_ea": 521840,
+    "value_se": 645254,
+    "japan": 240240,
+    "club_super_4": 179200,
+    "celebration": 302050
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Autograph Relic Black",
+   "set": "City Connect Swatch Collection Autograph Relic",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 96690,
+    "jumbo": 19909,
+    "hanger_ea": 124907,
+    "hanger_se": 113878,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 204200,
+    "fanatics": 505600,
+    "fat_ea": 187866,
+    "fat_se": 184810,
+    "floor_display": 482880,
+    "little_league": 467850,
+    "mega_ea": 1051400,
+    "mega_se": 758520,
+    "super_ea": 450300,
+    "super_se": 510680,
+    "tin": 660276,
+    "value_ea": 1565520,
+    "value_se": 1451820,
+    "japan": 600600,
+    "club_super_4": 537600,
+    "celebration": 724920
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Autograph Relic Red",
+   "set": "City Connect Swatch Collection Autograph Relic",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 128920,
+    "jumbo": 54986,
+    "hanger_ea": 187360,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_2": 241200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1517040,
+    "super_ea": 900600,
+    "super_se": 766020,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Autograph Relic Platinum",
+   "set": "City Connect Swatch Collection Autograph Relic",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 966900,
+    "jumbo": 192450,
+    "hanger_se": 683264,
+    "fat_se": 924048,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "Heavy Lumber Autograph Relics",
+   "set": "Heavy Lumber Autograph Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 8058,
+    "jumbo": 2381,
+    "hanger_ea": 20818,
+    "hanger_se": 21352,
+    "club_super_1": 13840,
+    "club_super_2": 30150,
+    "club_super_3": 29172,
+    "fanatics": 33707,
+    "fat_ea": 37574,
+    "fat_se": 36962,
+    "floor_display": 34492,
+    "little_league": 51984,
+    "mega_cee": 72240,
+    "mega_ea": 75100,
+    "mega_se": 75852,
+    "super_cee": 19200,
+    "super_ea": 37525,
+    "super_se": 37367,
+    "tin": 94326,
+    "value_cee": 64320,
+    "value_ea": 78276,
+    "value_se": 78477,
+    "japan": 60060,
+    "club_super_4": 33600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs",
+   "set": "Baseball Stars Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 439,
+    "jumbo": 48,
+    "hanger_ea": 121,
+    "hanger_se": 121,
+    "club_super_1": 3432,
+    "club_super_2": 1128,
+    "club_super_3": 1127,
+    "fanatics": 1261,
+    "fat_cee": 202,
+    "fat_ea": 202,
+    "fat_se": 202,
+    "floor_display": 146,
+    "little_league": 1404,
+    "mega_cee": 520,
+    "mega_ea": 520,
+    "mega_se": 520,
+    "super_cee": 549,
+    "super_ea": 545,
+    "super_se": 545,
+    "tin": 1795,
+    "value_cee": 2144,
+    "value_ea": 2122,
+    "value_se": 2122,
+    "japan": 2635,
+    "club_super_4": 146,
+    "celebration": 1450
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Blue",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1317,
+    "jumbo": 385,
+    "hanger_ea": 789,
+    "hanger_se": 789,
+    "club_super_1": 4885,
+    "club_super_2": 4020,
+    "club_super_3": 4018,
+    "fanatics": 7436,
+    "fat_cee": 1898,
+    "fat_ea": 1807,
+    "fat_se": 1809,
+    "floor_display": 2927,
+    "little_league": 6323,
+    "mega_cee": 4816,
+    "mega_ea": 4891,
+    "mega_se": 4886,
+    "super_cee": 6400,
+    "super_ea": 6298,
+    "super_se": 6305,
+    "tin": 11791,
+    "value_cee": 10720,
+    "value_ea": 11428,
+    "value_se": 11432,
+    "japan": 7370,
+    "club_super_4": 2938,
+    "celebration": 6326
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Green",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2009,
+    "jumbo": 462,
+    "hanger_ea": 1922,
+    "hanger_se": 1925,
+    "club_super_1": 6388,
+    "club_super_2": 6030,
+    "club_super_3": 6096,
+    "fanatics": 10758,
+    "fat_cee": 2657,
+    "fat_ea": 2763,
+    "fat_se": 2759,
+    "floor_display": 4024,
+    "little_league": 9296,
+    "mega_cee": 7224,
+    "mega_ea": 7565,
+    "mega_se": 7548,
+    "super_cee": 9600,
+    "super_ea": 9285,
+    "super_se": 9286,
+    "tin": 17376,
+    "value_cee": 16080,
+    "value_ea": 16480,
+    "value_se": 16498,
+    "japan": 10822,
+    "club_super_4": 4012,
+    "celebration": 9294
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Gold",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4332,
+    "jumbo": 810,
+    "hanger_ea": 4308,
+    "hanger_se": 4325,
+    "club_super_1": 9886,
+    "club_super_2": 9648,
+    "club_super_3": 9724,
+    "fanatics": 21067,
+    "fat_cee": 6642,
+    "fat_ea": 5871,
+    "fat_se": 5812,
+    "floor_display": 7665,
+    "little_league": 18228,
+    "mega_cee": 12040,
+    "mega_ea": 12370,
+    "mega_se": 12384,
+    "super_cee": 19200,
+    "super_ea": 18012,
+    "super_se": 18239,
+    "tin": 33014,
+    "value_cee": 64320,
+    "value_ea": 57983,
+    "value_se": 58660,
+    "japan": 21450,
+    "club_super_4": 7680,
+    "celebration": 18215
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Orange",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 10205,
+    "jumbo": 1322,
+    "hanger_ea": 8715,
+    "hanger_se": 8649,
+    "club_super_1": 19772,
+    "club_super_2": 15075,
+    "club_super_3": 15315,
+    "fanatics": 42134,
+    "fat_cee": 13284,
+    "fat_ea": 14452,
+    "fat_se": 14217,
+    "floor_display": 37145,
+    "little_league": 36936,
+    "mega_cee": 36120,
+    "mega_ea": 36256,
+    "mega_se": 36556,
+    "super_cee": 19200,
+    "super_ea": 36024,
+    "super_se": 36478,
+    "tin": 73364,
+    "value_cee": 64320,
+    "value_ea": 120425,
+    "value_se": 118516,
+    "japan": 42900,
+    "club_super_4": 35840,
+    "celebration": 36613
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Black",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 25614,
+    "jumbo": 3290,
+    "hanger_ea": 22043,
+    "hanger_se": 21352,
+    "club_super_1": 51900,
+    "club_super_2": 40200,
+    "club_super_3": 38288,
+    "fanatics": 101120,
+    "fat_ea": 34158,
+    "fat_se": 35541,
+    "floor_display": 96576,
+    "little_league": 93570,
+    "mega_cee": 72240,
+    "mega_ea": 87617,
+    "mega_se": 89238,
+    "super_ea": 90060,
+    "super_se": 90120,
+    "tin": 165069,
+    "value_ea": 313104,
+    "value_se": 290364,
+    "japan": 109200,
+    "club_super_4": 89600,
+    "celebration": 90615
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Red",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 50890,
+    "jumbo": 6637,
+    "hanger_ea": 41636,
+    "hanger_se": 42704,
+    "club_super_1": 103800,
+    "club_super_2": 80400,
+    "club_super_3": 76575,
+    "fanatics": 252800,
+    "fat_ea": 75147,
+    "fat_se": 71081,
+    "floor_display": 160960,
+    "little_league": 175444,
+    "mega_ea": 175234,
+    "mega_se": 178476,
+    "super_ea": 180120,
+    "super_se": 191505,
+    "tin": 330138,
+    "value_ea": 521840,
+    "value_se": 580728,
+    "japan": 200200,
+    "club_super_4": 179200,
+    "celebration": 181230
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Platinum",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 168157,
+    "jumbo": 46188,
+    "hanger_ea": 187360,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_2": 241200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "little_league": 701775,
+    "mega_ea": 1051400,
+    "mega_se": 758520,
+    "super_ea": 900600,
+    "super_se": 766020,
+    "value_ea": 1565520,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 906150
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 190,
+    "jumbo": 26,
+    "hanger_ea": 139,
+    "hanger_se": 139,
+    "club_super_1": 2760,
+    "club_super_2": 4860,
+    "club_super_3": 4876,
+    "fanatics": 1681,
+    "fat_cee": 952,
+    "fat_ea": 936,
+    "fat_se": 937,
+    "floor_display": 2035,
+    "little_league": 2459,
+    "mega_cee": 1664,
+    "mega_ea": 1662,
+    "mega_se": 1662,
+    "super_cee": 1548,
+    "super_ea": 1532,
+    "super_se": 1532,
+    "tin": 1644,
+    "value_cee": 4608,
+    "value_ea": 4547,
+    "value_se": 4555,
+    "japan": 1023,
+    "club_super_4": 2039,
+    "celebration": 2418
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Blue",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 855,
+    "jumbo": 193,
+    "hanger_ea": 1153,
+    "hanger_se": 1157,
+    "club_super_1": 4172,
+    "club_super_2": 5740,
+    "club_super_3": 5831,
+    "fanatics": 5715,
+    "fat_cee": 2002,
+    "fat_ea": 1888,
+    "fat_se": 1899,
+    "floor_display": 4852,
+    "little_league": 4881,
+    "mega_cee": 8165,
+    "mega_ea": 7545,
+    "mega_se": 7537,
+    "super_cee": 8680,
+    "super_ea": 6786,
+    "super_se": 6791,
+    "tin": 9046,
+    "value_cee": 14539,
+    "value_ea": 15728,
+    "value_se": 15628,
+    "japan": 5717,
+    "club_super_4": 4861,
+    "celebration": 6584
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Green",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 827,
+    "jumbo": 225,
+    "hanger_ea": 1246,
+    "hanger_se": 1249,
+    "club_super_1": 5473,
+    "club_super_2": 7419,
+    "club_super_3": 7294,
+    "fanatics": 6221,
+    "fat_cee": 2452,
+    "fat_ea": 2040,
+    "fat_se": 2055,
+    "floor_display": 5242,
+    "little_league": 5286,
+    "mega_cee": 8888,
+    "mega_ea": 8257,
+    "mega_se": 8295,
+    "super_cee": 7087,
+    "super_ea": 7226,
+    "super_se": 7158,
+    "tin": 9748,
+    "value_cee": 23739,
+    "value_ea": 16994,
+    "value_se": 16877,
+    "japan": 6158,
+    "club_super_4": 5222,
+    "celebration": 7249
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Gold",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1336,
+    "jumbo": 385,
+    "hanger_ea": 3119,
+    "hanger_se": 3102,
+    "club_super_1": 10367,
+    "club_super_2": 9369,
+    "club_super_3": 9734,
+    "fanatics": 11047,
+    "fat_cee": 4644,
+    "fat_ea": 5254,
+    "fat_se": 5210,
+    "floor_display": 8884,
+    "little_league": 9258,
+    "mega_cee": 12627,
+    "mega_ea": 15314,
+    "mega_se": 15152,
+    "super_ea": 14310,
+    "super_se": 14094,
+    "tin": 16487,
+    "value_cee": 22484,
+    "value_ea": 28803,
+    "value_se": 29421,
+    "japan": 10767,
+    "club_super_4": 8949,
+    "celebration": 12067
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Orange",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 3613,
+    "jumbo": 599,
+    "hanger_ea": 3918,
+    "hanger_se": 3955,
+    "club_super_1": 16821,
+    "club_super_2": 15635,
+    "club_super_3": 14707,
+    "fanatics": 20483,
+    "fat_cee": 4306,
+    "fat_ea": 6410,
+    "fat_se": 6511,
+    "floor_display": 17389,
+    "little_league": 16848,
+    "mega_cee": 23413,
+    "mega_ea": 21297,
+    "mega_se": 21852,
+    "super_ea": 32431,
+    "super_se": 33102,
+    "tin": 30571,
+    "value_ea": 56375,
+    "value_se": 53775,
+    "japan": 19465,
+    "club_super_4": 17424,
+    "celebration": 16782
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Black",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 10106,
+    "jumbo": 1461,
+    "hanger_ea": 9873,
+    "hanger_se": 9820,
+    "club_super_1": 43757,
+    "club_super_2": 19065,
+    "club_super_3": 16842,
+    "fanatics": 53283,
+    "fat_ea": 14849,
+    "fat_se": 16231,
+    "floor_display": 38167,
+    "little_league": 40341,
+    "mega_ea": 66482,
+    "mega_se": 68518,
+    "super_ea": 40676,
+    "super_se": 40364,
+    "tin": 69584,
+    "value_ea": 123738,
+    "value_se": 131144,
+    "japan": 47471,
+    "club_super_4": 42492,
+    "celebration": 40927
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Red",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 9049,
+    "jumbo": 2386
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Platinum",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 43024,
+    "jumbo": 12846
+   }
+  },
+  {
+   "label": "First Pitch Autograph",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 13291,
+    "jumbo": 3609,
+    "hanger_ea": 31227,
+    "hanger_se": 29708,
+    "club_super_1": 46134,
+    "club_super_2": 48240,
+    "club_super_3": 49008,
+    "fanatics": 101120,
+    "fat_ea": 34158,
+    "fat_se": 33002,
+    "floor_display": 80480,
+    "little_league": 82562,
+    "mega_cee": 72240,
+    "mega_ea": 131425,
+    "mega_se": 137913,
+    "super_ea": 128658,
+    "super_se": 117850,
+    "tin": 165069,
+    "value_ea": 313104,
+    "value_se": 341605,
+    "japan": 100100,
+    "club_super_4": 89600,
+    "celebration": 120820
+   }
+  },
+  {
+   "label": "First Pitch Autograph Gold",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 28027,
+    "jumbo": 7450,
+    "hanger_ea": 46840,
+    "hanger_se": 45551,
+    "club_super_1": 83040,
+    "club_super_2": 80400,
+    "club_super_3": 68067,
+    "fanatics": 168534,
+    "fat_ea": 62622,
+    "fat_se": 66004,
+    "floor_display": 160960,
+    "little_league": 175444,
+    "mega_ea": 210280,
+    "mega_se": 202272,
+    "super_ea": 225150,
+    "super_se": 191505,
+    "tin": 330138,
+    "value_ea": 782760,
+    "value_se": 725910,
+    "japan": 200200,
+    "club_super_4": 179200,
+    "celebration": 258900
+   }
+  },
+  {
+   "label": "First Pitch Autograph Orange",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 59502,
+    "jumbo": 15396,
+    "hanger_ea": 74944,
+    "hanger_se": 85408,
+    "club_super_1": 207600,
+    "club_super_2": 120600,
+    "club_super_3": 153150,
+    "fanatics": 505600,
+    "fat_ea": 125244,
+    "fat_se": 132007,
+    "floor_display": 482880,
+    "little_league": 350888,
+    "mega_ea": 350467,
+    "mega_se": 337120,
+    "super_ea": 300200,
+    "super_se": 383010,
+    "tin": 660276,
+    "value_ea": 1565520,
+    "value_se": 1161456,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 453075
+   }
+  },
+  {
+   "label": "First Pitch Autograph Black",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 241725,
+    "jumbo": 30387,
+    "hanger_ea": 187360,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_2": 241200,
+    "club_super_3": 408400,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "little_league": 701775,
+    "mega_ea": 1051400,
+    "mega_se": 758520,
+    "super_ea": 900600,
+    "super_se": 766020,
+    "value_ea": 1565520,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 906150
+   }
+  },
+  {
+   "label": "First Pitch Autograph Red",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 429734,
+    "jumbo": 60774,
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_3": 612600,
+    "fat_ea": 375732,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1517040,
+    "super_se": 1532040,
+    "value_se": 5807280,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "First Pitch Autograph Foilfractor",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 966900,
+    "jumbo": 288675,
+    "mega_se": 3034080
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 3184,
+    "jumbo": 517,
+    "hanger_ea": 3407,
+    "hanger_se": 3417,
+    "club_super_1": 7834,
+    "club_super_2": 6030,
+    "club_super_3": 6006,
+    "fanatics": 16854,
+    "fat_cee": 6642,
+    "fat_ea": 5608,
+    "fat_se": 5601,
+    "floor_display": 14203,
+    "little_league": 14470,
+    "mega_cee": 24080,
+    "mega_ea": 24452,
+    "mega_se": 24469,
+    "super_cee": 19200,
+    "super_ea": 14526,
+    "super_se": 14454,
+    "tin": 27512,
+    "value_cee": 64320,
+    "value_ea": 46045,
+    "value_se": 46090,
+    "japan": 26694,
+    "club_super_4": 14530,
+    "celebration": 30717
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Gold Foil",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 4764,
+    "jumbo": 780,
+    "hanger_ea": 5134,
+    "hanger_se": 5177,
+    "club_super_1": 11863,
+    "club_super_2": 8934,
+    "club_super_3": 9076,
+    "fanatics": 25280,
+    "fat_cee": 6642,
+    "fat_ea": 8540,
+    "fat_se": 8478,
+    "floor_display": 21950,
+    "little_league": 21594,
+    "mega_cee": 36120,
+    "mega_ea": 37550,
+    "mega_se": 37926,
+    "super_cee": 19200,
+    "super_ea": 21443,
+    "super_se": 21579,
+    "tin": 38840,
+    "value_cee": 64320,
+    "value_ea": 71160,
+    "value_se": 69968,
+    "japan": 48048,
+    "club_super_4": 21504,
+    "celebration": 45308
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Orange Foil",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 6870,
+    "jumbo": 2096,
+    "hanger_ea": 9862,
+    "hanger_se": 10048,
+    "club_super_1": 23067,
+    "club_super_2": 17229,
+    "club_super_3": 17757,
+    "fanatics": 50560,
+    "fat_cee": 13284,
+    "fat_ea": 16337,
+    "fat_se": 16501,
+    "floor_display": 43899,
+    "little_league": 42532,
+    "mega_cee": 36120,
+    "mega_ea": 42056,
+    "mega_se": 42140,
+    "super_ea": 42886,
+    "super_se": 42557,
+    "tin": 82535,
+    "value_ea": 130460,
+    "value_se": 135054,
+    "japan": 75075,
+    "club_super_4": 41354,
+    "celebration": 55764
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Black Foil",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 16600,
+    "jumbo": 5021,
+    "hanger_ea": 23420,
+    "hanger_se": 23561,
+    "club_super_1": 51900,
+    "club_super_2": 40200,
+    "club_super_3": 42249,
+    "fanatics": 126400,
+    "fat_ea": 37574,
+    "fat_se": 38502,
+    "floor_display": 96576,
+    "little_league": 100254,
+    "mega_cee": 72240,
+    "mega_ea": 95582,
+    "mega_se": 97874,
+    "super_ea": 100067,
+    "super_se": 95753,
+    "tin": 165069,
+    "value_ea": 313104,
+    "value_se": 322627,
+    "japan": 171600,
+    "club_super_4": 107520,
+    "celebration": 100684
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Red Foil",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 37550,
+    "jumbo": 9093,
+    "hanger_ea": 46840,
+    "hanger_se": 48805,
+    "club_super_1": 103800,
+    "club_super_2": 80400,
+    "club_super_3": 81680,
+    "fanatics": 252800,
+    "fat_ea": 75147,
+    "fat_se": 77004,
+    "floor_display": 241440,
+    "little_league": 200508,
+    "mega_ea": 210280,
+    "mega_se": 202272,
+    "super_ea": 225150,
+    "super_se": 191505,
+    "tin": 330138,
+    "value_ea": 521840,
+    "value_se": 645254,
+    "japan": 240240,
+    "club_super_4": 179200,
+    "celebration": 201367
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Foilfractor",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 241725,
+    "jumbo": 36085,
+    "hanger_ea": 374720,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 462024,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1011360,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 906150
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 1246,
+    "jumbo": 492,
+    "hanger_ea": 3537,
+    "hanger_se": 3524,
+    "club_super_1": 8338,
+    "club_super_2": 6153,
+    "club_super_3": 6087,
+    "fanatics": 10846,
+    "fat_cee": 4180,
+    "fat_ea": 3695,
+    "fat_se": 3680,
+    "floor_display": 9495,
+    "little_league": 9463,
+    "mega_cee": 13637,
+    "mega_ea": 13783,
+    "mega_se": 13835,
+    "super_cee": 9061,
+    "super_ea": 9445,
+    "super_se": 9451,
+    "tin": 18330,
+    "value_cee": 30354,
+    "value_ea": 30155,
+    "value_se": 30451,
+    "japan": 11008,
+    "club_super_4": 9397,
+    "celebration": 15766
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Green Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 3542,
+    "jumbo": 718,
+    "hanger_ea": 10724,
+    "hanger_se": 10606,
+    "club_super_1": 10277,
+    "club_super_2": 14726,
+    "club_super_3": 14572,
+    "fanatics": 25723,
+    "fat_cee": 12166,
+    "fat_ea": 14961,
+    "fat_se": 14846,
+    "floor_display": 22111,
+    "little_league": 31350,
+    "mega_cee": 33078,
+    "mega_ea": 41863,
+    "mega_se": 41471,
+    "super_cee": 17583,
+    "super_ea": 34365,
+    "super_se": 35075,
+    "tin": 40311,
+    "value_cee": 58903,
+    "value_ea": 102404,
+    "value_se": 106363,
+    "japan": 25001,
+    "club_super_4": 21406,
+    "celebration": 72159
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards 75th Anniversary",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "75th Anniversary",
+   "odds": {
+    "hobby": 3861,
+    "jumbo": 858,
+    "hanger_ea": 8140,
+    "hanger_se": 8096,
+    "club_super_1": 13529,
+    "club_super_2": 12226,
+    "club_super_3": 12151,
+    "fanatics": 27135,
+    "fat_cee": 12120,
+    "fat_ea": 12243,
+    "fat_se": 12219,
+    "floor_display": 23187,
+    "little_league": 22466,
+    "mega_cee": 32954,
+    "mega_ea": 31975,
+    "mega_se": 31818,
+    "super_cee": 17517,
+    "super_ea": 22824,
+    "super_se": 22545,
+    "tin": 40160,
+    "value_cee": 58682,
+    "value_ea": 71415,
+    "value_se": 72579,
+    "japan": 29620,
+    "club_super_4": 22295,
+    "celebration": 51671
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Gold Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 6490,
+    "jumbo": 1372,
+    "hanger_ea": 10042,
+    "hanger_se": 10041,
+    "club_super_1": 27022,
+    "club_super_2": 12210,
+    "club_super_3": 12134,
+    "fanatics": 41879,
+    "fat_cee": 12104,
+    "fat_ea": 13694,
+    "fat_se": 13580,
+    "floor_display": 33844,
+    "little_league": 35523,
+    "mega_cee": 65820,
+    "mega_ea": 53220,
+    "mega_se": 52159,
+    "super_ea": 48268,
+    "super_se": 49853,
+    "tin": 66844,
+    "value_cee": 58604,
+    "value_ea": 109722,
+    "value_se": 110233,
+    "japan": 40535,
+    "club_super_4": 34988,
+    "celebration": 71793
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Orange Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 10654,
+    "jumbo": 2281,
+    "hanger_ea": 38078,
+    "hanger_se": 36758,
+    "club_super_1": 42191,
+    "club_super_2": 73529,
+    "club_super_3": 65912,
+    "fanatics": 77066,
+    "fat_ea": 42953,
+    "fat_se": 44478,
+    "floor_display": 73602,
+    "little_league": 98739,
+    "mega_ea": 160258,
+    "mega_se": 154155,
+    "super_ea": 117662,
+    "super_se": 127374,
+    "tin": 120770,
+    "value_ea": 204533,
+    "value_se": 221291,
+    "japan": 78468,
+    "club_super_4": 70237,
+    "celebration": 276237
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Black Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 29713,
+    "jumbo": 6067,
+    "hanger_ea": 85645,
+    "hanger_se": 89237,
+    "club_super_1": 94897,
+    "club_super_2": 110256,
+    "club_super_3": 140013,
+    "fanatics": 231116,
+    "fat_ea": 114501,
+    "fat_se": 105599,
+    "floor_display": 147154,
+    "little_league": 183308,
+    "mega_ea": 320405,
+    "mega_se": 308203,
+    "super_ea": 164670,
+    "super_se": 175078,
+    "tin": 301820,
+    "value_ea": 477078,
+    "value_se": 589905,
+    "japan": 219633,
+    "club_super_4": 163829,
+    "celebration": 473384
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Red Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 58993,
+    "jumbo": 12009,
+    "hanger_ea": 171468,
+    "hanger_se": 156328,
+    "club_super_1": 189992,
+    "club_super_2": 220742,
+    "club_super_3": 280320,
+    "fanatics": 462715,
+    "fat_ea": 343862,
+    "fat_se": 281890,
+    "floor_display": 441922,
+    "little_league": 321125,
+    "mega_ea": 962219,
+    "mega_se": 694182,
+    "super_ea": 412105,
+    "super_se": 350523,
+    "tin": 604271,
+    "value_ea": 1432731,
+    "value_se": 1062940,
+    "japan": 366438,
+    "club_super_4": 492000,
+    "celebration": 663432
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Foilfractor",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 442306,
+    "jumbo": 62143,
+    "hanger_ea": 342829,
+    "hanger_se": 312557,
+    "club_super_3": 1120928,
+    "fat_ea": 343755,
+    "fat_se": 845406,
+    "little_league": 1284099,
+    "mega_ea": 961920,
+    "mega_se": 1387931,
+    "super_ea": 823954,
+    "super_se": 1401654,
+    "value_se": 5313044,
+    "japan": 1098971,
+    "celebration": 1658062
+   }
+  },
+  {
+   "label": "Major League Material Cards",
+   "set": "Major League Material Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 91,
+    "jumbo": 29,
+    "hanger_ea": 46,
+    "hanger_se": 46,
+    "club_super_1": 104,
+    "club_super_2": 367,
+    "club_super_3": 366,
+    "fanatics": 202,
+    "fat_cee": 85,
+    "fat_ea": 85,
+    "fat_se": 85,
+    "floor_display": 56,
+    "little_league": 264,
+    "mega_cee": 218,
+    "mega_ea": 218,
+    "mega_se": 218,
+    "super_cee": 221,
+    "super_ea": 221,
+    "super_se": 221,
+    "tin": 224,
+    "value_cee": 847,
+    "value_ea": 849,
+    "value_se": 849,
+    "japan": 172,
+    "club_super_4": 56,
+    "celebration": 251
+   }
+  },
+  {
+   "label": "Major League Material Cards Blue",
+   "set": "Major League Material Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1743,
+    "jumbo": 225,
+    "hanger_ea": 1482,
+    "hanger_se": 1483,
+    "club_super_1": 3349,
+    "club_super_2": 2622,
+    "club_super_3": 2618,
+    "fanatics": 7328,
+    "fat_cee": 2657,
+    "fat_ea": 2440,
+    "fat_se": 2432,
+    "floor_display": 6272,
+    "little_league": 6266,
+    "mega_cee": 6568,
+    "mega_ea": 6655,
+    "mega_se": 6640,
+    "super_cee": 6400,
+    "super_ea": 6255,
+    "super_se": 6279,
+    "tin": 11584,
+    "value_cee": 21440,
+    "value_ea": 20071,
+    "value_se": 20095,
+    "japan": 7325,
+    "club_super_4": 6252,
+    "celebration": 6261
+   }
+  },
+  {
+   "label": "Major League Material Cards Green",
+   "set": "Major League Material Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2642,
+    "jumbo": 337,
+    "hanger_ea": 2218,
+    "hanger_se": 2219,
+    "club_super_1": 5064,
+    "club_super_2": 3955,
+    "club_super_3": 3927,
+    "fanatics": 10992,
+    "fat_cee": 3321,
+    "fat_ea": 3648,
+    "fat_se": 3638,
+    "floor_display": 9287,
+    "little_league": 9420,
+    "mega_cee": 9030,
+    "mega_ea": 9559,
+    "mega_se": 9542,
+    "super_cee": 9600,
+    "super_ea": 9382,
+    "super_se": 9400,
+    "tin": 17376,
+    "value_cee": 32160,
+    "value_ea": 30107,
+    "value_se": 30247,
+    "japan": 10920,
+    "club_super_4": 9432,
+    "celebration": 9366
+   }
+  },
+  {
+   "label": "Major League Material Cards Gold",
+   "set": "Major League Material Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5199,
+    "jumbo": 666,
+    "hanger_ea": 4409,
+    "hanger_se": 4409,
+    "club_super_1": 10127,
+    "club_super_2": 7781,
+    "club_super_3": 7755,
+    "fanatics": 21983,
+    "fat_cee": 6642,
+    "fat_ea": 7226,
+    "fat_se": 7220,
+    "floor_display": 18573,
+    "little_league": 18714,
+    "mega_cee": 18060,
+    "mega_ea": 20220,
+    "mega_se": 20228,
+    "super_cee": 19200,
+    "super_ea": 18380,
+    "super_se": 18459,
+    "tin": 34752,
+    "value_cee": 64320,
+    "value_ea": 60213,
+    "value_se": 59869,
+    "japan": 21840,
+    "club_super_4": 18538,
+    "celebration": 18588
+   }
+  },
+  {
+   "label": "Major League Material Cards Orange",
+   "set": "Major League Material Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 10152,
+    "jumbo": 1302,
+    "hanger_ea": 8517,
+    "hanger_se": 8649,
+    "club_super_1": 19772,
+    "club_super_2": 15075,
+    "club_super_3": 15315,
+    "fanatics": 42134,
+    "fat_cee": 13284,
+    "fat_ea": 13916,
+    "fat_se": 14001,
+    "floor_display": 37145,
+    "little_league": 35989,
+    "mega_cee": 36120,
+    "mega_ea": 38941,
+    "mega_se": 38407,
+    "super_cee": 19200,
+    "super_ea": 36024,
+    "super_se": 35629,
+    "tin": 73364,
+    "value_cee": 64320,
+    "value_ea": 120425,
+    "value_se": 116146,
+    "japan": 42900,
+    "club_super_4": 35840,
+    "celebration": 36246
+   }
+  },
+  {
+   "label": "Major League Material Cards Black",
+   "set": "Major League Material Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 27047,
+    "jumbo": 3447,
+    "hanger_ea": 23420,
+    "hanger_se": 22776,
+    "club_super_1": 51900,
+    "club_super_2": 40200,
+    "club_super_3": 40840,
+    "fanatics": 126400,
+    "fat_ea": 37574,
+    "fat_se": 36962,
+    "floor_display": 96576,
+    "little_league": 93570,
+    "mega_cee": 72240,
+    "mega_ea": 105140,
+    "mega_se": 108360,
+    "super_ea": 100067,
+    "super_se": 95753,
+    "tin": 165069,
+    "value_ea": 313104,
+    "value_se": 305647,
+    "japan": 109200,
+    "club_super_4": 89600,
+    "celebration": 95385
+   }
+  },
+  {
+   "label": "Major League Material Cards Red",
+   "set": "Major League Material Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 52981,
+    "jumbo": 6833,
+    "hanger_ea": 46840,
+    "hanger_se": 45551,
+    "club_super_1": 103800,
+    "club_super_2": 80400,
+    "club_super_3": 81680,
+    "fanatics": 252800,
+    "fat_ea": 75147,
+    "fat_se": 71081,
+    "floor_display": 241440,
+    "little_league": 200508,
+    "mega_ea": 175234,
+    "mega_se": 189630,
+    "super_ea": 180120,
+    "super_se": 191505,
+    "tin": 330138,
+    "value_ea": 521840,
+    "value_se": 645254,
+    "japan": 240240,
+    "club_super_4": 179200,
+    "celebration": 190769
+   }
+  },
+  {
+   "label": "Major League Material Cards Platinum",
+   "set": "Major League Material Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 96690,
+    "jumbo": 28868
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic",
+   "odds": {
+    "hobby": 376,
+    "jumbo": 113
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Blue",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Blue",
+   "odds": {
+    "hobby": 935,
+    "jumbo": 420
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Green",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Green",
+   "odds": {
+    "hobby": 1296,
+    "jumbo": 739
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Gold",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Gold",
+   "odds": {
+    "hobby": 2813,
+    "jumbo": 1253
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Orange",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Orange",
+   "odds": {
+    "hobby": 5433,
+    "jumbo": 2505
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Black",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Black",
+   "odds": {
+    "hobby": 13863,
+    "jumbo": 5983
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Red",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Red",
+   "odds": {
+    "hobby": 33632,
+    "jumbo": 9623
+   }
+  },
+  {
+   "label": "City Connect Swatch Collection Relic Platinum",
+   "set": "City Connect Swatch Collection",
+   "parallel": "Relic Platinum",
+   "odds": {
+    "hobby": 168157,
+    "jumbo": 46188
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 77,
+    "jumbo": 19,
+    "hanger_ea": 58,
+    "hanger_se": 58,
+    "club_super_1": 138,
+    "club_super_2": 358,
+    "club_super_3": 358,
+    "fanatics": 562,
+    "fat_cee": 132,
+    "fat_ea": 132,
+    "fat_se": 132,
+    "floor_display": 371,
+    "little_league": 649,
+    "mega_cee": 303,
+    "mega_ea": 303,
+    "mega_se": 303,
+    "super_cee": 370,
+    "super_ea": 371,
+    "super_se": 371,
+    "tin": 423,
+    "value_cee": 657,
+    "value_ea": 657,
+    "value_se": 657,
+    "japan": 433,
+    "club_super_4": 371,
+    "celebration": 372
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Blue",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1626,
+    "jumbo": 208,
+    "hanger_ea": 1373,
+    "hanger_se": 1373,
+    "club_super_1": 3099,
+    "club_super_2": 2412,
+    "club_super_3": 2417,
+    "fanatics": 6742,
+    "fat_cee": 2214,
+    "fat_ea": 2250,
+    "fat_se": 2249,
+    "floor_display": 5749,
+    "little_league": 5800,
+    "mega_cee": 6020,
+    "mega_ea": 6222,
+    "mega_se": 6231,
+    "super_cee": 6400,
+    "super_ea": 5774,
+    "super_se": 5782,
+    "tin": 10650,
+    "value_cee": 21440,
+    "value_ea": 18638,
+    "value_se": 18554,
+    "japan": 6749,
+    "club_super_4": 5781,
+    "celebration": 5781
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Green",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2459,
+    "jumbo": 311,
+    "hanger_ea": 2059,
+    "hanger_se": 2052,
+    "club_super_1": 4614,
+    "club_super_2": 3600,
+    "club_super_3": 3615,
+    "fanatics": 10112,
+    "fat_cee": 3321,
+    "fat_ea": 3385,
+    "fat_se": 3373,
+    "floor_display": 8623,
+    "little_league": 8664,
+    "mega_cee": 9030,
+    "mega_ea": 9064,
+    "mega_se": 9030,
+    "super_cee": 9600,
+    "super_ea": 8660,
+    "super_se": 8656,
+    "tin": 16105,
+    "value_cee": 32160,
+    "value_ea": 27956,
+    "value_se": 27787,
+    "japan": 10095,
+    "club_super_4": 8671,
+    "celebration": 8672
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Gold",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4805,
+    "jumbo": 616,
+    "hanger_ea": 4074,
+    "hanger_se": 4068,
+    "club_super_1": 9227,
+    "club_super_2": 7095,
+    "club_super_3": 7165,
+    "fanatics": 20224,
+    "fat_cee": 6642,
+    "fat_ea": 6710,
+    "fat_se": 6696,
+    "floor_display": 17246,
+    "little_league": 17117,
+    "mega_cee": 18060,
+    "mega_ea": 18775,
+    "mega_se": 18729,
+    "super_cee": 19200,
+    "super_ea": 16993,
+    "super_se": 17214,
+    "tin": 31442,
+    "value_cee": 64320,
+    "value_ea": 55912,
+    "value_se": 54786,
+    "japan": 20020,
+    "club_super_4": 16800,
+    "celebration": 17179
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Orange",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9598,
+    "jumbo": 1232,
+    "hanger_ea": 8147,
+    "hanger_se": 8135,
+    "club_super_1": 18873,
+    "club_super_2": 14189,
+    "club_super_3": 14415,
+    "fanatics": 38893,
+    "fat_cee": 13284,
+    "fat_ea": 13419,
+    "fat_se": 13392,
+    "floor_display": 34492,
+    "little_league": 34233,
+    "mega_cee": 36120,
+    "mega_ea": 37550,
+    "mega_se": 37926,
+    "super_cee": 19200,
+    "super_ea": 34639,
+    "super_se": 34046,
+    "tin": 66028,
+    "value_cee": 64320,
+    "value_ea": 111823,
+    "value_se": 111679,
+    "japan": 40040,
+    "club_super_4": 33600,
+    "celebration": 34195
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Black",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 30941,
+    "jumbo": 3955,
+    "hanger_ea": 24982,
+    "hanger_se": 26280,
+    "club_super_1": 59315,
+    "club_super_2": 48240,
+    "club_super_3": 45378,
+    "fanatics": 126400,
+    "fat_ea": 41748,
+    "fat_se": 42003,
+    "floor_display": 120720,
+    "little_league": 107966,
+    "mega_cee": 72240,
+    "mega_ea": 116823,
+    "mega_se": 116696,
+    "super_ea": 112575,
+    "super_se": 109432,
+    "tin": 220092,
+    "value_ea": 391380,
+    "value_se": 362955,
+    "japan": 133467,
+    "club_super_4": 107520,
+    "celebration": 109837
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Red",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 61391,
+    "jumbo": 7909,
+    "hanger_ea": 53532,
+    "hanger_se": 52559,
+    "club_super_1": 138400,
+    "club_super_2": 80400,
+    "club_super_3": 94247,
+    "fanatics": 252800,
+    "fat_ea": 93933,
+    "fat_se": 84005,
+    "floor_display": 241440,
+    "little_league": 233925,
+    "mega_ea": 210280,
+    "mega_se": 233391,
+    "super_ea": 225150,
+    "super_se": 218863,
+    "tin": 330138,
+    "value_ea": 782760,
+    "value_se": 645254,
+    "japan": 240240,
+    "club_super_4": 179200,
+    "celebration": 226538
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relics Platinum",
+   "set": "1991 Topps Baseball Relics",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 117200,
+    "jumbo": 32992
+   }
+  },
+  {
+   "label": "Real One Relics",
+   "set": "Real One Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 1030,
+    "jumbo": 152,
+    "hanger_ea": 949,
+    "hanger_se": 950,
+    "club_super_1": 2153,
+    "club_super_2": 1671,
+    "club_super_3": 1671,
+    "fanatics": 4658,
+    "fat_cee": 1576,
+    "fat_ea": 1557,
+    "fat_se": 1558,
+    "floor_display": 3984,
+    "little_league": 4011,
+    "mega_cee": 4032,
+    "mega_ea": 4006,
+    "mega_se": 4004,
+    "super_cee": 3644,
+    "super_ea": 3993,
+    "super_se": 3994,
+    "tin": 7458,
+    "value_cee": 12205,
+    "value_ea": 12804,
+    "value_se": 12843,
+    "japan": 4671,
+    "club_super_4": 3985,
+    "celebration": 3994
+   }
+  },
+  {
+   "label": "Real One Relics Gold",
+   "set": "Real One Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4199,
+    "jumbo": 854,
+    "hanger_ea": 4741,
+    "hanger_se": 4732,
+    "club_super_1": 10942,
+    "club_super_2": 8476,
+    "club_super_3": 8363,
+    "fanatics": 22842,
+    "fat_cee": 6302,
+    "fat_ea": 7750,
+    "fat_se": 7828,
+    "floor_display": 19919,
+    "little_league": 20176,
+    "mega_cee": 22846,
+    "mega_ea": 19950,
+    "mega_se": 19990,
+    "super_cee": 18216,
+    "super_ea": 19871,
+    "super_se": 19911,
+    "tin": 36848,
+    "value_cee": 61022,
+    "value_ea": 64576,
+    "value_se": 64064,
+    "japan": 23742,
+    "club_super_4": 19617,
+    "celebration": 19319
+   }
+  },
+  {
+   "label": "Real One Relics Orange",
+   "set": "Real One Relics",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 10903,
+    "jumbo": 1401,
+    "hanger_ea": 9368,
+    "hanger_se": 9273,
+    "club_super_1": 20760,
+    "club_super_2": 16368,
+    "club_super_3": 16166,
+    "fanatics": 48032,
+    "fat_cee": 12620,
+    "fat_ea": 15520,
+    "fat_se": 15136,
+    "floor_display": 38228,
+    "little_league": 39217,
+    "mega_cee": 34314,
+    "mega_ea": 39954,
+    "mega_se": 38952,
+    "super_ea": 38890,
+    "super_se": 39337,
+    "tin": 69696,
+    "value_ea": 123937,
+    "value_se": 125385,
+    "japan": 45646,
+    "club_super_4": 39287,
+    "celebration": 42511
+   }
+  },
+  {
+   "label": "Real One Relics Black",
+   "set": "Real One Relics",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 29909,
+    "jumbo": 3845,
+    "hanger_ea": 25666,
+    "hanger_se": 25200,
+    "club_super_1": 56877,
+    "club_super_2": 46258,
+    "club_super_3": 45187,
+    "fanatics": 121206,
+    "fat_ea": 40033,
+    "fat_se": 40277,
+    "floor_display": 92608,
+    "little_league": 112156,
+    "mega_cee": 69272,
+    "mega_ea": 112022,
+    "mega_se": 107756,
+    "super_ea": 107949,
+    "super_se": 104935,
+    "tin": 158286,
+    "value_ea": 375296,
+    "value_se": 348040,
+    "japan": 115184,
+    "club_super_4": 103102,
+    "celebration": 124131
+   }
+  },
+  {
+   "label": "Real One Relics Red",
+   "set": "Real One Relics",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 69499,
+    "jumbo": 8869,
+    "hanger_ea": 59480,
+    "hanger_se": 59158,
+    "club_super_1": 131810,
+    "club_super_2": 114858,
+    "club_super_3": 106078,
+    "fanatics": 240762,
+    "fat_ea": 89460,
+    "fat_se": 97783,
+    "floor_display": 229943,
+    "little_league": 222786,
+    "mega_ea": 250334,
+    "mega_se": 240800,
+    "super_ea": 214429,
+    "super_se": 243181,
+    "tin": 314418,
+    "value_ea": 745486,
+    "value_se": 790107,
+    "japan": 286000,
+    "club_super_4": 256000,
+    "celebration": 313819
+   }
+  },
+  {
+   "label": "Real One Relics Foilfractor",
+   "set": "Real One Relics",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 308488,
+    "jumbo": 39472,
+    "hanger_ea": 358661,
+    "hanger_se": 326991,
+    "club_super_1": 397406,
+    "club_super_3": 586346,
+    "fat_ea": 359630,
+    "fat_se": 442223,
+    "little_league": 1343398,
+    "mega_ea": 1006340,
+    "mega_se": 968016,
+    "super_ea": 862003,
+    "super_se": 1466382,
+    "value_se": 5558397,
+    "japan": 1149720,
+    "club_super_4": 514560,
+    "celebration": 867315
+   }
+  },
+  {
+   "label": "In The Name Relics",
+   "set": "In The Name Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 20573,
+    "jumbo": 6999
+   }
+  },
+  {
+   "label": "Oversized Base Card",
+   "set": "Oversized 2026 Topps Baseball",
+   "parallel": "",
+   "odds": {
+    "super_cee": 10,
+    "super_ea": 10,
+    "super_se": 10
+   }
+  },
+  {
+   "label": "Companion Card",
+   "set": "Companion Card",
+   "parallel": "",
+   "odds": {
+    "super_cee": 10,
+    "super_ea": 10,
+    "super_se": 10
+   }
+  },
+  {
+   "label": "Through The Years Golden Mirror Cards",
+   "set": "Through The Years Golden Mirror Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 276258,
+    "jumbo": 72169,
+    "hanger_ea": 74944,
+    "hanger_se": 75919,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 408400,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "floor_display": 282720,
+    "little_league": 350888,
+    "mega_ea": 525700,
+    "mega_se": 505680,
+    "super_ea": 300200,
+    "super_se": 383010,
+    "tin": 660276,
+    "value_ea": 391380,
+    "value_se": 387152,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 329510
+   }
+  },
+  {
+   "label": "Iconic Topps Buybacks Redemption Card",
+   "set": "Iconic Topps Buyback Cards",
+   "parallel": "Card",
+   "odds": {
+    "hobby": 386760,
+    "jumbo": 128300
+   }
+  },
+  {
+   "label": "Topps Autograph Card Jerry Seinfeld",
+   "set": "Topps Autograph Card Jerry Seinfeld",
+   "parallel": "",
+   "odds": {
+    "hobby": 552515,
+    "jumbo": 144338,
+    "hanger_se": 683264,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_se": 5807280,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "Topps Autograph Card Jerry Seinfeld Black Foil",
+   "set": "Topps Autograph Card Jerry Seinfeld",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 966900,
+    "jumbo": 288675
+   }
+  },
+  {
+   "label": "Topps Autograph Card Jerry Seinfeld Red Foil",
+   "set": "Topps Autograph Card Jerry Seinfeld",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 1933800,
+    "jumbo": 577350
+   }
+  },
+  {
+   "label": "Topps Autograph Card Jerry Seinfeld Foilfractor",
+   "set": "Topps Autograph Card Jerry Seinfeld",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 3867600
+   }
+  },
+  {
+   "label": "Fanatics Authentic Redemptions",
+   "set": "Fanatics Authentic Redemption Cards",
+   "parallel": "",
+   "odds": {
+    "fanatics": 2607
+   }
+  },
+  {
+   "label": "Cover Athletes Autographs Cards",
+   "set": "Cover Athletes Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 69065,
+    "jumbo": 16496,
+    "hanger_ea": 93680,
+    "hanger_se": 85408,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 153150,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 231012,
+    "floor_display": 482880,
+    "little_league": 350888,
+    "mega_ea": 350467,
+    "mega_se": 379260,
+    "super_ea": 450300,
+    "super_se": 383010,
+    "tin": 660276,
+    "value_ea": 1565520,
+    "value_se": 1161456,
+    "japan": 400400,
+    "club_super_4": 268800,
+    "celebration": 724920
+   }
+  },
+  {
+   "label": "Major League Material Dual Autograph Cards",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 148754,
+    "jumbo": 19245,
+    "hanger_ea": 124907,
+    "hanger_se": 136653,
+    "club_super_1": 415200,
+    "club_super_2": 241200,
+    "club_super_3": 204200,
+    "fanatics": 505600,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "floor_display": 482880,
+    "little_league": 467850,
+    "mega_ea": 525700,
+    "mega_se": 505680,
+    "super_ea": 450300,
+    "super_se": 510680,
+    "tin": 660276,
+    "value_ea": 1565520,
+    "value_se": 1935760,
+    "japan": 600600,
+    "club_super_4": 537600,
+    "celebration": 517800
+   }
+  },
+  {
+   "label": "Major League Material Dual Autograph Cards Orange",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 276258,
+    "jumbo": 38490,
+    "hanger_ea": 374720,
+    "hanger_se": 227755,
+    "club_super_1": 415200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 462024,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1011360,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1208200
+   }
+  },
+  {
+   "label": "Major League Material Dual Autograph Cards Black",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 644600,
+    "jumbo": 82479,
+    "hanger_ea": 374720,
+    "hanger_se": 683264,
+    "club_super_3": 612600,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_se": 5807280,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "Major League Material Dual Autograph Cards Red",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 773520,
+    "jumbo": 128300,
+    "hanger_se": 683264,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_se": 5807280,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "Major League Material Dual Autograph Cards Platinum",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 1289200,
+    "jumbo": 577350
+   }
+  },
+  {
+   "label": "75 Gifts For 75 Years Redemption Card",
+   "set": "75 Gifts For 75 Years Redemption Card",
+   "parallel": "",
+   "odds": {
+    "hobby": 1933800,
+    "jumbo": 384900,
+    "hanger_ea": 374720,
+    "hanger_se": 683264,
+    "club_super_1": 1812300,
+    "club_super_2": 1812300,
+    "club_super_3": 1225200,
+    "fat_cee": 924048,
+    "fat_ea": 924048,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_ea": 1565520,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1812300
+   }
+  },
+  {
+   "label": "Base Card 1952 Variation",
+   "set": "Base Card Rookie 1952 Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 13813,
+    "jumbo": 3500,
+    "hanger_ea": 3904,
+    "hanger_se": 3883,
+    "club_super_1": 9027,
+    "club_super_2": 16080,
+    "club_super_3": 16557,
+    "fanatics": 18726,
+    "fat_cee": 13284,
+    "fat_ea": 14452,
+    "fat_se": 14668,
+    "floor_display": 16652,
+    "little_league": 19494,
+    "mega_cee": 24080,
+    "mega_ea": 24452,
+    "mega_se": 24668,
+    "super_cee": 19200,
+    "super_ea": 16375,
+    "super_se": 16299,
+    "tin": 26412,
+    "value_cee": 21440,
+    "value_ea": 19092,
+    "value_se": 19103,
+    "japan": 19067,
+    "club_super_4": 16291,
+    "celebration": 16401
+   }
+  },
+  {
+   "label": "Base Card 1952 Autograph Variation",
+   "set": "Base Card 1952 Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 77352,
+    "jumbo": 20995,
+    "hanger_ea": 187360,
+    "hanger_se": 136653,
+    "club_super_1": 207600,
+    "club_super_2": 241200,
+    "club_super_3": 175029,
+    "fanatics": 505600,
+    "fat_ea": 187866,
+    "fat_se": 184810,
+    "floor_display": 482880,
+    "little_league": 467850,
+    "mega_ea": 525700,
+    "mega_se": 606816,
+    "super_ea": 450300,
+    "super_se": 510680,
+    "tin": 660276,
+    "value_ea": 1565520,
+    "value_se": 1451820,
+    "japan": 600600,
+    "club_super_4": 537600,
+    "celebration": 453075
+   }
+  },
+  {
+   "label": "Base Card 1952 Autograph Variation Red",
+   "set": "Base Card 1952 Autograph Variation",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 143245,
+    "jumbo": 46188,
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_1": 415200,
+    "club_super_2": 241200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 308016,
+    "little_league": 701775,
+    "mega_ea": 1051400,
+    "mega_se": 1517040,
+    "super_ea": 900600,
+    "super_se": 766020,
+    "value_ea": 1565520,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 906150
+   }
+  },
+  {
+   "label": "Base Card 1952 Autograph Variation Black",
+   "set": "Base Card 1952 Autograph Variation",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 773520,
+    "jumbo": 128300,
+    "hanger_se": 683264,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "mega_se": 3034080,
+    "super_se": 1532040,
+    "value_se": 5807280,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "75 Years Of Topps BB Autographs",
+   "set": "75 Years Of Topps Baseball Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 386760,
+    "jumbo": 48113,
+    "hanger_ea": 374720,
+    "hanger_se": 341632,
+    "club_super_1": 415200,
+    "club_super_3": 408400,
+    "fat_ea": 375732,
+    "fat_se": 924048,
+    "little_league": 1403550,
+    "mega_ea": 1051400,
+    "mega_se": 1517040,
+    "super_ea": 900600,
+    "super_se": 1532040,
+    "value_se": 2903640,
+    "japan": 1201200,
+    "club_super_4": 537600,
+    "celebration": 1208200
+   }
+  },
+  {
+   "label": "75 Years Of Topps BB Autographs Foilfractor",
+   "set": "75 Years Of Topps Baseball Autographs",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1933800,
+    "jumbo": 230940,
+    "hanger_se": 683264,
+    "club_super_3": 1225200,
+    "fat_se": 924048,
+    "mega_se": 3034080,
+    "celebration": 3624600
+   }
+  },
+  {
+   "label": "Base Cards Cherry Blossom",
+   "set": "Base Cards",
+   "parallel": "Cherry Blossom",
+   "odds": {
+    "japan": 36
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish",
+   "odds": {
+    "japan": 4
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Gold",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Gold",
+   "odds": {
+    "japan": 249
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Orange",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Orange",
+   "odds": {
+    "japan": 498
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Black",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Black",
+   "odds": {
+    "japan": 1244
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Red",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Red",
+   "odds": {
+    "japan": 2482
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S",
+   "odds": {
+    "tin": 1
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Polka Dots Green/pink",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Polka Dots Green/pink",
+   "odds": {
+    "tin": 2
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Polka Dots Purple/blue",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Polka Dots Purple/blue",
+   "odds": {
+    "tin": 10
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Chicks",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Chicks",
+   "odds": {
+    "tin": 10
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Eggs",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Eggs",
+   "odds": {
+    "tin": 21
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Rabbits",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Rabbits",
+   "odds": {
+    "tin": 56
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Flowers",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Flowers",
+   "odds": {
+    "tin": 147
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Umbrellas",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Umbrellas",
+   "odds": {
+    "tin": 731
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Watering Cans",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Watering Cans",
+   "odds": {
+    "tin": 1458
+   }
+  },
+  {
+   "label": "Base Cards Holiday Variations Birds",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "S Birds",
+   "odds": {
+    "tin": 7177
+   }
+  },
+  {
+   "label": "Dugout Peeks",
+   "set": "Dugout Peeks",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 534
+   }
+  },
+  {
+   "label": "Dugout Peeks Gold",
+   "set": "Dugout Peeks",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 2502
+   }
+  },
+  {
+   "label": "Dugout Peeks Orange",
+   "set": "Dugout Peeks",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 4993
+   }
+  },
+  {
+   "label": "Dugout Peeks Black",
+   "set": "Dugout Peeks",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 12456
+   }
+  },
+  {
+   "label": "Dugout Peeks Red",
+   "set": "Dugout Peeks",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 24658
+   }
+  },
+  {
+   "label": "Dugout Peeks Foilfractor",
+   "set": "Dugout Peeks",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 120820
+   }
+  },
+  {
+   "label": "Walk This Way",
+   "set": "Walk This Way",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 320
+   }
+  },
+  {
+   "label": "Walk This Way Gold",
+   "set": "Walk This Way",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 1502
+   }
+  },
+  {
+   "label": "Walk This Way Orange",
+   "set": "Walk This Way",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 3001
+   }
+  },
+  {
+   "label": "Walk This Way Black",
+   "set": "Walk This Way",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 7489
+   }
+  },
+  {
+   "label": "Walk This Way Red",
+   "set": "Walk This Way",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 14917
+   }
+  },
+  {
+   "label": "Walk This Way Foilfractor",
+   "set": "Walk This Way",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 73972
+   }
+  },
+  {
+   "label": "Hidden Mascots",
+   "set": "Hidden Mascots",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 800
+   }
+  },
+  {
+   "label": "Hidden Mascots Gold",
+   "set": "Hidden Mascots",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 3753
+   }
+  },
+  {
+   "label": "Hidden Mascots Orange",
+   "set": "Hidden Mascots",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 7489
+   }
+  },
+  {
+   "label": "Hidden Mascots Black",
+   "set": "Hidden Mascots",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 18684
+   }
+  },
+  {
+   "label": "Hidden Mascots Red",
+   "set": "Hidden Mascots",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 36986
+   }
+  },
+  {
+   "label": "Hidden Mascots Foilfractor",
+   "set": "Hidden Mascots",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 181230
+   }
+  },
+  {
+   "label": "Mascots",
+   "set": "Mascots",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 2
+   }
+  },
+  {
+   "label": "Mascots Green",
+   "set": "Mascots",
+   "parallel": "Green",
+   "odds": {
+    "club_super_4": 1264
+   }
+  },
+  {
+   "label": "Mascots Gold",
+   "set": "Mascots",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 2502
+   }
+  },
+  {
+   "label": "Mascots Orange",
+   "set": "Mascots",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 4993
+   }
+  },
+  {
+   "label": "Mascots Black",
+   "set": "Mascots",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 12456
+   }
+  },
+  {
+   "label": "Mascots Red",
+   "set": "Mascots",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 24658
+   }
+  },
+  {
+   "label": "Mascots Foilfractor",
+   "set": "Mascots",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 120820
+   }
+  },
+  {
+   "label": "Mascots Autograph",
+   "set": "Mascots Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 2063
+   }
+  },
+  {
+   "label": "Mascots Autograph Gold",
+   "set": "Mascots Autograph Parallel",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 4082
+   }
+  },
+  {
+   "label": "Mascots Autograph Orange",
+   "set": "Mascots Autograph Parallel",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 8164
+   }
+  },
+  {
+   "label": "Mascots Autograph Black",
+   "set": "Mascots Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 20250
+   }
+  },
+  {
+   "label": "Mascots Autograph Red",
+   "set": "Mascots Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 40274
+   }
+  },
+  {
+   "label": "Mascots Autograph Foilfractor",
+   "set": "Mascots Autograph Parallel",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 201367
+   }
+  },
+  {
+   "label": "Gameday Drip",
+   "set": "Gameday Drip",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 3
+   }
+  },
+  {
+   "label": "Gameday Drip Green",
+   "set": "Gameday Drip",
+   "parallel": "Green",
+   "odds": {
+    "club_super_4": 1895
+   }
+  },
+  {
+   "label": "Gameday Drip Gold",
+   "set": "Gameday Drip",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 3753
+   }
+  },
+  {
+   "label": "Gameday Drip Orange",
+   "set": "Gameday Drip",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 7489
+   }
+  },
+  {
+   "label": "Gameday Drip Black",
+   "set": "Gameday Drip",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 18684
+   }
+  },
+  {
+   "label": "Gameday Drip Red",
+   "set": "Gameday Drip",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 36986
+   }
+  },
+  {
+   "label": "Gameday Drip Foilfractor",
+   "set": "Gameday Drip",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 181230
+   }
+  },
+  {
+   "label": "Perennial All Stars",
+   "set": "Perennial All Stars",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 2
+   }
+  },
+  {
+   "label": "Perennial All Stars Green",
+   "set": "Perennial All Stars",
+   "parallel": "Green",
+   "odds": {
+    "club_super_4": 1516
+   }
+  },
+  {
+   "label": "Perennial All Stars Gold",
+   "set": "Perennial All Stars",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 3001
+   }
+  },
+  {
+   "label": "Perennial All Stars Orange",
+   "set": "Perennial All Stars",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 6001
+   }
+  },
+  {
+   "label": "Perennial All Stars Black",
+   "set": "Perennial All Stars",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 14917
+   }
+  },
+  {
+   "label": "Perennial All Stars Red",
+   "set": "Perennial All Stars",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 29710
+   }
+  },
+  {
+   "label": "Perennial All Stars Foilfractor",
+   "set": "Perennial All Stars",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 144984
+   }
+  },
+  {
+   "label": "8 Bit Ballers",
+   "set": "8 Bit Ballers",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 2
+   }
+  },
+  {
+   "label": "8 Bit Ballers Green",
+   "set": "8 Bit Ballers",
+   "parallel": "Green",
+   "odds": {
+    "club_super_4": 1516
+   }
+  },
+  {
+   "label": "8 Bit Ballers Gold",
+   "set": "8 Bit Ballers",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 3001
+   }
+  },
+  {
+   "label": "8 Bit Ballers Orange",
+   "set": "8 Bit Ballers",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 6001
+   }
+  },
+  {
+   "label": "8 Bit Ballers Black",
+   "set": "8 Bit Ballers",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 14917
+   }
+  },
+  {
+   "label": "8 Bit Ballers Red",
+   "set": "8 Bit Ballers",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 29710
+   }
+  },
+  {
+   "label": "8 Bit Ballers Foilfractor",
+   "set": "8 Bit Ballers",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 144984
+   }
+  },
+  {
+   "label": "Mascots Dynasty Autograph Patches",
+   "set": "Mascots Dynasty Autograph Patch",
+   "parallel": "Es",
+   "odds": {
+    "club_super_4": 24327
+   }
+  },
+  {
+   "label": "Mascots Dynasty Autograph Patches Silver",
+   "set": "Mascots Dynasty Autograph Patch",
+   "parallel": "Es Silver",
+   "odds": {
+    "club_super_4": 48328
+   }
+  },
+  {
+   "label": "Mascots Dynasty Autograph Patches Gold",
+   "set": "Mascots Dynasty Autograph Patch",
+   "parallel": "Es Gold",
+   "odds": {
+    "club_super_4": 201367
+   }
+  },
+  {
+   "label": "Mascots Dynasty Dual Autograph Patch",
+   "set": "Mascots Dynasty Dual Autograph Patch",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 213212
+   }
+  },
+  {
+   "label": "Mascots Dynasty MLB Logo Autograph Patch",
+   "set": "Mascots Dynasty MLB Logo Autograph Patch",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 241640
+   }
+  },
+  {
+   "label": "Mascot Relic",
+   "set": "Mascot Relics",
+   "parallel": "",
+   "odds": {
+    "club_super_4": 447
+   }
+  },
+  {
+   "label": "Mascot Relic Green",
+   "set": "Mascot Relics",
+   "parallel": "Green",
+   "odds": {
+    "club_super_4": 2105
+   }
+  },
+  {
+   "label": "Mascot Relic Gold",
+   "set": "Mascot Relics",
+   "parallel": "Gold",
+   "odds": {
+    "club_super_4": 3753
+   }
+  },
+  {
+   "label": "Mascot Relic Orange",
+   "set": "Mascot Relics",
+   "parallel": "Orange",
+   "odds": {
+    "club_super_4": 7136
+   }
+  },
+  {
+   "label": "Mascot Relic Black",
+   "set": "Mascot Relics",
+   "parallel": "Black",
+   "odds": {
+    "club_super_4": 17856
+   }
+  },
+  {
+   "label": "Mascot Relic Red",
+   "set": "Mascot Relics",
+   "parallel": "Red",
+   "odds": {
+    "club_super_4": 35536
+   }
+  },
+  {
+   "label": "Mascot Relic Foilfractor",
+   "set": "Mascot Relics",
+   "parallel": "Foilfractor",
+   "odds": {
+    "club_super_4": 172600
+   }
+  }
+ ]
+}

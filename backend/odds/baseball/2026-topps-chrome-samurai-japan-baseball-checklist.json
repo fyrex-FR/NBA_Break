@@ -1,0 +1,458 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-chrome-samurai-japan-baseball-checklist",
+ "product_label": "2026 Topps Chrome Baseball - Team Samurai Japan Collection",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "one_pack",
+   "label": "Paquet seul",
+   "channel": "special",
+   "group": "one_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 4
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Card Refractor Parallel",
+   "set": "Base",
+   "parallel": "Refractor",
+   "odds": {
+    "one_pack": 37,
+    "hobby": 37
+   }
+  },
+  {
+   "label": "Base Card Pink Refractor Parallel",
+   "set": "Base",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "one_pack": 8,
+    "hobby": 8
+   }
+  },
+  {
+   "label": "Base Card Aqua Refractor Parallel",
+   "set": "Base",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "one_pack": 10,
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Base Card Blue Refractor Parallel",
+   "set": "Base",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "one_pack": 13,
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Base Card Green Refractor Parallel",
+   "set": "Base",
+   "parallel": "Green Refractor",
+   "odds": {
+    "one_pack": 20,
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Base Card Purple Refractor Parallel",
+   "set": "Base",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "one_pack": 26,
+    "hobby": 26
+   }
+  },
+  {
+   "label": "Base Card Gold Refractor Parallel",
+   "set": "Base",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "one_pack": 39,
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Base Card Gold Wave Refractor Parallel",
+   "set": "Base",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "one_pack": 39,
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Base Card Orange Refractor Parallel",
+   "set": "Base",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "one_pack": 77,
+    "hobby": 77
+   }
+  },
+  {
+   "label": "Base Card Black Refractor Parallel",
+   "set": "Base",
+   "parallel": "Black Refractor",
+   "odds": {
+    "one_pack": 193,
+    "hobby": 194
+   }
+  },
+  {
+   "label": "Base Card Red Refractor Parallel",
+   "set": "Base",
+   "parallel": "Red Refractor",
+   "odds": {
+    "one_pack": 386,
+    "hobby": 386
+   }
+  },
+  {
+   "label": "Base Card Superfractor Parallel",
+   "set": "Base",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 1889,
+    "hobby": 1929
+   }
+  },
+  {
+   "label": "Base Card Short Print",
+   "set": "Base Card Short Prints",
+   "parallel": "",
+   "odds": {
+    "one_pack": 5,
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Base Card Short Print Pink Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "one_pack": 96,
+    "hobby": 95
+   }
+  },
+  {
+   "label": "Base Card Short Print Aqua Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Aqua Refractor",
+   "odds": {
+    "one_pack": 120,
+    "hobby": 120
+   }
+  },
+  {
+   "label": "Base Card Short Print Blue Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "one_pack": 159,
+    "hobby": 159
+   }
+  },
+  {
+   "label": "Base Card Short Print Green Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Green Refractor",
+   "odds": {
+    "one_pack": 241,
+    "hobby": 240
+   }
+  },
+  {
+   "label": "Base Card Short Print Purple Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "one_pack": 317,
+    "hobby": 318
+   }
+  },
+  {
+   "label": "Base Card Short Print Gold Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "one_pack": 475,
+    "hobby": 478
+   }
+  },
+  {
+   "label": "Base Card Short Print Gold Wave Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Gold Wave Refractor",
+   "odds": {
+    "one_pack": 475,
+    "hobby": 478
+   }
+  },
+  {
+   "label": "Base Card Short Print Orange Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "one_pack": 944,
+    "hobby": 947
+   }
+  },
+  {
+   "label": "Base Card Short Print Black Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Black Refractor",
+   "odds": {
+    "one_pack": 2361,
+    "hobby": 2348
+   }
+  },
+  {
+   "label": "Base Card Short Print Red Refractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Red Refractor",
+   "odds": {
+    "one_pack": 4722,
+    "hobby": 4500
+   }
+  },
+  {
+   "label": "Base Card Short Print Superfractor Parallel",
+   "set": "Base Card Short Prints",
+   "parallel": "Uperfractor",
+   "odds": {
+    "one_pack": 21250,
+    "hobby": 27000
+   }
+  },
+  {
+   "label": "Autograph Green Refractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Green Refractor",
+   "odds": {
+    "one_pack": 236,
+    "hobby": 237
+   }
+  },
+  {
+   "label": "Autograph Purple Refractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "one_pack": 208,
+    "hobby": 208
+   }
+  },
+  {
+   "label": "Autograph Gold Refractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "one_pack": 281,
+    "hobby": 281
+   }
+  },
+  {
+   "label": "Autograph Orange Refractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "one_pack": 509,
+    "hobby": 509
+   }
+  },
+  {
+   "label": "Autograph Black Refractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Black Refractor",
+   "odds": {
+    "one_pack": 1164,
+    "hobby": 1174
+   }
+  },
+  {
+   "label": "Autograph Red Refractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Red Refractor",
+   "odds": {
+    "one_pack": 2125,
+    "hobby": 2160
+   }
+  },
+  {
+   "label": "Autograph Superfractor Parallel",
+   "set": "Base Card Autograph Parallel",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 10625,
+    "hobby": 10800
+   }
+  },
+  {
+   "label": "Sensational Samurai",
+   "set": "Sensational Samurai Insert",
+   "parallel": "",
+   "odds": {
+    "one_pack": 7,
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Sensational Samurai Gold Refractor Parallel",
+   "set": "Sensational Samurai Insert",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "one_pack": 286,
+    "hobby": 286
+   }
+  },
+  {
+   "label": "Sensational Samurai Orange Refractor Parallel",
+   "set": "Sensational Samurai Insert",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "one_pack": 570,
+    "hobby": 568
+   }
+  },
+  {
+   "label": "Sensational Samurai Black Refractor Parallel",
+   "set": "Sensational Samurai Insert",
+   "parallel": "Black Refractor",
+   "odds": {
+    "one_pack": 1417,
+    "hobby": 1421
+   }
+  },
+  {
+   "label": "Sensational Samurai Red Refractor Parallel",
+   "set": "Sensational Samurai Insert",
+   "parallel": "Red Refractor",
+   "odds": {
+    "one_pack": 2833,
+    "hobby": 2842
+   }
+  },
+  {
+   "label": "Sensational Samurai Superfractor Parallel",
+   "set": "Sensational Samurai Insert",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 14167,
+    "hobby": 13500
+   }
+  },
+  {
+   "label": "Generational Greats",
+   "set": "Generational Greats Insert",
+   "parallel": "",
+   "odds": {
+    "one_pack": 12,
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Generational Greats Gold Refractor Parallel",
+   "set": "Generational Greats Insert",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "one_pack": 570,
+    "hobby": 568
+   }
+  },
+  {
+   "label": "Generational Greats Orange Refractor Parallel",
+   "set": "Generational Greats Insert",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "one_pack": 1133,
+    "hobby": 1149
+   }
+  },
+  {
+   "label": "Generational Greats Black Refractor Parallel",
+   "set": "Generational Greats Insert",
+   "parallel": "Black Refractor",
+   "odds": {
+    "one_pack": 2833,
+    "hobby": 2842
+   }
+  },
+  {
+   "label": "Generational Greats Red Refractor Parallel",
+   "set": "Generational Greats Insert",
+   "parallel": "Red Refractor",
+   "odds": {
+    "one_pack": 5667,
+    "hobby": 5400
+   }
+  },
+  {
+   "label": "Generational Greats Superfractor Parallel",
+   "set": "Generational Greats Insert",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 28333,
+    "hobby": 27000
+   }
+  },
+  {
+   "label": "Dual Autographs Superfractor Parallel",
+   "set": "Generational Great Dual Autograph Parallel",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 139000,
+    "hobby": 139000
+   }
+  },
+  {
+   "label": "Tokyo Neon Nights",
+   "set": "Neon Nights Insert",
+   "parallel": "",
+   "odds": {
+    "one_pack": 40,
+    "hobby": 40
+   }
+  },
+  {
+   "label": "Tokyo Neon Nights Superfractor Parallel",
+   "set": "Neon Nights Insert",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 14167,
+    "hobby": 13500
+   }
+  },
+  {
+   "label": "Samurai Spirit",
+   "set": "Samurai Spirit Insert",
+   "parallel": "",
+   "odds": {
+    "one_pack": 570,
+    "hobby": 568
+   }
+  },
+  {
+   "label": "Samurai Spirit Superfractor Parallel",
+   "set": "Samurai Spirit Insert",
+   "parallel": "Superfractor",
+   "odds": {
+    "one_pack": 28333,
+    "hobby": 27000
+   }
+  }
+ ]
+}

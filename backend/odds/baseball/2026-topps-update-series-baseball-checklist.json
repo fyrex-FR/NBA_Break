@@ -1,0 +1,4144 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-update-series-baseball-checklist",
+ "product_label": "2026 Topps Update Series Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "jumbo",
+   "label": "Jumbo",
+   "channel": "hobby",
+   "group": "jumbo",
+   "packs_per_box": 10
+  },
+  {
+   "key": "value",
+   "label": "Value",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6
+  },
+  {
+   "key": "fat_pack",
+   "label": "Fat Pack",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hanger",
+   "label": "Hanger",
+   "channel": "retail",
+   "group": "hanger",
+   "packs_per_box": 1
+  },
+  {
+   "key": "super_box",
+   "label": "Super Box",
+   "channel": "special",
+   "group": "super_box"
+  },
+  {
+   "key": "fanatics",
+   "label": "Fanatics",
+   "channel": "special",
+   "group": "fanatics"
+  },
+  {
+   "key": "club_super",
+   "label": "Club Super Box",
+   "channel": "special",
+   "group": "club"
+  },
+  {
+   "key": "japan",
+   "label": "Japan Exclusive",
+   "channel": "special",
+   "group": "japan"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Gold",
+   "set": "Base Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 21,
+    "jumbo": 6,
+    "value": 34,
+    "fat_pack": 12,
+    "hanger": 7,
+    "super_box": 29,
+    "fanatics": 29,
+    "club_super": 30,
+    "japan": 36
+   }
+  },
+  {
+   "label": "Base Cards Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Holo Foil",
+   "odds": {
+    "value": 11,
+    "fat_pack": 6,
+    "hanger": 3,
+    "super_box": 10,
+    "fanatics": 11,
+    "club_super": 10,
+    "japan": 11
+   }
+  },
+  {
+   "label": "Base Cards Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Rainbowfoil",
+   "odds": {
+    "hobby": 10,
+    "jumbo": 3,
+    "value": 11,
+    "fat_pack": 5,
+    "hanger": 3,
+    "super_box": 9,
+    "fanatics": 9,
+    "club_super": 8,
+    "japan": 11
+   }
+  },
+  {
+   "label": "Base Cards Aqua Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Aqua Rainbowfoil",
+   "odds": {
+    "hobby": 250,
+    "jumbo": 51,
+    "value": 251,
+    "fat_pack": 101,
+    "hanger": 51,
+    "super_box": 251,
+    "fanatics": 251,
+    "club_super": 251,
+    "japan": 251
+   }
+  },
+  {
+   "label": "Base Cards Aqua Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Aqua Holo Foil",
+   "odds": {
+    "value": 501,
+    "fat_pack": 201,
+    "hanger": 101,
+    "super_box": 500,
+    "fanatics": 501,
+    "club_super": 501,
+    "japan": 501
+   }
+  },
+  {
+   "label": "Base Cards Pink Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Pink Holo Foil",
+   "odds": {
+    "value": 37,
+    "fat_pack": 15,
+    "hanger": 10,
+    "super_box": 27,
+    "fanatics": 27,
+    "club_super": 30
+   }
+  },
+  {
+   "label": "Base Cards Purple Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Purple Rainbowfoil",
+   "odds": {
+    "hobby": 44,
+    "jumbo": 23,
+    "japan": 73
+   }
+  },
+  {
+   "label": "Base Cards Purple Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Purple Holo Foil",
+   "odds": {
+    "value": 177,
+    "fat_pack": 69,
+    "hanger": 48,
+    "super_box": 132,
+    "fanatics": 132,
+    "club_super": 147
+   }
+  },
+  {
+   "label": "Base Cards Blue Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Blue Rainbowfoil",
+   "odds": {
+    "hobby": 74,
+    "jumbo": 38,
+    "japan": 122
+   }
+  },
+  {
+   "label": "Base Cards Blue Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Blue Holo Foil",
+   "odds": {
+    "value": 295,
+    "fat_pack": 115,
+    "hanger": 80,
+    "super_box": 219,
+    "fanatics": 219,
+    "club_super": 245
+   }
+  },
+  {
+   "label": "Base Cards Green Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Green Rainbowfoil",
+   "odds": {
+    "hobby": 112,
+    "jumbo": 59,
+    "japan": 186
+   }
+  },
+  {
+   "label": "Base Cards Green Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Green Holo Foil",
+   "odds": {
+    "value": 453,
+    "fat_pack": 177,
+    "hanger": 122,
+    "super_box": 336,
+    "fanatics": 336,
+    "club_super": 375
+   }
+  },
+  {
+   "label": "Base Cards Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Diamante Foil",
+   "odds": {
+    "hanger": 1
+   }
+  },
+  {
+   "label": "Base Cards Pink Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Pink Diamante Foil",
+   "odds": {
+    "hanger": 11
+   }
+  },
+  {
+   "label": "Base Cards Green Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Green Diamante Foil",
+   "odds": {
+    "hanger": 21
+   }
+  },
+  {
+   "label": "Base Cards Cherry Blossom Foil",
+   "set": "Base Cards",
+   "parallel": "Cherry Blossom Foil",
+   "odds": {
+    "japan": 36
+   }
+  },
+  {
+   "label": "Base Cards 75 Years Of Topps",
+   "set": "Base Cards",
+   "parallel": "75 Years Of Topps",
+   "odds": {
+    "hobby": 567,
+    "jumbo": 139,
+    "value": 922,
+    "fat_pack": 310,
+    "hanger": 188,
+    "super_box": 792,
+    "fanatics": 791,
+    "club_super": 804,
+    "japan": 958
+   }
+  },
+  {
+   "label": "Base Cards Black",
+   "set": "Base Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 567,
+    "jumbo": 139,
+    "value": 922,
+    "fat_pack": 310,
+    "hanger": 188,
+    "super_box": 792,
+    "fanatics": 791,
+    "club_super": 804,
+    "japan": 958
+   }
+  },
+  {
+   "label": "Base Cards Independence Day",
+   "set": "Base Cards",
+   "parallel": "Independence Day",
+   "odds": {
+    "hobby": 560,
+    "jumbo": 137,
+    "value": 910,
+    "fat_pack": 306,
+    "hanger": 185,
+    "super_box": 781,
+    "fanatics": 780,
+    "club_super": 781,
+    "japan": 944
+   }
+  },
+  {
+   "label": "Base Cards Gold Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Gold Rainbowfoil",
+   "odds": {
+    "hobby": 217,
+    "jumbo": 113,
+    "japan": 359
+   }
+  },
+  {
+   "label": "Base Cards Gold Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Gold Holo Foil",
+   "odds": {
+    "value": 874,
+    "fat_pack": 341,
+    "hanger": 236,
+    "super_box": 650,
+    "fanatics": 652,
+    "club_super": 724
+   }
+  },
+  {
+   "label": "Base Cards Gold Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Gold Diamante Foil",
+   "odds": {
+    "hanger": 40
+   }
+  },
+  {
+   "label": "Base Cards Canvas",
+   "set": "Base Cards",
+   "parallel": "Canvas",
+   "odds": {
+    "hobby": 851,
+    "jumbo": 208,
+    "value": 1383,
+    "fat_pack": 465,
+    "hanger": 282,
+    "super_box": 1184,
+    "fanatics": 1195,
+    "club_super": 1207,
+    "japan": 1438
+   }
+  },
+  {
+   "label": "Base Cards Memorial Day Camo",
+   "set": "Base Cards",
+   "parallel": "Memorial Day Camo",
+   "odds": {
+    "hobby": 1701,
+    "jumbo": 415,
+    "value": 2765,
+    "fat_pack": 930,
+    "hanger": 563,
+    "super_box": 2392,
+    "fanatics": 2389,
+    "club_super": 2417,
+    "japan": 2864
+   }
+  },
+  {
+   "label": "Base Cards Orange Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Orange Rainbowfoil",
+   "odds": {
+    "hobby": 433,
+    "jumbo": 225,
+    "japan": 719
+   }
+  },
+  {
+   "label": "Base Cards Orange Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Orange Holo Foil",
+   "odds": {
+    "value": 1747,
+    "fat_pack": 683,
+    "hanger": 472,
+    "super_box": 1300,
+    "fanatics": 1303,
+    "club_super": 1447
+   }
+  },
+  {
+   "label": "Base Cards Orange Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Orange Diamante Foil",
+   "odds": {
+    "hanger": 80
+   }
+  },
+  {
+   "label": "Base Cards Wood",
+   "set": "Base Cards",
+   "parallel": "Wood",
+   "odds": {
+    "hobby": 1701,
+    "jumbo": 415,
+    "value": 2765,
+    "fat_pack": 930,
+    "hanger": 563,
+    "super_box": 2392,
+    "fanatics": 2389,
+    "club_super": 2417,
+    "japan": 2864
+   }
+  },
+  {
+   "label": "Base Cards Black Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Black Rainbowfoil",
+   "odds": {
+    "hobby": 1082,
+    "jumbo": 565,
+    "japan": 1790
+   }
+  },
+  {
+   "label": "Base Cards Black Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Black Holo Foil",
+   "odds": {
+    "value": 4371,
+    "fat_pack": 1715,
+    "hanger": 1180,
+    "super_box": 3258,
+    "fanatics": 3276,
+    "club_super": 3619
+   }
+  },
+  {
+   "label": "Base Cards Black Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Black Diamante Foil",
+   "odds": {
+    "hanger": 198
+   }
+  },
+  {
+   "label": "Base Cards Red Rainbowfoil",
+   "set": "Base Cards",
+   "parallel": "Red Rainbowfoil",
+   "odds": {
+    "hobby": 2168,
+    "jumbo": 1129,
+    "japan": 3580
+   }
+  },
+  {
+   "label": "Base Cards Red Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Red Holo Foil",
+   "odds": {
+    "value": 8692,
+    "fat_pack": 3429,
+    "hanger": 2360,
+    "super_box": 6612,
+    "fanatics": 6370,
+    "club_super": 7276
+   }
+  },
+  {
+   "label": "Base Cards Red Diamante Foil",
+   "set": "Base Cards",
+   "parallel": "Red Diamante Foil",
+   "odds": {
+    "hanger": 396
+   }
+  },
+  {
+   "label": "Base Cards Foilfractor",
+   "set": "Base Cards",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 10923,
+    "jumbo": 5595,
+    "japan": 18085
+   }
+  },
+  {
+   "label": "Base Cards Rose Gold Holo Foil",
+   "set": "Base Cards",
+   "parallel": "Rose Gold Holo Foil",
+   "odds": {
+    "value": 43460,
+    "fat_pack": 17143,
+    "hanger": 12191,
+    "super_box": 37463,
+    "fanatics": 38218,
+    "club_super": 36379
+   }
+  },
+  {
+   "label": "Base Cards Topps Logo Foil Pattern",
+   "set": "Base Cards",
+   "parallel": "Topps Logo Foil Pattern",
+   "odds": {
+    "fanatics": 2
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter HTA",
+   "set": "Base Cards",
+   "parallel": "Sandglitter HTA",
+   "odds": {
+    "jumbo": 3
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Gold HTA",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Gold HTA",
+   "odds": {
+    "jumbo": 28
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Orange HTA",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Orange HTA",
+   "odds": {
+    "jumbo": 56
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Black HTA",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Black HTA",
+   "odds": {
+    "jumbo": 139
+   }
+  },
+  {
+   "label": "Base Cards Sandglitter Red HTA",
+   "set": "Base Cards",
+   "parallel": "Sandglitter Red HTA",
+   "odds": {
+    "jumbo": 278
+   }
+  },
+  {
+   "label": "Base Cards Printing Plates",
+   "set": "Base Cards",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 10717,
+    "jumbo": 2582,
+    "value": 17384,
+    "fat_pack": 5935,
+    "hanger": 3658,
+    "super_box": 14986,
+    "fanatics": 14332,
+    "club_super": 15027,
+    "japan": 18085
+   }
+  },
+  {
+   "label": "Base Cards Silver Crackle Foilboard",
+   "set": "Base Cards",
+   "parallel": "Silver Crackle Foilboard",
+   "odds": {
+    "super_box": 3
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation",
+   "odds": {
+    "value": 2
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation Jacko' Lantern",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation Jacko' Lantern",
+   "odds": {
+    "value": 22
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation Ghost",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation Ghost",
+   "odds": {
+    "value": 382
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation Skeleton",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation Skeleton",
+   "odds": {
+    "value": 757
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation Black Cat",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation Black Cat",
+   "odds": {
+    "value": 3777
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation Witches Hat",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation Witches Hat",
+   "odds": {
+    "value": 7543
+   }
+  },
+  {
+   "label": "Value Box Holiday Base Card Variation Bats",
+   "set": "Base Cards Holiday Variation",
+   "parallel": "Base Card Variation Bats",
+   "odds": {
+    "value": 36999
+   }
+  },
+  {
+   "label": "Base Card Clear Variation",
+   "set": "Base Cards Clear Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 2058
+   }
+  },
+  {
+   "label": "Base Card Vintage Stock Variation",
+   "set": "Base Cards Vintage Stock Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1502,
+    "jumbo": 367,
+    "value": 2443,
+    "fat_pack": 821,
+    "hanger": 498,
+    "super_box": 2093,
+    "fanatics": 2090,
+    "club_super": 2132,
+    "japan": 2538
+   }
+  },
+  {
+   "label": "Base Card Golden Mirror",
+   "set": "Base Cards Golden Mirror Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 606,
+    "jumbo": 148,
+    "value": 986,
+    "fat_pack": 332,
+    "hanger": 201,
+    "super_box": 846,
+    "fanatics": 844,
+    "club_super": 860,
+    "japan": 1023
+   }
+  },
+  {
+   "label": "Golden Mirror Legend Variations",
+   "set": "Golden Mirror Legend Variations",
+   "parallel": "",
+   "odds": {
+    "hobby": 11904,
+    "jumbo": 2901,
+    "value": 19282,
+    "fat_pack": 6507,
+    "hanger": 3939,
+    "super_box": 16739,
+    "fanatics": 16720,
+    "club_super": 16918,
+    "japan": 20044
+   }
+  },
+  {
+   "label": "True Photo Variations",
+   "set": "Base Cards True Photo Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1486,
+    "jumbo": 363,
+    "value": 2417,
+    "fat_pack": 813,
+    "hanger": 493,
+    "super_box": 2071,
+    "fanatics": 2069,
+    "club_super": 2111,
+    "japan": 2511
+   }
+  },
+  {
+   "label": "Team Color Border Variations",
+   "set": "Base Cards Team Color Border Variation",
+   "parallel": "Border Variations",
+   "odds": {
+    "hobby": 240,
+    "jumbo": 60,
+    "value": 240,
+    "fat_pack": 240,
+    "hanger": 240,
+    "super_box": 240,
+    "fanatics": 240,
+    "club_super": 240,
+    "japan": 240
+   }
+  },
+  {
+   "label": "Base Card Player Number Variations",
+   "set": "Base Cards Player Number Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 29671,
+    "jumbo": 7230,
+    "value": 48892,
+    "fat_pack": 16364,
+    "hanger": 9847,
+    "super_box": 41407,
+    "fanatics": 40128,
+    "club_super": 42443,
+    "japan": 50110
+   }
+  },
+  {
+   "label": "Stat Stars",
+   "set": "Stat Stars",
+   "parallel": "",
+   "odds": {
+    "hobby": 11,
+    "jumbo": 3,
+    "value": 11,
+    "fat_pack": 6,
+    "hanger": 3,
+    "super_box": 11,
+    "fanatics": 11,
+    "club_super": 11,
+    "japan": 11
+   }
+  },
+  {
+   "label": "Stat Stars Pink",
+   "set": "Stat Stars",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 595,
+    "jumbo": 146,
+    "value": 968,
+    "fat_pack": 325,
+    "hanger": 197,
+    "super_box": 829,
+    "fanatics": 828,
+    "club_super": 845,
+    "japan": 1005
+   }
+  },
+  {
+   "label": "Stat Stars Blue",
+   "set": "Stat Stars",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 3968,
+    "jumbo": 967,
+    "value": 6443,
+    "fat_pack": 2169,
+    "hanger": 1313,
+    "super_box": 5541,
+    "fanatics": 5497,
+    "club_super": 5627,
+    "japan": 6719
+   }
+  },
+  {
+   "label": "Stat Stars Green",
+   "set": "Stat Stars",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 6006,
+    "jumbo": 1464,
+    "value": 9744,
+    "fat_pack": 3273,
+    "hanger": 1985,
+    "super_box": 8370,
+    "fanatics": 8360,
+    "club_super": 8519,
+    "japan": 10192
+   }
+  },
+  {
+   "label": "Stat Stars Gold",
+   "set": "Stat Stars",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 11904,
+    "jumbo": 2901,
+    "value": 19282,
+    "fat_pack": 6507,
+    "hanger": 3939,
+    "super_box": 16739,
+    "fanatics": 16720,
+    "club_super": 16918,
+    "japan": 20044
+   }
+  },
+  {
+   "label": "Stat Stars Orange",
+   "set": "Stat Stars",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 23666,
+    "jumbo": 5802,
+    "value": 38563,
+    "fat_pack": 12858,
+    "hanger": 7758,
+    "super_box": 32780,
+    "fanatics": 33440,
+    "club_super": 33600,
+    "japan": 40088
+   }
+  },
+  {
+   "label": "Stat Stars Black",
+   "set": "Stat Stars",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 14685,
+    "value": 94412,
+    "fat_pack": 31765,
+    "hanger": 19693,
+    "super_box": 87414,
+    "fanatics": 80256,
+    "club_super": 83421,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "Stat Stars Red",
+   "set": "Stat Stars",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 116937,
+    "jumbo": 29370,
+    "value": 195566,
+    "fat_pack": 67500,
+    "hanger": 36573,
+    "super_box": 157344,
+    "fanatics": 200640,
+    "club_super": 172800,
+    "japan": 200440
+   }
+  },
+  {
+   "label": "Stat Stars Foilfractor",
+   "set": "Stat Stars",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 662640,
+    "jumbo": 156640,
+    "value": 912640,
+    "fat_pack": 270000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 806400,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "Autumn Ascensions",
+   "set": "Autumn Ascensions",
+   "parallel": "",
+   "odds": {
+    "hobby": 16,
+    "jumbo": 4,
+    "value": 16,
+    "fat_pack": 8,
+    "hanger": 4,
+    "super_box": 16,
+    "fanatics": 16,
+    "club_super": 16,
+    "japan": 16
+   }
+  },
+  {
+   "label": "Autumn Ascensions Pink",
+   "set": "Autumn Ascensions",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 425,
+    "jumbo": 104,
+    "value": 691,
+    "fat_pack": 232,
+    "hanger": 141,
+    "super_box": 592,
+    "fanatics": 591,
+    "club_super": 603,
+    "japan": 718
+   }
+  },
+  {
+   "label": "Autumn Ascensions Blue",
+   "set": "Autumn Ascensions",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 2832,
+    "jumbo": 692,
+    "value": 4602,
+    "fat_pack": 1548,
+    "hanger": 938,
+    "super_box": 3954,
+    "fanatics": 3935,
+    "club_super": 4019,
+    "japan": 4773
+   }
+  },
+  {
+   "label": "Autumn Ascensions Green",
+   "set": "Autumn Ascensions",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 4285,
+    "jumbo": 1047,
+    "value": 6985,
+    "fat_pack": 2338,
+    "hanger": 1423,
+    "super_box": 5960,
+    "fanatics": 5990,
+    "club_super": 6094,
+    "japan": 7245
+   }
+  },
+  {
+   "label": "Autumn Ascensions Gold",
+   "set": "Autumn Ascensions",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 8496,
+    "jumbo": 2071,
+    "value": 13828,
+    "fat_pack": 4656,
+    "hanger": 2814,
+    "super_box": 11920,
+    "fanatics": 11803,
+    "club_super": 12036,
+    "japan": 14318
+   }
+  },
+  {
+   "label": "Autumn Ascensions Orange",
+   "set": "Autumn Ascensions",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 16991,
+    "jumbo": 4159,
+    "value": 27656,
+    "fat_pack": 9311,
+    "hanger": 5566,
+    "super_box": 23840,
+    "fanatics": 23605,
+    "club_super": 24192,
+    "japan": 28635
+   }
+  },
+  {
+   "label": "Autumn Ascensions Black",
+   "set": "Autumn Ascensions",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 42297,
+    "jumbo": 10443,
+    "value": 68448,
+    "fat_pack": 23479,
+    "hanger": 14223,
+    "super_box": 60517,
+    "fanatics": 57326,
+    "club_super": 60480,
+    "japan": 70744
+   }
+  },
+  {
+   "label": "Autumn Ascensions Red",
+   "set": "Autumn Ascensions",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 86432,
+    "jumbo": 20432,
+    "value": 136896,
+    "fat_pack": 49091,
+    "hanger": 28446,
+    "super_box": 112389,
+    "fanatics": 133760,
+    "club_super": 120960,
+    "japan": 150330
+   }
+  },
+  {
+   "label": "Autumn Ascensions Foilfractor",
+   "set": "Autumn Ascensions",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 397584,
+    "jumbo": 93984,
+    "value": 684480,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 786720,
+    "fanatics": 401280,
+    "club_super": 604800,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "2026 All Star Game",
+   "set": "2026 All Star Game",
+   "parallel": "",
+   "odds": {
+    "hobby": 3,
+    "jumbo": 1,
+    "value": 3,
+    "fat_pack": 3,
+    "hanger": 3,
+    "super_box": 3,
+    "fanatics": 3,
+    "club_super": 3,
+    "japan": 3
+   }
+  },
+  {
+   "label": "2026 All Star Game Pink",
+   "set": "2026 All Star Game",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 298,
+    "jumbo": 73,
+    "value": 484,
+    "fat_pack": 163,
+    "hanger": 99,
+    "super_box": 415,
+    "fanatics": 414,
+    "club_super": 422,
+    "japan": 503
+   }
+  },
+  {
+   "label": "2026 All Star Game Green",
+   "set": "2026 All Star Game",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3003,
+    "jumbo": 734,
+    "value": 4890,
+    "fat_pack": 1642,
+    "hanger": 997,
+    "super_box": 4185,
+    "fanatics": 4180,
+    "club_super": 4267,
+    "japan": 5075
+   }
+  },
+  {
+   "label": "2026 All Star Game Gold",
+   "set": "2026 All Star Game",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5952,
+    "jumbo": 1451,
+    "value": 9675,
+    "fat_pack": 3254,
+    "hanger": 1970,
+    "super_box": 8282,
+    "fanatics": 8360,
+    "club_super": 8430,
+    "japan": 10107
+   }
+  },
+  {
+   "label": "2026 All Star Game Orange",
+   "set": "2026 All Star Game",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 11904,
+    "jumbo": 2901,
+    "value": 19282,
+    "fat_pack": 6507,
+    "hanger": 3939,
+    "super_box": 16739,
+    "fanatics": 16720,
+    "club_super": 16918,
+    "japan": 20044
+   }
+  },
+  {
+   "label": "2026 All Star Game Black",
+   "set": "2026 All Star Game",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 29671,
+    "jumbo": 7230,
+    "value": 48892,
+    "fat_pack": 16364,
+    "hanger": 9847,
+    "super_box": 41407,
+    "fanatics": 40128,
+    "club_super": 42443,
+    "japan": 50110
+   }
+  },
+  {
+   "label": "2026 All Star Game Red",
+   "set": "2026 All Star Game",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 14685,
+    "value": 94412,
+    "fat_pack": 31765,
+    "hanger": 19693,
+    "super_box": 87414,
+    "fanatics": 80256,
+    "club_super": 83421,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "2026 All Star Game Foilfractor",
+   "set": "2026 All Star Game",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 67132,
+    "value": 456320,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 403200,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "2026 All Star Game Autograph",
+   "set": "2026 All Star Game Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 10631,
+    "jumbo": 2249,
+    "value": 39114,
+    "fat_pack": 16875,
+    "hanger": 7758,
+    "super_box": 25379,
+    "fanatics": 50160,
+    "club_super": 43200,
+    "japan": 21099
+   }
+  },
+  {
+   "label": "2026 All Star Game Autograph Black",
+   "set": "2026 All Star Game Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 24543,
+    "jumbo": 5164,
+    "value": 91264,
+    "fat_pack": 38572,
+    "hanger": 18287,
+    "super_box": 56195,
+    "fanatics": 100320,
+    "club_super": 100800,
+    "japan": 48106
+   }
+  },
+  {
+   "label": "2026 All Star Game Autograph Red",
+   "set": "2026 All Star Game Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 45180,
+    "jumbo": 9591,
+    "value": 161055,
+    "fat_pack": 67500,
+    "hanger": 32001,
+    "super_box": 112389,
+    "fanatics": 200640,
+    "club_super": 186093,
+    "japan": 92511
+   }
+  },
+  {
+   "label": "2026 All Star Game Autograph Foilfractor",
+   "set": "2026 All Star Game Autograph Parallel",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 220880,
+    "jumbo": 46992,
+    "value": 912640,
+    "fat_pack": 540000,
+    "hanger": 128004,
+    "super_box": 786720,
+    "club_super": 806400,
+    "japan": 400880
+   }
+  },
+  {
+   "label": "Topps Black Gold",
+   "set": "Topps Black Gold",
+   "parallel": "",
+   "odds": {
+    "hobby": 16,
+    "jumbo": 4,
+    "value": 16,
+    "fat_pack": 8,
+    "hanger": 4,
+    "super_box": 16,
+    "fanatics": 16,
+    "club_super": 16,
+    "japan": 16
+   }
+  },
+  {
+   "label": "Topps Black Gold Pink",
+   "set": "Topps Black Gold",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 595,
+    "jumbo": 146,
+    "value": 968,
+    "fat_pack": 325,
+    "hanger": 197,
+    "super_box": 829,
+    "fanatics": 828,
+    "club_super": 845,
+    "japan": 1005
+   }
+  },
+  {
+   "label": "Topps Black Gold Blue",
+   "set": "Topps Black Gold",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 3968,
+    "jumbo": 967,
+    "value": 6443,
+    "fat_pack": 2169,
+    "hanger": 1313,
+    "super_box": 5541,
+    "fanatics": 5497,
+    "club_super": 5627,
+    "japan": 6719
+   }
+  },
+  {
+   "label": "Topps Black Gold Green",
+   "set": "Topps Black Gold",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 6006,
+    "jumbo": 1464,
+    "value": 9744,
+    "fat_pack": 3273,
+    "hanger": 1985,
+    "super_box": 8370,
+    "fanatics": 8360,
+    "club_super": 8519,
+    "japan": 10192
+   }
+  },
+  {
+   "label": "Topps Black Gold Gold",
+   "set": "Topps Black Gold",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 11904,
+    "jumbo": 2901,
+    "value": 19282,
+    "fat_pack": 6507,
+    "hanger": 3939,
+    "super_box": 16739,
+    "fanatics": 16720,
+    "club_super": 16918,
+    "japan": 20044
+   }
+  },
+  {
+   "label": "Topps Black Gold Orange",
+   "set": "Topps Black Gold",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 23666,
+    "jumbo": 5802,
+    "value": 38563,
+    "fat_pack": 12858,
+    "hanger": 7758,
+    "super_box": 32780,
+    "fanatics": 33440,
+    "club_super": 33600,
+    "japan": 40088
+   }
+  },
+  {
+   "label": "Topps Black Gold Black",
+   "set": "Topps Black Gold",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 14685,
+    "value": 94412,
+    "fat_pack": 31765,
+    "hanger": 19693,
+    "super_box": 87414,
+    "fanatics": 80256,
+    "club_super": 83421,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "Topps Black Gold Red",
+   "set": "Topps Black Gold",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 116937,
+    "jumbo": 29370,
+    "value": 195566,
+    "fat_pack": 67500,
+    "hanger": 36573,
+    "super_box": 157344,
+    "fanatics": 200640,
+    "club_super": 172800,
+    "japan": 200440
+   }
+  },
+  {
+   "label": "Topps Black Gold Foilfractor",
+   "set": "Topps Black Gold",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 662640,
+    "jumbo": 156640,
+    "value": 912640,
+    "fat_pack": 270000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 806400,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "Mystical",
+   "set": "Mystical",
+   "parallel": "",
+   "odds": {
+    "hobby": 1515,
+    "jumbo": 788,
+    "japan": 2511
+   }
+  },
+  {
+   "label": "First Pitch",
+   "set": "First Pitch",
+   "parallel": "",
+   "odds": {
+    "hobby": 36,
+    "jumbo": 9,
+    "value": 36,
+    "fat_pack": 18,
+    "hanger": 9,
+    "super_box": 36,
+    "fanatics": 36,
+    "club_super": 36,
+    "japan": 36
+   }
+  },
+  {
+   "label": "First Pitch Pink",
+   "set": "First Pitch",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 2972,
+    "jumbo": 726,
+    "value": 4838,
+    "fat_pack": 1622,
+    "hanger": 985,
+    "super_box": 4141,
+    "fanatics": 4137,
+    "club_super": 4222,
+    "japan": 5011
+   }
+  },
+  {
+   "label": "First Pitch Blue",
+   "set": "First Pitch",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 19880,
+    "jumbo": 4845,
+    "value": 32211,
+    "fat_pack": 10800,
+    "hanger": 6565,
+    "super_box": 28098,
+    "fanatics": 26752,
+    "club_super": 28131,
+    "japan": 33407
+   }
+  },
+  {
+   "label": "First Pitch Green",
+   "set": "First Pitch",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 30120,
+    "jumbo": 7343,
+    "value": 48892,
+    "fat_pack": 16364,
+    "hanger": 9847,
+    "super_box": 41407,
+    "fanatics": 40128,
+    "club_super": 42443,
+    "japan": 50110
+   }
+  },
+  {
+   "label": "First Pitch Gold",
+   "set": "First Pitch",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 14685,
+    "value": 97783,
+    "fat_pack": 31765,
+    "hanger": 19693,
+    "super_box": 87414,
+    "fanatics": 80256,
+    "club_super": 83421,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "First Pitch Orange",
+   "set": "First Pitch",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 116937,
+    "jumbo": 29370,
+    "value": 195566,
+    "fat_pack": 67500,
+    "hanger": 36573,
+    "super_box": 157344,
+    "fanatics": 200640,
+    "club_super": 172800,
+    "japan": 200440
+   }
+  },
+  {
+   "label": "First Pitch Black",
+   "set": "First Pitch",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 78320,
+    "value": 456320,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 403200,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "First Pitch Red",
+   "set": "First Pitch",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 662640,
+    "jumbo": 156640,
+    "value": 912640,
+    "fat_pack": 270000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 806400,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "First Pitch Foilfractor",
+   "set": "First Pitch",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1987920,
+    "jumbo": 469920,
+    "value": 2737920,
+    "club_super": 2419200
+   }
+  },
+  {
+   "label": "First Pitch Autograph",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 17910,
+    "jumbo": 3760,
+    "value": 65189,
+    "fat_pack": 28422,
+    "hanger": 12801,
+    "super_box": 43707,
+    "fanatics": 80256,
+    "club_super": 73310,
+    "japan": 35372
+   }
+  },
+  {
+   "label": "First Pitch Autograph Gold",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 35499,
+    "jumbo": 7460,
+    "value": 130378,
+    "fat_pack": 60000,
+    "hanger": 25601,
+    "super_box": 87414,
+    "fanatics": 200640,
+    "club_super": 142306,
+    "japan": 70744
+   }
+  },
+  {
+   "label": "First Pitch Autograph Orange",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 70998,
+    "jumbo": 15159,
+    "value": 248902,
+    "fat_pack": 108000,
+    "hanger": 51202,
+    "super_box": 157344,
+    "fanatics": 401280,
+    "club_super": 302400,
+    "japan": 133627
+   }
+  },
+  {
+   "label": "First Pitch Autograph Black",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 180720,
+    "jumbo": 36148,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "club_super": 806400,
+    "japan": 400880
+   }
+  },
+  {
+   "label": "First Pitch Autograph Red",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 397584,
+    "jumbo": 78320,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "First Pitch Autograph Foilfractor",
+   "set": "First Pitch Autograph Parallel",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 993960,
+    "jumbo": 469920,
+    "value": 2737920
+   }
+  },
+  {
+   "label": "Heavy Lumber",
+   "set": "Heavy Lumber",
+   "parallel": "",
+   "odds": {
+    "hobby": 1295,
+    "jumbo": 316,
+    "value": 2105,
+    "fat_pack": 707,
+    "hanger": 429,
+    "super_box": 1805,
+    "fanatics": 1800,
+    "club_super": 1837,
+    "japan": 2187
+   }
+  },
+  {
+   "label": "Home Field",
+   "set": "Home Field",
+   "parallel": "",
+   "odds": {
+    "hobby": 1486,
+    "jumbo": 363,
+    "value": 2417,
+    "fat_pack": 813,
+    "hanger": 493,
+    "super_box": 2071,
+    "fanatics": 2069,
+    "club_super": 2111,
+    "japan": 2511
+   }
+  },
+  {
+   "label": "Base Card Traded Player SP",
+   "set": "Traded Players Short Print Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 1486,
+    "jumbo": 363,
+    "value": 2417,
+    "fat_pack": 813,
+    "hanger": 493,
+    "super_box": 2071,
+    "fanatics": 2069,
+    "club_super": 2111,
+    "japan": 2511
+   }
+  },
+  {
+   "label": "1991 Topps Baseball",
+   "set": "1991 Topps Baseball",
+   "parallel": "",
+   "odds": {
+    "hobby": 4,
+    "jumbo": 1,
+    "value": 4,
+    "fat_pack": 2,
+    "hanger": 1,
+    "super_box": 4,
+    "fanatics": 4,
+    "club_super": 4,
+    "japan": 4
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Pink",
+   "set": "1991 Topps Baseball",
+   "parallel": "Pink",
+   "odds": {
+    "hobby": 298,
+    "jumbo": 73,
+    "value": 484,
+    "fat_pack": 163,
+    "hanger": 99,
+    "super_box": 415,
+    "fanatics": 414,
+    "club_super": 422,
+    "japan": 503
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish",
+   "odds": {
+    "japan": 4
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Blue",
+   "set": "1991 Topps Baseball",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1982,
+    "jumbo": 484,
+    "value": 3225,
+    "fat_pack": 1083,
+    "hanger": 657,
+    "super_box": 2761,
+    "fanatics": 2768,
+    "club_super": 2814,
+    "japan": 3350
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Green",
+   "set": "1991 Topps Baseball",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3003,
+    "jumbo": 734,
+    "value": 4890,
+    "fat_pack": 1642,
+    "hanger": 997,
+    "super_box": 4185,
+    "fanatics": 4180,
+    "club_super": 4267,
+    "japan": 5075
+   }
+  },
+  {
+   "label": "1991 Topps Baseball \"the Real One\"",
+   "set": "1991 Topps Baseball",
+   "parallel": "\"the Real One\"",
+   "odds": {
+    "hobby": 3265,
+    "jumbo": 798,
+    "value": 5317,
+    "fat_pack": 1783,
+    "hanger": 1081,
+    "super_box": 4548,
+    "fanatics": 4560,
+    "club_super": 4635,
+    "japan": 5543
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Gold",
+   "set": "1991 Topps Baseball",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5952,
+    "jumbo": 1451,
+    "value": 9675,
+    "fat_pack": 3254,
+    "hanger": 1970,
+    "super_box": 8282,
+    "fanatics": 8360,
+    "club_super": 8430,
+    "japan": 10107
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Gold",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Gold",
+   "odds": {
+    "japan": 499
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Orange",
+   "set": "1991 Topps Baseball",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 11904,
+    "jumbo": 2901,
+    "value": 19282,
+    "fat_pack": 6507,
+    "hanger": 3939,
+    "super_box": 16739,
+    "fanatics": 16720,
+    "club_super": 16918,
+    "japan": 20044
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Orange",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Orange",
+   "odds": {
+    "japan": 996
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Black",
+   "set": "1991 Topps Baseball",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 29671,
+    "jumbo": 7230,
+    "value": 48892,
+    "fat_pack": 16364,
+    "hanger": 9847,
+    "super_box": 41407,
+    "fanatics": 40128,
+    "club_super": 42443,
+    "japan": 50110
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Black",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Black",
+   "odds": {
+    "japan": 2485
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Red",
+   "set": "1991 Topps Baseball",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 14685,
+    "value": 94412,
+    "fat_pack": 31765,
+    "hanger": 19693,
+    "super_box": 87414,
+    "fanatics": 80256,
+    "club_super": 83421,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Koi Fish Red",
+   "set": "1991 Topps Baseball",
+   "parallel": "Koi Fish Red",
+   "odds": {
+    "japan": 4950
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Foilfractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 67132,
+    "value": 456320,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 403200,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "Stars Of MLB",
+   "set": "Stars Of MLB",
+   "parallel": "",
+   "odds": {
+    "value": 1,
+    "fat_pack": 1,
+    "hanger": 1,
+    "super_box": 1,
+    "fanatics": 1,
+    "club_super": 1,
+    "japan": 1
+   }
+  },
+  {
+   "label": "Stars Of MLB Pink",
+   "set": "Stars Of MLB",
+   "parallel": "Pink",
+   "odds": {
+    "value": 612,
+    "fat_pack": 239,
+    "hanger": 165,
+    "super_box": 454,
+    "fanatics": 454,
+    "club_super": 507
+   }
+  },
+  {
+   "label": "Stars Of MLB Green Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Green Foil",
+   "odds": {
+    "value": 6181,
+    "fat_pack": 2411,
+    "hanger": 1663,
+    "super_box": 4574,
+    "fanatics": 4560,
+    "club_super": 5115
+   }
+  },
+  {
+   "label": "Stars Of MLB Gold Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Gold Foil",
+   "odds": {
+    "value": 12223,
+    "fat_pack": 4779,
+    "hanger": 3283,
+    "super_box": 9043,
+    "fanatics": 9120,
+    "club_super": 10123
+   }
+  },
+  {
+   "label": "Stars Of MLB Orange Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Orange Foil",
+   "odds": {
+    "value": 24230,
+    "fat_pack": 9474,
+    "hanger": 6565,
+    "super_box": 18296,
+    "fanatics": 18240,
+    "club_super": 20160
+   }
+  },
+  {
+   "label": "Stars Of MLB Black Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Black Foil",
+   "odds": {
+    "value": 60843,
+    "fat_pack": 23479,
+    "hanger": 16001,
+    "super_box": 46278,
+    "fanatics": 44587,
+    "club_super": 50400
+   }
+  },
+  {
+   "label": "Stars Of MLB Red Foil",
+   "set": "Stars Of MLB",
+   "parallel": "Red Foil",
+   "odds": {
+    "value": 119040,
+    "fat_pack": 49091,
+    "hanger": 32001,
+    "super_box": 87414,
+    "fanatics": 100320,
+    "club_super": 100800
+   }
+  },
+  {
+   "label": "Stars Of MLB Foilfractor",
+   "set": "Stars Of MLB",
+   "parallel": "Foilfractor",
+   "odds": {
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 483840
+   }
+  },
+  {
+   "label": "All Aces",
+   "set": "All Aces",
+   "parallel": "",
+   "odds": {
+    "hobby": 5952,
+    "jumbo": 1451,
+    "value": 9675,
+    "fat_pack": 3254,
+    "hanger": 1970,
+    "super_box": 8282,
+    "fanatics": 8360,
+    "club_super": 8430,
+    "japan": 10107
+   }
+  },
+  {
+   "label": "All Aces Gold",
+   "set": "All Aces",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1987920,
+    "jumbo": 469920,
+    "value": 1368960,
+    "super_box": 786720,
+    "club_super": 2419200,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "All Kings",
+   "set": "All Kings",
+   "parallel": "",
+   "odds": {
+    "hobby": 3968,
+    "jumbo": 967,
+    "value": 6443,
+    "fat_pack": 2169,
+    "hanger": 1313,
+    "super_box": 5541,
+    "fanatics": 5497,
+    "club_super": 5627,
+    "japan": 6719
+   }
+  },
+  {
+   "label": "All Kings Gold",
+   "set": "All Kings",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 993960,
+    "jumbo": 234960,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "Matt Szczur Art Cards",
+   "set": "Matt Szczur Art Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 3968,
+    "jumbo": 967,
+    "value": 6443,
+    "fat_pack": 2169,
+    "hanger": 1313,
+    "super_box": 5541,
+    "fanatics": 5497,
+    "club_super": 5627,
+    "japan": 6719
+   }
+  },
+  {
+   "label": "Base Card Rookie 1952 Variation",
+   "set": "Base Card Rookie 1952 Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 5952,
+    "jumbo": 1451,
+    "value": 9675,
+    "fat_pack": 3254,
+    "hanger": 1970,
+    "super_box": 8282,
+    "fanatics": 8360,
+    "club_super": 8430,
+    "japan": 10107
+   }
+  },
+  {
+   "label": "Cover Athletes Cards",
+   "set": "Cover Athletes Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 19880,
+    "jumbo": 4845,
+    "value": 32211,
+    "fat_pack": 10800,
+    "hanger": 6565,
+    "super_box": 28098,
+    "fanatics": 26752,
+    "club_super": 28131,
+    "japan": 33407
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Cards",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 3588,
+    "jumbo": 282
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Cards Bronze",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Bronze",
+   "odds": {
+    "hobby": 6260,
+    "jumbo": 496
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Cards Black",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 16309,
+    "jumbo": 1286
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Cards Red",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 32118,
+    "jumbo": 2593
+   }
+  },
+  {
+   "label": "Topps Flagship Autograph Patch Cards Platinum",
+   "set": "Topps Flagship Autograph Patch Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 186368,
+    "jumbo": 12588
+   }
+  },
+  {
+   "label": "Heavy Lumber Autograph Relics",
+   "set": "Heavy Lumber Autograph Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 4690,
+    "jumbo": 990,
+    "value": 17180,
+    "fat_pack": 7366,
+    "hanger": 3493,
+    "super_box": 11220,
+    "fanatics": 62948,
+    "club_super": 18975,
+    "japan": 9203
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs",
+   "set": "Baseball Stars Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 735,
+    "jumbo": 155,
+    "value": 2701,
+    "fat_pack": 1157,
+    "hanger": 543,
+    "super_box": 1734,
+    "fanatics": 3415,
+    "club_super": 2970,
+    "japan": 1459
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Blue",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 3111,
+    "jumbo": 657,
+    "value": 11408,
+    "fat_pack": 4865,
+    "hanger": 2286,
+    "super_box": 7353,
+    "fanatics": 14332,
+    "club_super": 12535,
+    "japan": 6168
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Green",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 3356,
+    "jumbo": 710,
+    "value": 12348,
+    "fat_pack": 5244,
+    "hanger": 2486,
+    "super_box": 7919,
+    "fanatics": 15771,
+    "club_super": 13583,
+    "japan": 6662
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Gold",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5839,
+    "jumbo": 1231,
+    "value": 21576,
+    "fat_pack": 9145,
+    "hanger": 4336,
+    "super_box": 13915,
+    "fanatics": 26616,
+    "club_super": 23482,
+    "japan": 11533
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Orange",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9918,
+    "jumbo": 2083,
+    "value": 36187,
+    "fat_pack": 15647,
+    "hanger": 7144,
+    "super_box": 23707,
+    "fanatics": 43187,
+    "club_super": 39620,
+    "japan": 19696
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Black",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 24442,
+    "jumbo": 5183,
+    "value": 89280,
+    "fat_pack": 40500,
+    "hanger": 17456,
+    "super_box": 59004,
+    "fanatics": 100320,
+    "club_super": 100800,
+    "japan": 47473
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Red",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 49698,
+    "jumbo": 10366,
+    "value": 186677,
+    "fat_pack": 81000,
+    "hanger": 38402,
+    "super_box": 118008,
+    "fanatics": 150480,
+    "club_super": 201600,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "Baseball Stars Autographs Platinum",
+   "set": "Baseball Stars Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 248490,
+    "jumbo": 50349,
+    "value": 1026720,
+    "fat_pack": 405000,
+    "hanger": 192006,
+    "super_box": 590040,
+    "club_super": 907200,
+    "japan": 450990
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 209,
+    "jumbo": 30,
+    "value": 767,
+    "fat_pack": 329,
+    "hanger": 669,
+    "super_box": 1325,
+    "fanatics": 972,
+    "club_super": 844,
+    "japan": 414
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Blue",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 816,
+    "jumbo": 134,
+    "value": 2997,
+    "fat_pack": 1280,
+    "hanger": 1345,
+    "super_box": 2658,
+    "fanatics": 3803,
+    "club_super": 3298,
+    "japan": 1617
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Green",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 988,
+    "jumbo": 166,
+    "value": 3624,
+    "fat_pack": 1550,
+    "hanger": 1347,
+    "super_box": 3328,
+    "fanatics": 4574,
+    "club_super": 3987,
+    "japan": 1959
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Gold",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1811,
+    "jumbo": 383,
+    "value": 6670,
+    "fat_pack": 2856,
+    "hanger": 1338,
+    "super_box": 4265,
+    "fanatics": 8286,
+    "club_super": 7336,
+    "japan": 3597
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Orange",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 3607,
+    "jumbo": 759,
+    "value": 13153,
+    "fat_pack": 5707,
+    "hanger": 2640,
+    "super_box": 8528,
+    "fanatics": 16964,
+    "club_super": 14610,
+    "japan": 7161
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Black",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 9119,
+    "jumbo": 1924,
+    "value": 33615,
+    "fat_pack": 14089,
+    "hanger": 8906,
+    "super_box": 21894,
+    "fanatics": 41877,
+    "club_super": 36066,
+    "japan": 17930
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Red",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 18407,
+    "jumbo": 3840,
+    "value": 67106,
+    "fat_pack": 28125,
+    "hanger": 35557,
+    "super_box": 40975,
+    "fanatics": 83600,
+    "club_super": 72000,
+    "japan": 35793
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Autographs Cards Foilfractor",
+   "set": "1991 Topps Baseball Autograph Cards",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 39865,
+    "jumbo": 9873
+   }
+  },
+  {
+   "label": "Flagship Real One Golden Mirror Autograph Cards",
+   "set": "Flagship Real One Golden Mirror Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 3555,
+    "jumbo": 751,
+    "value": 13042,
+    "fat_pack": 5604,
+    "hanger": 2611,
+    "super_box": 8467,
+    "fanatics": 16657,
+    "club_super": 14346,
+    "japan": 7060
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 957,
+    "jumbo": 202,
+    "value": 3513,
+    "fat_pack": 1506,
+    "hanger": 707,
+    "super_box": 2259,
+    "fanatics": 4428,
+    "club_super": 3861,
+    "japan": 1896
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Green Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Green Foil",
+   "odds": {
+    "hobby": 2063,
+    "jumbo": 435,
+    "value": 7569,
+    "fat_pack": 3240,
+    "hanger": 1525,
+    "super_box": 4872,
+    "fanatics": 9412,
+    "club_super": 8322,
+    "japan": 4083
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards 75th Anniversary",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "75th Anniversary",
+   "odds": {
+    "hobby": 2411,
+    "jumbo": 509,
+    "value": 8873,
+    "fat_pack": 3798,
+    "hanger": 1783,
+    "super_box": 5704,
+    "fanatics": 11288,
+    "club_super": 9778,
+    "japan": 4779
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Gold Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 3619,
+    "jumbo": 763,
+    "value": 13290,
+    "fat_pack": 5719,
+    "hanger": 2671,
+    "super_box": 8460,
+    "fanatics": 16499,
+    "club_super": 14577,
+    "japan": 7185
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Orange Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 6905,
+    "jumbo": 1453,
+    "value": 25273,
+    "fat_pack": 10702,
+    "hanger": 5074,
+    "super_box": 16567,
+    "fanatics": 30044,
+    "club_super": 27630,
+    "japan": 13736
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Black Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 17328,
+    "jumbo": 3668,
+    "value": 63367,
+    "fat_pack": 27880,
+    "hanger": 13218,
+    "super_box": 40618,
+    "fanatics": 89778,
+    "club_super": 70597,
+    "japan": 33633
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Red Foil",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 35079,
+    "jumbo": 7328,
+    "value": 131136,
+    "fat_pack": 51728,
+    "hanger": 24524,
+    "super_box": 87922,
+    "fanatics": 269076,
+    "club_super": 147471,
+    "japan": 73312
+   }
+  },
+  {
+   "label": "Flagship Real One Autograph Cards Foilfractor",
+   "set": "Flagship Real One Autograph Cards",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 217429,
+    "jumbo": 45687,
+    "value": 798560,
+    "fat_pack": 472500,
+    "hanger": 224007,
+    "super_box": 688380,
+    "club_super": 705600,
+    "japan": 350770
+   }
+  },
+  {
+   "label": "Cover Athletes Autographs Cards",
+   "set": "Cover Athletes Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 12701,
+    "value": 228160,
+    "fat_pack": 90000,
+    "hanger": 42668,
+    "super_box": 157344,
+    "fanatics": 401280,
+    "club_super": 241920,
+    "japan": 120264
+   }
+  },
+  {
+   "label": "Base Card Rookie 1952 Autograph Variation",
+   "set": "Base Card Rookie 1952 Autograph Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 43216,
+    "jumbo": 9037,
+    "value": 161055,
+    "fat_pack": 67500,
+    "hanger": 32001,
+    "super_box": 98340,
+    "fanatics": 200640,
+    "club_super": 172800,
+    "japan": 85903
+   }
+  },
+  {
+   "label": "Base Card Rookie 1952 Autograph Variation Red",
+   "set": "Base Card Rookie 1952 Autograph Variation",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 86432,
+    "jumbo": 18074,
+    "value": 304214,
+    "fat_pack": 135000,
+    "hanger": 64002,
+    "super_box": 196680,
+    "fanatics": 401280,
+    "club_super": 345600,
+    "japan": 171806
+   }
+  },
+  {
+   "label": "Base Card Rookie 1952 Autograph Variation Black",
+   "set": "Base Card Rookie 1952 Autograph Variation",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 397584,
+    "jumbo": 93984,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 2419200,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "Major League Material Cards",
+   "set": "Major League Material Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 121,
+    "jumbo": 26,
+    "value": 443,
+    "fat_pack": 190,
+    "hanger": 89,
+    "super_box": 284,
+    "fanatics": 559,
+    "club_super": 487,
+    "japan": 239
+   }
+  },
+  {
+   "label": "Major League Material Cards Blue",
+   "set": "Major League Material Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 989,
+    "jumbo": 209,
+    "value": 3632,
+    "fat_pack": 1552,
+    "hanger": 730,
+    "super_box": 2335,
+    "fanatics": 4613,
+    "club_super": 3993,
+    "japan": 1962
+   }
+  },
+  {
+   "label": "Major League Material Cards Green",
+   "set": "Major League Material Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 1474,
+    "jumbo": 311,
+    "value": 5411,
+    "fat_pack": 2318,
+    "hanger": 1085,
+    "super_box": 3466,
+    "fanatics": 6802,
+    "club_super": 5959,
+    "japan": 2920
+   }
+  },
+  {
+   "label": "Major League Material Cards Gold",
+   "set": "Major League Material Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2920,
+    "jumbo": 616,
+    "value": 10695,
+    "fat_pack": 4577,
+    "hanger": 2152,
+    "super_box": 6902,
+    "fanatics": 13376,
+    "club_super": 11801,
+    "japan": 5810
+   }
+  },
+  {
+   "label": "Major League Material Cards Orange",
+   "set": "Major League Material Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 5847,
+    "jumbo": 1231,
+    "value": 21390,
+    "fat_pack": 9153,
+    "hanger": 4340,
+    "super_box": 13803,
+    "fanatics": 26752,
+    "club_super": 23488,
+    "japan": 11564
+   }
+  },
+  {
+   "label": "Major League Material Cards Black",
+   "set": "Major League Material Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 15060,
+    "jumbo": 3176,
+    "value": 54759,
+    "fat_pack": 23479,
+    "hanger": 11131,
+    "super_box": 35760,
+    "fanatics": 66880,
+    "club_super": 60480,
+    "japan": 30066
+   }
+  },
+  {
+   "label": "Major League Material Cards Red",
+   "set": "Major League Material Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 30120,
+    "jumbo": 6351,
+    "value": 109517,
+    "fat_pack": 49091,
+    "hanger": 23274,
+    "super_box": 71520,
+    "fanatics": 133760,
+    "club_super": 120960,
+    "japan": 60132
+   }
+  },
+  {
+   "label": "Major League Material Cards Platinum",
+   "set": "Major League Material Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 152917,
+    "jumbo": 31328,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 604800,
+    "japan": 300660
+   }
+  },
+  {
+   "label": "Major League Material Cards Autograph",
+   "set": "Major League Material Cards Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 2370,
+    "jumbo": 501,
+    "value": 8681,
+    "fat_pack": 3715,
+    "hanger": 1748,
+    "super_box": 5583,
+    "fanatics": 11213,
+    "club_super": 9572,
+    "japan": 4696
+   }
+  },
+  {
+   "label": "Major League Material Cards Autograph Gold",
+   "set": "Major League Material Cards Autograph Parallel",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 3427,
+    "jumbo": 724,
+    "value": 12555,
+    "fat_pack": 5420,
+    "hanger": 2514,
+    "super_box": 8076,
+    "fanatics": 15761,
+    "club_super": 13832,
+    "japan": 6790
+   }
+  },
+  {
+   "label": "Major League Material Cards Autograph Orange",
+   "set": "Major League Material Cards Autograph Parallel",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 5446,
+    "jumbo": 1148,
+    "value": 20059,
+    "fat_pack": 8595,
+    "hanger": 4006,
+    "super_box": 12968,
+    "fanatics": 24695,
+    "club_super": 21894,
+    "japan": 10778
+   }
+  },
+  {
+   "label": "Major League Material Cards Autograph Black",
+   "set": "Major League Material Cards Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 13235,
+    "jumbo": 2806,
+    "value": 48724,
+    "fat_pack": 20821,
+    "hanger": 9871,
+    "super_box": 30334,
+    "fanatics": 61889,
+    "club_super": 53302,
+    "japan": 25882
+   }
+  },
+  {
+   "label": "Major League Material Cards Autograph Red",
+   "set": "Major League Material Cards Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 26661,
+    "jumbo": 5576,
+    "value": 97447,
+    "fat_pack": 41642,
+    "hanger": 19742,
+    "super_box": 60668,
+    "fanatics": 123778,
+    "club_super": 106603,
+    "japan": 52995
+   }
+  },
+  {
+   "label": "Major League Material Cards Autograph Platinum",
+   "set": "Major League Material Cards Autograph Parallel",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 61319,
+    "jumbo": 13590
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 92,
+    "jumbo": 20,
+    "value": 337,
+    "fat_pack": 145,
+    "hanger": 68,
+    "super_box": 217,
+    "fanatics": 426,
+    "club_super": 371,
+    "japan": 182
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Blue",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 958,
+    "jumbo": 202,
+    "value": 3515,
+    "fat_pack": 1505,
+    "hanger": 706,
+    "super_box": 2255,
+    "fanatics": 4459,
+    "club_super": 3865,
+    "japan": 1900
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Green",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 1450,
+    "jumbo": 306,
+    "value": 5327,
+    "fat_pack": 2279,
+    "hanger": 1072,
+    "super_box": 3421,
+    "fanatics": 6688,
+    "club_super": 5858,
+    "japan": 2878
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Gold",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2873,
+    "jumbo": 606,
+    "value": 10531,
+    "fat_pack": 4500,
+    "hanger": 2116,
+    "super_box": 6783,
+    "fanatics": 13376,
+    "club_super": 11576,
+    "japan": 5700
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Orange",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 5648,
+    "jumbo": 1193,
+    "value": 20742,
+    "fat_pack": 8853,
+    "hanger": 4130,
+    "super_box": 13335,
+    "fanatics": 26752,
+    "club_super": 22823,
+    "japan": 11240
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Black",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 14836,
+    "jumbo": 3133,
+    "value": 54759,
+    "fat_pack": 23479,
+    "hanger": 11131,
+    "super_box": 34206,
+    "fanatics": 66880,
+    "club_super": 60480,
+    "japan": 29333
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Red",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 29671,
+    "jumbo": 6266,
+    "value": 109517,
+    "fat_pack": 49091,
+    "hanger": 21334,
+    "super_box": 71520,
+    "fanatics": 133760,
+    "club_super": 120960,
+    "japan": 60132
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Relic Cards Platnium",
+   "set": "1991 Topps Baseball Relic Cards",
+   "parallel": "Platnium",
+   "odds": {
+    "hobby": 70998,
+    "jumbo": 14240
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards",
+   "set": "Rising Rookie Relic Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 232,
+    "jumbo": 49,
+    "value": 850,
+    "fat_pack": 364,
+    "hanger": 171,
+    "super_box": 1327,
+    "fanatics": 1073,
+    "club_super": 637,
+    "japan": 462
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Gold",
+   "set": "Rising Rookie Relic Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4645,
+    "jumbo": 979,
+    "value": 17006,
+    "fat_pack": 7298,
+    "hanger": 3414,
+    "super_box": 10927,
+    "fanatics": 21120,
+    "club_super": 18754,
+    "japan": 9252
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Orange",
+   "set": "Rising Rookie Relic Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9290,
+    "jumbo": 1958,
+    "value": 34224,
+    "fat_pack": 14595,
+    "hanger": 6920,
+    "super_box": 21854,
+    "fanatics": 44587,
+    "club_super": 37219,
+    "japan": 18503
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Black",
+   "set": "Rising Rookie Relic Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23116,
+    "jumbo": 4895,
+    "value": 85560,
+    "fat_pack": 36000,
+    "hanger": 17068,
+    "super_box": 56195,
+    "fanatics": 100320,
+    "club_super": 93047,
+    "japan": 46256
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Red",
+   "set": "Rising Rookie Relic Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 46231,
+    "jumbo": 9790,
+    "value": 171120,
+    "fat_pack": 67500,
+    "hanger": 32001,
+    "super_box": 112389,
+    "fanatics": 200640,
+    "club_super": 186093,
+    "japan": 92511
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Platinum",
+   "set": "Rising Rookie Relic Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 110440,
+    "jumbo": 23496
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Autograph",
+   "set": "Rising Rookie Relic Cards Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 3891,
+    "jumbo": 822,
+    "value": 14335,
+    "fat_pack": 6137,
+    "hanger": 2877,
+    "super_box": 9148,
+    "fanatics": 18240,
+    "club_super": 15710,
+    "japan": 7759
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Gold Autograph",
+   "set": "Rising Rookie Relic Cards Autograph Parallel",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5713,
+    "jumbo": 1205,
+    "value": 20901,
+    "fat_pack": 9000,
+    "hanger": 4197,
+    "super_box": 13565,
+    "fanatics": 26752,
+    "club_super": 23040,
+    "japan": 11346
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Orange Autograph",
+   "set": "Rising Rookie Relic Cards Autograph Parallel",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 11106,
+    "jumbo": 2338,
+    "value": 40264,
+    "fat_pack": 17420,
+    "hanger": 8259,
+    "super_box": 26224,
+    "fanatics": 50160,
+    "club_super": 44800,
+    "japan": 21867
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Black Autograph",
+   "set": "Rising Rookie Relic Cards Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 27610,
+    "jumbo": 5874,
+    "value": 101405,
+    "fat_pack": 45000,
+    "hanger": 19693,
+    "super_box": 65560,
+    "fanatics": 133760,
+    "club_super": 109964,
+    "japan": 54666
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Red Autograph",
+   "set": "Rising Rookie Relic Cards Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 53728,
+    "jumbo": 11189,
+    "value": 195566,
+    "fat_pack": 77143,
+    "hanger": 36573,
+    "super_box": 112389,
+    "fanatics": 200640,
+    "club_super": 219928,
+    "japan": 109331
+   }
+  },
+  {
+   "label": "Rising Rookie Relic Cards Platinum Autograph",
+   "set": "Rising Rookie Relic Cards Autograph Parallel",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 58740,
+    "value": 912640,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "Real One Relics",
+   "set": "Real One Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 2011,
+    "jumbo": 425,
+    "value": 7380,
+    "fat_pack": 3158,
+    "hanger": 1480,
+    "super_box": 4740,
+    "fanatics": 9333,
+    "club_super": 8119,
+    "japan": 3983
+   }
+  },
+  {
+   "label": "Real One Relics Gold Foil",
+   "set": "Real One Relics",
+   "parallel": "Gold Foil",
+   "odds": {
+    "hobby": 10040,
+    "jumbo": 2127,
+    "value": 36999,
+    "fat_pack": 15883,
+    "hanger": 7530,
+    "super_box": 23840,
+    "fanatics": 44587,
+    "club_super": 40320,
+    "japan": 20044
+   }
+  },
+  {
+   "label": "Real One Relics Orange Foil",
+   "set": "Real One Relics",
+   "parallel": "Orange Foil",
+   "odds": {
+    "hobby": 20080,
+    "jumbo": 4234,
+    "value": 73998,
+    "fat_pack": 31765,
+    "hanger": 15060,
+    "super_box": 46278,
+    "fanatics": 100320,
+    "club_super": 80640,
+    "japan": 40088
+   }
+  },
+  {
+   "label": "Real One Relics Black Foil",
+   "set": "Real One Relics",
+   "parallel": "Black Foil",
+   "odds": {
+    "hobby": 49698,
+    "jumbo": 10680,
+    "value": 182528,
+    "fat_pack": 77143,
+    "hanger": 36573,
+    "super_box": 112389,
+    "fanatics": 200640,
+    "club_super": 201600,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "Real One Relics Red Foil",
+   "set": "Real One Relics",
+   "parallel": "Red Foil",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 67132,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "Real One Relics Foilfractor",
+   "set": "Real One Relics",
+   "parallel": "Foilfractor",
+   "odds": {
+    "hobby": 1987920,
+    "jumbo": 234960,
+    "value": 2737920
+   }
+  },
+  {
+   "label": "All Star Stitches Cards",
+   "set": "All Star Stitches Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 302,
+    "jumbo": 64,
+    "value": 1108,
+    "fat_pack": 474,
+    "hanger": 223,
+    "super_box": 711,
+    "fanatics": 1399,
+    "club_super": 1219,
+    "japan": 599
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Gold",
+   "set": "All Star Stitches Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 3017,
+    "jumbo": 636,
+    "value": 11040,
+    "fat_pack": 4737,
+    "hanger": 2227,
+    "super_box": 7088,
+    "fanatics": 13838,
+    "club_super": 12157,
+    "japan": 5984
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Orange",
+   "set": "All Star Stitches Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 6024,
+    "jumbo": 1274,
+    "value": 22080,
+    "fat_pack": 9474,
+    "hanger": 4492,
+    "super_box": 14304,
+    "fanatics": 28663,
+    "club_super": 24437,
+    "japan": 12027
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Black",
+   "set": "All Star Stitches Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 15060,
+    "jumbo": 3176,
+    "value": 54759,
+    "fat_pack": 23479,
+    "hanger": 11131,
+    "super_box": 35760,
+    "fanatics": 66880,
+    "club_super": 60480,
+    "japan": 30066
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Red",
+   "set": "All Star Stitches Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 30120,
+    "jumbo": 6351,
+    "value": 109517,
+    "fat_pack": 49091,
+    "hanger": 23274,
+    "super_box": 71520,
+    "fanatics": 133760,
+    "club_super": 120960,
+    "japan": 60132
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Platinum",
+   "set": "All Star Stitches Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 152917,
+    "jumbo": 31328,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 604800,
+    "japan": 300660
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Autograph",
+   "set": "All Star Stitches Cards Autograph Parallel",
+   "parallel": "",
+   "odds": {
+    "hobby": 3022,
+    "jumbo": 637,
+    "value": 11085,
+    "fat_pack": 4737,
+    "hanger": 2227,
+    "super_box": 7152,
+    "fanatics": 13838,
+    "club_super": 12219,
+    "japan": 6014
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Autograph Gold",
+   "set": "All Star Stitches Cards Autograph Parallel",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4221,
+    "jumbo": 890,
+    "value": 15469,
+    "fat_pack": 6586,
+    "hanger": 3123,
+    "super_box": 9959,
+    "fanatics": 20064,
+    "club_super": 17037,
+    "japan": 8411
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Autograph Orange",
+   "set": "All Star Stitches Cards Autograph Parallel",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 8249,
+    "jumbo": 1741,
+    "value": 30422,
+    "fat_pack": 12858,
+    "hanger": 6096,
+    "super_box": 19668,
+    "fanatics": 40128,
+    "club_super": 33600,
+    "japan": 16475
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Autograph Black",
+   "set": "All Star Stitches Cards Autograph Parallel",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 20285,
+    "jumbo": 4312,
+    "value": 73998,
+    "fat_pack": 31765,
+    "hanger": 15060,
+    "super_box": 46278,
+    "fanatics": 100320,
+    "club_super": 83421,
+    "japan": 40088
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Autograph Red",
+   "set": "All Star Stitches Cards Autograph Parallel",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 38979,
+    "jumbo": 8245,
+    "value": 136896,
+    "fat_pack": 60000,
+    "hanger": 28446,
+    "super_box": 87414,
+    "fanatics": 200640,
+    "club_super": 161280,
+    "japan": 75165
+   }
+  },
+  {
+   "label": "All Star Stitches Cards Autograph Platinum",
+   "set": "All Star Stitches Cards Autograph Parallel",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 198792,
+    "jumbo": 39160,
+    "value": 684480,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "club_super": 806400,
+    "japan": 400880
+   }
+  },
+  {
+   "label": "Fanatics Authentic Redemption Cards",
+   "set": "Fanatics Authentic Redemption Cards",
+   "parallel": "",
+   "odds": {
+    "fanatics": 241
+   }
+  },
+  {
+   "label": "Oversized 2026 Base Card",
+   "set": "Oversized 2026 Base Card",
+   "parallel": "",
+   "odds": {
+    "super_box": 10
+   }
+  },
+  {
+   "label": "Oversized 1991 Topps Baseball Card",
+   "set": "Oversized 1991 Topps Baseball Card",
+   "parallel": "",
+   "odds": {
+    "club_super": 12
+   }
+  },
+  {
+   "label": "Companion Card",
+   "set": "Companion Card",
+   "parallel": "",
+   "odds": {
+    "super_box": 10
+   }
+  },
+  {
+   "label": "World Baseball Classic Highlights",
+   "set": "World Baseball Classic Highlights",
+   "parallel": "",
+   "odds": {
+    "japan": 8
+   }
+  },
+  {
+   "label": "World Baseball Classic Highlights Orange",
+   "set": "World Baseball Classic Highlights",
+   "parallel": "Orange",
+   "odds": {
+    "japan": 996
+   }
+  },
+  {
+   "label": "World Baseball Classic Highlights Black",
+   "set": "World Baseball Classic Highlights",
+   "parallel": "Black",
+   "odds": {
+    "japan": 2485
+   }
+  },
+  {
+   "label": "World Baseball Classic Highlights Red",
+   "set": "World Baseball Classic Highlights",
+   "parallel": "Red",
+   "odds": {
+    "japan": 4950
+   }
+  },
+  {
+   "label": "World Baseball Classic Highlights Foilfractor",
+   "set": "World Baseball Classic Highlights",
+   "parallel": "Foilfractor",
+   "odds": {
+    "japan": 24544
+   }
+  },
+  {
+   "label": "Strike Zone Heroes",
+   "set": "Strike Zone Heroes",
+   "parallel": "",
+   "odds": {
+    "japan": 8
+   }
+  },
+  {
+   "label": "Strike Zone Heroes Orange",
+   "set": "Strike Zone Heroes",
+   "parallel": "Orange",
+   "odds": {
+    "japan": 1992
+   }
+  },
+  {
+   "label": "Strike Zone Heroes Black",
+   "set": "Strike Zone Heroes",
+   "parallel": "Black",
+   "odds": {
+    "japan": 4950
+   }
+  },
+  {
+   "label": "Strike Zone Heroes Red",
+   "set": "Strike Zone Heroes",
+   "parallel": "Red",
+   "odds": {
+    "japan": 9858
+   }
+  },
+  {
+   "label": "Strike Zone Heroes Foilfractor",
+   "set": "Strike Zone Heroes",
+   "parallel": "Foilfractor",
+   "odds": {
+    "japan": 48106
+   }
+  },
+  {
+   "label": "2026 All Star Game Blue",
+   "set": "2026 All Star Game",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1982,
+    "jumbo": 484,
+    "value": 3225,
+    "fat_pack": 1083,
+    "hanger": 657,
+    "super_box": 2761,
+    "fanatics": 2768,
+    "club_super": 2814,
+    "japan": 3350
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 5359,
+    "jumbo": 1133,
+    "value": 19698,
+    "fat_pack": 8438,
+    "hanger": 3939,
+    "super_box": 20173,
+    "fanatics": 25080,
+    "club_super": 21600,
+    "japan": 10643
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Blue",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 15175,
+    "jumbo": 3197,
+    "value": 54759,
+    "fat_pack": 23479,
+    "hanger": 11131,
+    "super_box": 52448,
+    "fanatics": 66880,
+    "club_super": 60480,
+    "japan": 30066
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Green",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 18407,
+    "jumbo": 3884,
+    "value": 66779,
+    "fat_pack": 28422,
+    "hanger": 13475,
+    "super_box": 43707,
+    "fanatics": 80256,
+    "club_super": 73310,
+    "japan": 36444
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Gold",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 13079,
+    "jumbo": 2765,
+    "value": 48034,
+    "fat_pack": 20770,
+    "hanger": 9847,
+    "super_box": 37463,
+    "fanatics": 57326,
+    "club_super": 52592,
+    "japan": 26145
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Orange",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 21376,
+    "jumbo": 4519,
+    "value": 78227,
+    "fat_pack": 33750,
+    "hanger": 16001,
+    "super_box": 87414,
+    "fanatics": 100320,
+    "club_super": 86400,
+    "japan": 42952
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Black",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 50973,
+    "jumbo": 10680,
+    "value": 182528,
+    "fat_pack": 77143,
+    "hanger": 36573,
+    "super_box": 196680,
+    "fanatics": 200640,
+    "club_super": 201600,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Red",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 99396,
+    "jumbo": 21360,
+    "value": 342240,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 403200,
+    "japan": 200440
+   }
+  },
+  {
+   "label": "1991 Topps Baseball All-Star Autos Platinum",
+   "set": "1991 Topps Baseball All Star Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 496980,
+    "jumbo": 46992
+   }
+  },
+  {
+   "label": "World Champion Autographs",
+   "set": "World Champion Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 12701,
+    "value": 228160,
+    "fat_pack": 90000,
+    "hanger": 42668,
+    "super_box": 157344,
+    "fanatics": 401280,
+    "club_super": 241920,
+    "japan": 120264
+   }
+  },
+  {
+   "label": "World Champion Autographs Orange",
+   "set": "World Champion Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 116937,
+    "jumbo": 24733,
+    "value": 456320,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 262240,
+    "fanatics": 401280,
+    "club_super": 483840,
+    "japan": 240528
+   }
+  },
+  {
+   "label": "World Champion Autographs Black",
+   "set": "World Champion Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 67132,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "World Champion Autographs Red",
+   "set": "World Champion Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 662640,
+    "jumbo": 117480,
+    "value": 1368960,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 2419200,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "World Champion Autographs Platinum",
+   "set": "World Champion Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 1987920,
+    "jumbo": 469920
+   }
+  },
+  {
+   "label": "Postseason Performance Autographs",
+   "set": "Postseason Performance Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 13710,
+    "jumbo": 2883,
+    "value": 49781,
+    "fat_pack": 21600,
+    "hanger": 10241,
+    "super_box": 32780,
+    "fanatics": 66880,
+    "club_super": 54982,
+    "japan": 27333
+   }
+  },
+  {
+   "label": "Postseason Performance Autographs Orange",
+   "set": "Postseason Performance Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 27232,
+    "jumbo": 5731,
+    "value": 101405,
+    "fat_pack": 41539,
+    "hanger": 19693,
+    "super_box": 65560,
+    "fanatics": 133760,
+    "club_super": 109964,
+    "japan": 54666
+   }
+  },
+  {
+   "label": "Postseason Performance Autographs Black",
+   "set": "Postseason Performance Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 68549,
+    "jumbo": 14240,
+    "value": 248902,
+    "fat_pack": 108000,
+    "hanger": 51202,
+    "super_box": 157344,
+    "fanatics": 401280,
+    "club_super": 268800,
+    "japan": 133627
+   }
+  },
+  {
+   "label": "Postseason Performance Autographs Red",
+   "set": "Postseason Performance Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 132528,
+    "jumbo": 29370,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 85336,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 604800,
+    "japan": 300660
+   }
+  },
+  {
+   "label": "Postseason Performance Autographs Platinum",
+   "set": "Postseason Performance Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 662640,
+    "jumbo": 156640,
+    "value": 2737920,
+    "super_box": 786720,
+    "club_super": 2419200,
+    "japan": 1202640
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 21149,
+    "jumbo": 4476,
+    "value": 78227,
+    "fat_pack": 33750,
+    "hanger": 16001,
+    "super_box": 49170,
+    "fanatics": 100320,
+    "club_super": 86400,
+    "japan": 41471
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Gold",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 36144,
+    "jumbo": 7704,
+    "value": 136896,
+    "fat_pack": 60000,
+    "hanger": 25601,
+    "super_box": 87414,
+    "fanatics": 200640,
+    "club_super": 151200,
+    "japan": 70744
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Orange",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 12701,
+    "value": 210610,
+    "fat_pack": 90000,
+    "hanger": 42668,
+    "super_box": 157344,
+    "fanatics": 401280,
+    "club_super": 241920,
+    "japan": 120264
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Black",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 180720,
+    "jumbo": 31328,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 604800,
+    "japan": 300660
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Red",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 331320,
+    "jumbo": 67132,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "75 Years Of Topps Die Cut Autographs Platinum",
+   "set": "75 Years Of Topps Die Cut Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 1987920,
+    "jumbo": 234960,
+    "value": 2737920
+   }
+  },
+  {
+   "label": "75 Years Of Topps Baseball Autographs",
+   "set": "75 Years Of Topps Baseball Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 67132,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "75 Years Of Topps Baseball Autographs Platinum",
+   "set": "75 Years Of Topps Baseball Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 1987920,
+    "jumbo": 234960,
+    "value": 2737920
+   }
+  },
+  {
+   "label": "Major League Material Dual Auto",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 31555,
+    "jumbo": 6714,
+    "value": 119040,
+    "fat_pack": 49091,
+    "hanger": 23274,
+    "super_box": 71520,
+    "fanatics": 133760,
+    "club_super": 127327,
+    "japan": 63297
+   }
+  },
+  {
+   "label": "Major League Material Dual Auto Orange",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 60240,
+    "jumbo": 12701,
+    "value": 210610,
+    "fat_pack": 90000,
+    "hanger": 42668,
+    "super_box": 157344,
+    "fanatics": 401280,
+    "club_super": 241920,
+    "japan": 120264
+   }
+  },
+  {
+   "label": "Major League Material Dual Auto Black",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 141995,
+    "jumbo": 31328,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 604800,
+    "japan": 300660
+   }
+  },
+  {
+   "label": "Major League Material Dual Auto Red",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 283989,
+    "jumbo": 67132,
+    "value": 1368960,
+    "fat_pack": 540000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "club_super": 1209600,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "Major League Material Dual Auto Platinum",
+   "set": "Major League Material Dual Autograph Cards",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 993960,
+    "jumbo": 117480
+   }
+  },
+  {
+   "label": "Rounding The Bases Auto Relic",
+   "set": "Rounding The Bases Relic Autograph",
+   "parallel": "",
+   "odds": {
+    "hobby": 58469,
+    "jumbo": 12367,
+    "value": 210610,
+    "fat_pack": 90000,
+    "hanger": 42668,
+    "super_box": 131120,
+    "fanatics": 401280,
+    "club_super": 241920,
+    "japan": 120264
+   }
+  },
+  {
+   "label": "Rounding The Bases Auto Relic Black",
+   "set": "Rounding The Bases Relic Autograph",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 110440,
+    "jumbo": 23496,
+    "value": 391132,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 262240,
+    "fanatics": 401280,
+    "club_super": 483840,
+    "japan": 240528
+   }
+  },
+  {
+   "label": "Rounding The Bases Auto Relic Red",
+   "set": "Rounding The Bases Relic Autograph",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 220880,
+    "jumbo": 46992,
+    "value": 912640,
+    "fat_pack": 540000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "club_super": 806400,
+    "japan": 400880
+   }
+  },
+  {
+   "label": "Rounding The Bases Auto Relic Platinum",
+   "set": "Rounding The Bases Relic Autograph",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 993960,
+    "jumbo": 78320
+   }
+  },
+  {
+   "label": "City Connect Swatch Auto Relic",
+   "set": "City Connect Autograph Relic",
+   "parallel": "",
+   "odds": {
+    "hobby": 12993,
+    "jumbo": 2749,
+    "value": 48034,
+    "fat_pack": 20000,
+    "hanger": 9482,
+    "super_box": 31469,
+    "fanatics": 57326,
+    "club_super": 52592,
+    "japan": 25589
+   }
+  },
+  {
+   "label": "City Connect Swatch Auto Relic Gold",
+   "set": "City Connect Autograph Relic",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 25487,
+    "jumbo": 5402,
+    "value": 94412,
+    "fat_pack": 41539,
+    "hanger": 18287,
+    "super_box": 60517,
+    "fanatics": 133760,
+    "club_super": 105183,
+    "japan": 50110
+   }
+  },
+  {
+   "label": "City Connect Swatch Auto Relic Orange",
+   "set": "City Connect Autograph Relic",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 50973,
+    "jumbo": 10680,
+    "value": 182528,
+    "fat_pack": 77143,
+    "hanger": 36573,
+    "super_box": 112389,
+    "fanatics": 200640,
+    "club_super": 201600,
+    "japan": 100220
+   }
+  },
+  {
+   "label": "City Connect Swatch Auto Relic Black",
+   "set": "City Connect Autograph Relic",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 124245,
+    "jumbo": 26107,
+    "value": 456320,
+    "fat_pack": 180000,
+    "hanger": 85336,
+    "super_box": 393360,
+    "fanatics": 401280,
+    "club_super": 483840,
+    "japan": 240528
+   }
+  },
+  {
+   "label": "City Connect Swatch Auto Relic Red",
+   "set": "City Connect Autograph Relic",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 220880,
+    "jumbo": 46992,
+    "value": 912640,
+    "fat_pack": 540000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "club_super": 806400,
+    "japan": 400880
+   }
+  },
+  {
+   "label": "City Connect Swatch Auto Relic Platinum",
+   "set": "City Connect Autograph Relic",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 993960,
+    "jumbo": 78320
+   }
+  },
+  {
+   "label": "USA 250 Patch Relic Redemption Card",
+   "set": "USA 250 Patch Relic Redemptions",
+   "parallel": "Card",
+   "odds": {
+    "hobby": 19115,
+    "jumbo": 4392,
+    "value": 78227,
+    "fat_pack": 31765,
+    "hanger": 16001,
+    "super_box": 49170,
+    "fanatics": 100320,
+    "club_super": 83421,
+    "japan": 41471
+   }
+  },
+  {
+   "label": "Iconic Buyback Redemption Cards",
+   "set": "Iconic Buyback Redemptions",
+   "parallel": "",
+   "odds": {
+    "hobby": 248490,
+    "jumbo": 67132,
+    "value": 1368960,
+    "fat_pack": 270000,
+    "hanger": 256008,
+    "super_box": 786720,
+    "fanatics": 401280,
+    "club_super": 806400,
+    "japan": 601320
+   }
+  },
+  {
+   "label": "Topps 75th Anniversary Gifts Redemption Cards",
+   "set": "Topps 75th Anniversary Gifts Redemption Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 79517,
+    "jumbo": 18797,
+    "value": 547584,
+    "fat_pack": 270000,
+    "hanger": 128004,
+    "super_box": 393360,
+    "club_super": 806400,
+    "japan": 300660
+   }
+  }
+ ]
+}

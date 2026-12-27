@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-bowman-chrome-sapphire-baseball-checklist",
+ "product_label": "2026 Bowman Chrome Baseball Sapphire Edition",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Base Cards Yellow Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Yellow Sapphire",
+   "odds": {
+    "hobby": 14
+   }
+  },
+  {
+   "label": "Base Cards Gold Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 21
+   }
+  },
+  {
+   "label": "Base Cards White Sapphire Parallel",
+   "set": "Base",
+   "parallel": "White Sapphire",
+   "odds": {
+    "hobby": 34
+   }
+  },
+  {
+   "label": "Base Cards Orange Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 41
+   }
+  },
+  {
+   "label": "Base Cards Black Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 102
+   }
+  },
+  {
+   "label": "Base Cards Red Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 203
+   }
+  },
+  {
+   "label": "Base Cards Papradascha Sapphire Parallel",
+   "set": "Base",
+   "parallel": "Papradascha Sapphire",
+   "odds": {
+    "hobby": 1011
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Yellow Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Yellow Sapphire",
+   "odds": {
+    "hobby": 14
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Gold Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 21
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects White Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "White Sapphire",
+   "odds": {
+    "hobby": 34
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Orange Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 41
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Black Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 102
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Red Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 203
+   }
+  },
+  {
+   "label": "Bowman Chrome Prospects Papradascha Sapphire Parallel",
+   "set": "Base - Chrome Prospects",
+   "parallel": "Papradascha Sapphire",
+   "odds": {
+    "hobby": 1011
+   }
+  },
+  {
+   "label": "Base Cards Image Variations Sapphire Base",
+   "set": "Base Cards Image Variations",
+   "parallel": "Sapphire Base",
+   "odds": {
+    "hobby": 27
+   }
+  },
+  {
+   "label": "Base Cards Image Variations Gold Sapphire Parallel",
+   "set": "Base Cards Image Variations",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 105
+   }
+  },
+  {
+   "label": "Base Cards Image Variations Orange Sapphire Parallel",
+   "set": "Base Cards Image Variations",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 210
+   }
+  },
+  {
+   "label": "Base Cards Image Variations Red Sapphire Parallel",
+   "set": "Base Cards Image Variations",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 1053
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs Green Sapphire Parallel",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "Green Sapphire",
+   "odds": {
+    "hobby": 32
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs Gold Sapphire Parallel",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "Gold Sapphire",
+   "odds": {
+    "hobby": 63
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs Orange Sapphire Parallel",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 125
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs Black Sapphire Parallel",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "Black Sapphire",
+   "odds": {
+    "hobby": 308
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs Red Sapphire Parallel",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 618
+   }
+  },
+  {
+   "label": "Bowman Sapphire Chrome Prospects Autographs Papradascha Sapphire Parallel",
+   "set": "Bowman Sapphire Chrome Prospects Autographs",
+   "parallel": "Papradascha Sapphire",
+   "odds": {
+    "hobby": 2972
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Base",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Base",
+   "odds": {
+    "hobby": 156
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Orange Sapphire Parallel",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Orange Sapphire",
+   "odds": {
+    "hobby": 374
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Red Sapphire Parallel",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Red Sapphire",
+   "odds": {
+    "hobby": 1866
+   }
+  },
+  {
+   "label": "Sapphire Selections Autographs Superfractor Parallel",
+   "set": "Sapphire Selections Autographs",
+   "parallel": "Superfractor",
+   "odds": {
+    "hobby": 9326
+   }
+  },
+  {
+   "label": "Hidden Gems Emerald",
+   "set": "Hidden Gems",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 421
+   }
+  },
+  {
+   "label": "Hidden Gems Onyx Parallel",
+   "set": "Hidden Gems",
+   "parallel": "Onyx",
+   "odds": {
+    "hobby": 2150
+   }
+  },
+  {
+   "label": "Hidden Gems Ruby Parallel",
+   "set": "Hidden Gems",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 4593
+   }
+  },
+  {
+   "label": "Hidden Gems Padparadascha Parallel",
+   "set": "Hidden Gems",
+   "parallel": "Padparadascha",
+   "odds": {
+    "hobby": 50520
+   }
+  }
+ ]
+}

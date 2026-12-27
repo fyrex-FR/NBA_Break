@@ -1,0 +1,1459 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-museum-collection-baseball-checklist",
+ "product_label": "2026 Topps Museum Collection Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 1
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base",
+   "set": "Base Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Base Gold",
+   "set": "Base Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2
+   }
+  },
+  {
+   "label": "Base Pink Sapphire",
+   "set": "Base Cards",
+   "parallel": "Pink Sapphire",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base Sapphire",
+   "set": "Base Cards",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 4
+   }
+  },
+  {
+   "label": "Base Amethyst",
+   "set": "Base Cards",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Base Ruby",
+   "set": "Base Cards",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Base Amber",
+   "set": "Base Cards",
+   "parallel": "Amber",
+   "odds": {
+    "hobby": 8
+   }
+  },
+  {
+   "label": "Base Turquioise",
+   "set": "Base Cards",
+   "parallel": "Turquioise",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Base Blue Topaz",
+   "set": "Base Cards",
+   "parallel": "Blue Topaz",
+   "odds": {
+    "hobby": 19
+   }
+  },
+  {
+   "label": "Base Black Diamond",
+   "set": "Base Cards",
+   "parallel": "Black Diamond",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Base Diamond",
+   "set": "Base Cards",
+   "parallel": "Diamond",
+   "odds": {
+    "hobby": 91
+   }
+  },
+  {
+   "label": "Base Emerald",
+   "set": "Base Cards",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 456
+   }
+  },
+  {
+   "label": "Base Printing Plates",
+   "set": "Base Cards",
+   "parallel": "Printing Plates",
+   "odds": {
+    "hobby": 114
+   }
+  },
+  {
+   "label": "Meaningful Material Relics",
+   "set": "Meaningful Material Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 7
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Copper",
+   "set": "Meaningful Material Relics",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 9
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Gold",
+   "set": "Meaningful Material Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Sapphire",
+   "set": "Meaningful Material Relics",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 18
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Amethyst",
+   "set": "Meaningful Material Relics",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 26
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Ruby",
+   "set": "Meaningful Material Relics",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 44
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Black Diamond",
+   "set": "Meaningful Material Relics",
+   "parallel": "Black Diamond",
+   "odds": {
+    "hobby": 65
+   }
+  },
+  {
+   "label": "Meaningful Material Relics Emerald",
+   "set": "Meaningful Material Relics",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 654
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Relics",
+   "set": "Momentous Material Jumbo Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Relics Sapphire",
+   "set": "Momentous Material Jumbo Relics",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 38
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Relics Gold",
+   "set": "Momentous Material Jumbo Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 81
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Relics Ruby",
+   "set": "Momentous Material Jumbo Relics",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 145
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Relics Emerald",
+   "set": "Momentous Material Jumbo Relics",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 626
+   }
+  },
+  {
+   "label": "Museum Memorabilia",
+   "set": "Museum Memorabilia I",
+   "parallel": "",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Museum Memorabilia Jersey Number",
+   "set": "Museum Memorabilia I",
+   "parallel": "Jersey Number",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Museum Memorabilia Team Logo",
+   "set": "Museum Memorabilia I",
+   "parallel": "Team Logo",
+   "odds": {
+    "hobby": 57
+   }
+  },
+  {
+   "label": "Museum Memorabilia Sleeve Patch",
+   "set": "Museum Memorabilia I",
+   "parallel": "Sleeve Patch",
+   "odds": {
+    "hobby": 255
+   }
+  },
+  {
+   "label": "Museum Memorabilia MLB Silhouetted Batter",
+   "set": "Museum Memorabilia I",
+   "parallel": "MLB Silhouetted Batter",
+   "odds": {
+    "hobby": 256
+   }
+  },
+  {
+   "label": "Museum Memorabilia Laundry Tag",
+   "set": "Museum Memorabilia I",
+   "parallel": "Laundry Tag",
+   "odds": {
+    "hobby": 245
+   }
+  },
+  {
+   "label": "Museum Memorabilia",
+   "set": "Museum Memorabilia II",
+   "parallel": "",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Museum Memorabilia Jersey Number",
+   "set": "Museum Memorabilia II",
+   "parallel": "Jersey Number",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Museum Memorabilia Team Logo",
+   "set": "Museum Memorabilia II",
+   "parallel": "Team Logo",
+   "odds": {
+    "hobby": 57
+   }
+  },
+  {
+   "label": "Museum Memorabilia Sleeve Patch",
+   "set": "Museum Memorabilia II",
+   "parallel": "Sleeve Patch",
+   "odds": {
+    "hobby": 255
+   }
+  },
+  {
+   "label": "Museum Memorabilia MLB Silhouetted Batter",
+   "set": "Museum Memorabilia II",
+   "parallel": "MLB Silhouetted Batter",
+   "odds": {
+    "hobby": 256
+   }
+  },
+  {
+   "label": "Museum Memorabilia Laundry Tag",
+   "set": "Museum Memorabilia II",
+   "parallel": "Laundry Tag",
+   "odds": {
+    "hobby": 245
+   }
+  },
+  {
+   "label": "Jumbo Bat Nameplate Relics",
+   "set": "Jumbo Lumber Bat Nameplate Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 438
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 64
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics Copper",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 94
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics Gold",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 119
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics Sapphire",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 212
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics Amethyst",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 278
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics Ruby",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 556
+   }
+  },
+  {
+   "label": "Dual-Player Primary Pieces Dual Relics Emerald",
+   "set": "Dual Player Primary Pieces Dual Relics",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 4442
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "",
+   "odds": {
+    "hobby": 180
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends Copper",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 186
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends Gold",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 178
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends Sapphire",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 297
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends Amethyst",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 445
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends Ruby",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 889
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Dual Relics Legends Emerald",
+   "set": "Single Player Primary Pieces Dual Relics Legends",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 4442
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics Copper",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics Gold",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 20
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics Sapphire",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics Amethyst",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 49
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics Ruby",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 97
+   }
+  },
+  {
+   "label": "Single-Player Primary Pieces Triple Relics Emerald",
+   "set": "Single Player Primary Pieces Triple Relics",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 973
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 50
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics Copper",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 69
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics Gold",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 103
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics Sapphire",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 194
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics Amethyst",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 247
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics Ruby",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 494
+   }
+  },
+  {
+   "label": "Three-Player Primary Pieces Triple Relics Emerald",
+   "set": "Three Player Primary Pieces Triple Relics",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 4442
+   }
+  },
+  {
+   "label": "Archival Autographs",
+   "set": "Archival Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 4
+   }
+  },
+  {
+   "label": "Archival Autographs Gold",
+   "set": "Archival Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5
+   }
+  },
+  {
+   "label": "Archival Autographs Pink Sapphire",
+   "set": "Archival Autographs",
+   "parallel": "Pink Sapphire",
+   "odds": {
+    "hobby": 8
+   }
+  },
+  {
+   "label": "Archival Autographs Sapphire",
+   "set": "Archival Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 14
+   }
+  },
+  {
+   "label": "Archival Autographs Amethyst",
+   "set": "Archival Autographs",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 27
+   }
+  },
+  {
+   "label": "Archival Autographs Ruby",
+   "set": "Archival Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 33
+   }
+  },
+  {
+   "label": "Archival Autographs Blue Topaz",
+   "set": "Archival Autographs",
+   "parallel": "Blue Topaz",
+   "odds": {
+    "hobby": 45
+   }
+  },
+  {
+   "label": "Archival Autographs Black",
+   "set": "Archival Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 66
+   }
+  },
+  {
+   "label": "Archival Autographs Emerald",
+   "set": "Archival Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 674
+   }
+  },
+  {
+   "label": "Retrospective Signatures",
+   "set": "Retrospective Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Retrospective Signatures Gold",
+   "set": "Retrospective Signatures",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 23
+   }
+  },
+  {
+   "label": "Retrospective Signatures Pink Sapphire",
+   "set": "Retrospective Signatures",
+   "parallel": "Pink Sapphire",
+   "odds": {
+    "hobby": 45
+   }
+  },
+  {
+   "label": "Retrospective Signatures Sapphire",
+   "set": "Retrospective Signatures",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 64
+   }
+  },
+  {
+   "label": "Retrospective Signatures Amethyst",
+   "set": "Retrospective Signatures",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 89
+   }
+  },
+  {
+   "label": "Retrospective Signatures Ruby",
+   "set": "Retrospective Signatures",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 112
+   }
+  },
+  {
+   "label": "Retrospective Signatures Blue Topaz",
+   "set": "Retrospective Signatures",
+   "parallel": "Blue Topaz",
+   "odds": {
+    "hobby": 151
+   }
+  },
+  {
+   "label": "Retrospective Signatures Black",
+   "set": "Retrospective Signatures",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 223
+   }
+  },
+  {
+   "label": "Retrospective Signatures Emerald",
+   "set": "Retrospective Signatures",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 2221
+   }
+  },
+  {
+   "label": "Atelier Autographed Book",
+   "set": "Atelier Autographed Book Cards",
+   "parallel": "",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Atelier Autographed Book Sapphire",
+   "set": "Atelier Autographed Book Cards",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 76
+   }
+  },
+  {
+   "label": "Atelier Autographed Book Gold",
+   "set": "Atelier Autographed Book Cards",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 149
+   }
+  },
+  {
+   "label": "Atelier Autographed Book Ruby",
+   "set": "Atelier Autographed Book Cards",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 297
+   }
+  },
+  {
+   "label": "Atelier Autographed Book Emerald",
+   "set": "Atelier Autographed Book Cards",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 1481
+   }
+  },
+  {
+   "label": "Dual On-Card Autographs Sapphire",
+   "set": "Dual On Card Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 823
+   }
+  },
+  {
+   "label": "Dual On-Card Autographs Gold",
+   "set": "Dual On Card Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 577
+   }
+  },
+  {
+   "label": "Dual On-Card Autographs Ruby",
+   "set": "Dual On Card Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 1201
+   }
+  },
+  {
+   "label": "Dual On-Card Autographs Emerald",
+   "set": "Dual On Card Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 5553
+   }
+  },
+  {
+   "label": "Pastime Portraits",
+   "set": "Pastime Portraits",
+   "parallel": "",
+   "odds": {
+    "hobby": 104
+   }
+  },
+  {
+   "label": "Pastime Portraits Sapphire",
+   "set": "Pastime Portraits",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 223
+   }
+  },
+  {
+   "label": "Pastime Portraits Gold",
+   "set": "Pastime Portraits",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 556
+   }
+  },
+  {
+   "label": "Pastime Portraits Ruby",
+   "set": "Pastime Portraits",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 1111
+   }
+  },
+  {
+   "label": "Pastime Portraits Emerald",
+   "set": "Pastime Portraits",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 5553
+   }
+  },
+  {
+   "label": "Showpieces",
+   "set": "Showpieces",
+   "parallel": "",
+   "odds": {
+    "hobby": 13
+   }
+  },
+  {
+   "label": "Showpieces Sapphire",
+   "set": "Showpieces",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 47
+   }
+  },
+  {
+   "label": "Showpieces Gold",
+   "set": "Showpieces",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 110
+   }
+  },
+  {
+   "label": "Showpieces Ruby",
+   "set": "Showpieces",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 218
+   }
+  },
+  {
+   "label": "Showpieces Emerald",
+   "set": "Showpieces",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 1094
+   }
+  },
+  {
+   "label": "Framed Hall of Fame Autographs Bronze Frame",
+   "set": "Framed Hall Of Fame Autographs",
+   "parallel": "Bronze Frame",
+   "odds": {
+    "hobby": 458
+   }
+  },
+  {
+   "label": "Framed Hall of Fame Autographs Silver Frame",
+   "set": "Framed Hall Of Fame Autographs",
+   "parallel": "Silver Frame",
+   "odds": {
+    "hobby": 889
+   }
+  },
+  {
+   "label": "Framed Hall of Fame Autographs Gold Frame",
+   "set": "Framed Hall Of Fame Autographs",
+   "parallel": "Gold Frame",
+   "odds": {
+    "hobby": 2221
+   }
+  },
+  {
+   "label": "Framed Hall of Fame Autographs Black Frame",
+   "set": "Framed Hall Of Fame Autographs",
+   "parallel": "Black Frame",
+   "odds": {
+    "hobby": 4442
+   }
+  },
+  {
+   "label": "Framed Hall of Fame Autographs Wood Frame",
+   "set": "Framed Hall Of Fame Autographs",
+   "parallel": "Wood Frame",
+   "odds": {
+    "hobby": 22210
+   }
+  },
+  {
+   "label": "Museum Framed Autographs Bronze Frame",
+   "set": "Museum Framed Autographs",
+   "parallel": "Bronze Frame",
+   "odds": {
+    "hobby": 21
+   }
+  },
+  {
+   "label": "Museum Framed Autographs Silver Frame",
+   "set": "Museum Framed Autographs",
+   "parallel": "Silver Frame",
+   "odds": {
+    "hobby": 33
+   }
+  },
+  {
+   "label": "Museum Framed Autographs Gold Frame",
+   "set": "Museum Framed Autographs",
+   "parallel": "Gold Frame",
+   "odds": {
+    "hobby": 65
+   }
+  },
+  {
+   "label": "Museum Framed Autographs Black Frame",
+   "set": "Museum Framed Autographs",
+   "parallel": "Black Frame",
+   "odds": {
+    "hobby": 129
+   }
+  },
+  {
+   "label": "Museum Framed Autographs Wood Frame",
+   "set": "Museum Framed Autographs",
+   "parallel": "Wood Frame",
+   "odds": {
+    "hobby": 600
+   }
+  },
+  {
+   "label": "Museum Framed Autograph Relic Bronze Frame",
+   "set": "Museum Framed Autograph Relics",
+   "parallel": "Bronze Frame",
+   "odds": {
+    "hobby": 22
+   }
+  },
+  {
+   "label": "Museum Framed Autograph Relic Silver Frame",
+   "set": "Museum Framed Autograph Relics",
+   "parallel": "ilver Frame",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Museum Framed Autograph Relic Gold Frame",
+   "set": "Museum Framed Autograph Relics",
+   "parallel": "Gold Frame",
+   "odds": {
+    "hobby": 118
+   }
+  },
+  {
+   "label": "Museum Framed Autograph Relic Black Frame",
+   "set": "Museum Framed Autograph Relics",
+   "parallel": "Black Frame",
+   "odds": {
+    "hobby": 275
+   }
+  },
+  {
+   "label": "Museum Framed Autograph Relic Wood Frame",
+   "set": "Museum Framed Autograph Relics",
+   "parallel": "Wood Frame",
+   "odds": {
+    "hobby": 1216
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Patch Autographs",
+   "set": "Momentous Material Jumbo Patch Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 44
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Patch Autographs Gold",
+   "set": "Momentous Material Jumbo Patch Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 52
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Patch Autographs Amethyst",
+   "set": "Momentous Material Jumbo Patch Autographs",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 76
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Patch Autographs Ruby",
+   "set": "Momentous Material Jumbo Patch Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 133
+   }
+  },
+  {
+   "label": "Momentous Material Jumbo Patch Autographs Emerald",
+   "set": "Momentous Material Jumbo Patch Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 547
+   }
+  },
+  {
+   "label": "Momentous Material Dual Jumbo Patch Autograph Book",
+   "set": "Momentous Material Dual Jumbo Patch Autograph Book",
+   "parallel": "",
+   "odds": {
+    "hobby": 168
+   }
+  },
+  {
+   "label": "Momentous Material Dual Jumbo Patch Autograph Book Gold",
+   "set": "Momentous Material Dual Jumbo Patch Autograph Book",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 299
+   }
+  },
+  {
+   "label": "Momentous Material Dual Jumbo Patch Autograph Book Emerald",
+   "set": "Momentous Material Dual Jumbo Patch Autograph Book",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 1389
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 178
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Copper",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 182
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Pink Sapphire",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Pink Sapphire",
+   "odds": {
+    "hobby": 247
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Gold",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 217
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Sapphire",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 287
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Amethyst",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 424
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Ruby",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 808
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Black Diamond",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Black Diamond",
+   "odds": {
+    "hobby": 1389
+   }
+  },
+  {
+   "label": "Dual-Player Signature Swatches Dual Relic Autographs Emerald",
+   "set": "Dual Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 4442
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 6
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Copper",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Pink Sapphire",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Pink Sapphire",
+   "odds": {
+    "hobby": 11
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Gold",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Sapphire",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 33
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Amethyst",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 41
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Ruby",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 54
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Black Diamond",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Black Diamond",
+   "odds": {
+    "hobby": 81
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Dual Relic Autographs Emerald",
+   "set": "Single Player Signature Swatches Dual Relic Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 826
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 25
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Copper",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Copper",
+   "odds": {
+    "hobby": 22
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Pink Sapphire",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Pink Sapphire",
+   "odds": {
+    "hobby": 26
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Gold",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 39
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Sapphire",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 77
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Amethyst",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Amethyst",
+   "odds": {
+    "hobby": 93
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Ruby",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 124
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Black Diamond",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Black Diamond",
+   "odds": {
+    "hobby": 179
+   }
+  },
+  {
+   "label": "Single-Player Signature Swatches Triple Relic Autographs Emerald",
+   "set": "Single Player Signature Swatches Triple Relic Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 1851
+   }
+  },
+  {
+   "label": "Autographed Jumbo Lumber Bat Relics",
+   "set": "Autographed Jumbo Lumber Bat Relics",
+   "parallel": "",
+   "odds": {
+    "hobby": 59
+   }
+  },
+  {
+   "label": "Autographed Jumbo Lumber Bat Relics Gold",
+   "set": "Autographed Jumbo Lumber Bat Relics",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 110
+   }
+  },
+  {
+   "label": "Autographed Jumbo Lumber Bat Relics Ruby",
+   "set": "Autographed Jumbo Lumber Bat Relics",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 215
+   }
+  },
+  {
+   "label": "Autographed Jumbo Lumber Bat Relics Emerald",
+   "set": "Autographed Jumbo Lumber Bat Relics",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 952
+   }
+  },
+  {
+   "label": "Lifetime Members Relic Autographs",
+   "set": "Lifetime Members Relic Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 67
+   }
+  },
+  {
+   "label": "Lifetime Members Relic Autographs Sapphire",
+   "set": "Lifetime Members Relic Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 107
+   }
+  },
+  {
+   "label": "Lifetime Members Relic Autographs Gold",
+   "set": "Lifetime Members Relic Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 174
+   }
+  },
+  {
+   "label": "Lifetime Members Relic Autographs Ruby",
+   "set": "Lifetime Members Relic Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 325
+   }
+  },
+  {
+   "label": "Lifetime Members Relic Autographs Emerald",
+   "set": "Lifetime Members Relic Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 1287
+   }
+  },
+  {
+   "label": "Written in History Relic Autographs",
+   "set": "Written In History Relic Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 146
+   }
+  },
+  {
+   "label": "Written in History Relic Autographs Sapphire",
+   "set": "Written In History Relic Autographs",
+   "parallel": "Sapphire",
+   "odds": {
+    "hobby": 237
+   }
+  },
+  {
+   "label": "Written in History Relic Autographs Gold",
+   "set": "Written In History Relic Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 449
+   }
+  },
+  {
+   "label": "Written in History Relic Autographs Ruby",
+   "set": "Written In History Relic Autographs",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 808
+   }
+  },
+  {
+   "label": "Written in History Relic Autographs Emerald",
+   "set": "Written In History Relic Autographs",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 3702
+   }
+  },
+  {
+   "label": "Dual Autographed Jumbo Lumber Bat Relics Book",
+   "set": "Dual Autographed Jumbo Lumber Bat Relic Book",
+   "parallel": "",
+   "odds": {
+    "hobby": 245
+   }
+  },
+  {
+   "label": "Dual Autographed Jumbo Lumber Bat Relics Book Ruby",
+   "set": "Dual Autographed Jumbo Lumber Bat Relic Book",
+   "parallel": "Ruby",
+   "odds": {
+    "hobby": 445
+   }
+  },
+  {
+   "label": "Dual Autographed Jumbo Lumber Bat Relics Book Emerald",
+   "set": "Dual Autographed Jumbo Lumber Bat Relic Book",
+   "parallel": "Emerald",
+   "odds": {
+    "hobby": 1777
+   }
+  },
+  {
+   "label": "Museum Framed Dual Autograph Relic Book",
+   "set": "Museum Framed Dual Autograph Relic Book",
+   "parallel": "",
+   "odds": {
+    "hobby": 307
+   }
+  },
+  {
+   "label": "Museum Framed Dual Autograph Relic Book Gold",
+   "set": "Museum Framed Dual Autograph Relic Book",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 458
+   }
+  },
+  {
+   "label": "Museum Framed Dual Autograph Relic Book Holo Silver",
+   "set": "Museum Framed Dual Autograph Relic Book",
+   "parallel": "Holo Silver",
+   "odds": {
+    "hobby": 1010
+   }
+  },
+  {
+   "label": "Museum Framed Dual Autograph Relic Book Holo Gold",
+   "set": "Museum Framed Dual Autograph Relic Book",
+   "parallel": "Holo Gold",
+   "odds": {
+    "hobby": 4039
+   }
+  },
+  {
+   "label": "Canvas Collection Museum Murals",
+   "set": "Canvas Collection Museum Murals",
+   "parallel": "",
+   "odds": {
+    "hobby": 304
+   }
+  },
+  {
+   "label": "Canvas Collection Originals",
+   "set": "Canvas Collection Originals",
+   "parallel": "",
+   "odds": {
+    "hobby": 46
+   }
+  },
+  {
+   "label": "Canvas Collection Originals Iconic Sketches",
+   "set": "Canvas Collection Originals",
+   "parallel": "Iconic Sketches",
+   "odds": {
+    "hobby": 2188
+   }
+  },
+  {
+   "label": "Canvas Collection Originals Player Autographs",
+   "set": "Canvas Collection Original Player Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 4442
+   }
+  },
+  {
+   "label": "Faces of Greatness",
+   "set": "Faces of Greatness",
+   "parallel": "",
+   "odds": {
+    "hobby": 4376
+   }
+  }
+ ]
+}

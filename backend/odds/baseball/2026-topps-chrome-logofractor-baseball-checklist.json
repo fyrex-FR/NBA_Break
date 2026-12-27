@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-chrome-logofractor-baseball-checklist",
+ "product_label": "2026 Topps Chrome Baseball Logofractor Edition",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 6
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Cards MLB Logofractor",
+   "set": "Base",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 1
+   }
+  },
+  {
+   "label": "Base Cards Pink MLB Logofractor",
+   "set": "Base",
+   "parallel": "Pink MLB Logofractor",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "Base Cards Blue MLB Logofractor",
+   "set": "Base",
+   "parallel": "Blue MLB Logofractor",
+   "odds": {
+    "hobby": 16
+   }
+  },
+  {
+   "label": "Base Cards Green MLB Logofractor",
+   "set": "Base",
+   "parallel": "Green MLB Logofractor",
+   "odds": {
+    "hobby": 24
+   }
+  },
+  {
+   "label": "Base Cards Purple MLB Logofractor",
+   "set": "Base",
+   "parallel": "Purple MLB Logofractor",
+   "odds": {
+    "hobby": 31
+   }
+  },
+  {
+   "label": "Base Cards Gold MLB Logofractor",
+   "set": "Base",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 47
+   }
+  },
+  {
+   "label": "Base Cards Orange MLB Logofractor",
+   "set": "Base",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 93
+   }
+  },
+  {
+   "label": "Base Cards Black MLB Logofractor",
+   "set": "Base",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 232
+   }
+  },
+  {
+   "label": "Base Cards Red MLB Logofractor",
+   "set": "Base",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 463
+   }
+  },
+  {
+   "label": "Base Cards Rose Gold MLB Logofractor",
+   "set": "Base",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 2286
+   }
+  },
+  {
+   "label": "Base Card Image Variations MLB Logofractor",
+   "set": "Base Cards Image Variations",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 70
+   }
+  },
+  {
+   "label": "Base Card Image Variations Gold MLB Logofractor",
+   "set": "Base Cards Image Variations",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 279
+   }
+  },
+  {
+   "label": "Base Card Image Variations Orange MLB Logofractor",
+   "set": "Base Cards Image Variations",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 557
+   }
+  },
+  {
+   "label": "Base Card Image Variations Black MLB Logofractor",
+   "set": "Base Cards Image Variations",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 1389
+   }
+  },
+  {
+   "label": "Base Card Image Variations Red MLB Logofractor",
+   "set": "Base Cards Image Variations",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 2766
+   }
+  },
+  {
+   "label": "Base Card Image Variations Rose Gold MLB Logofractor",
+   "set": "Base Cards Image Variations",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 13715
+   }
+  },
+  {
+   "label": "1991 Topps Baseball MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 10
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Green MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Green MLB Logofractor",
+   "odds": {
+    "hobby": 235
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Purple MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Purple MLB Logofractor",
+   "odds": {
+    "hobby": 310
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Gold MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 464
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Orange MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 926
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Black MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 2310
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Red MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 4572
+   }
+  },
+  {
+   "label": "1991 Topps Baseball Rose Gold MLB Logofractor",
+   "set": "1991 Topps Baseball",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 22400
+   }
+  },
+  {
+   "label": "Big Ticket Players MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Big Ticket Players Green MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Green MLB Logofractor",
+   "odds": {
+    "hobby": 282
+   }
+  },
+  {
+   "label": "Big Ticket Players Purple MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Purple MLB Logofractor",
+   "odds": {
+    "hobby": 371
+   }
+  },
+  {
+   "label": "Big Ticket Players Gold MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 557
+   }
+  },
+  {
+   "label": "Big Ticket Players Orange MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 1113
+   }
+  },
+  {
+   "label": "Big Ticket Players Black MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 2766
+   }
+  },
+  {
+   "label": "Big Ticket Players Red MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 5509
+   }
+  },
+  {
+   "label": "Big Ticket Players Rose Gold MLB Logofractor",
+   "set": "Big Ticket Players",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 26880
+   }
+  },
+  {
+   "label": "Future Stars MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Future Stars Green MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Green MLB Logofractor",
+   "odds": {
+    "hobby": 702
+   }
+  },
+  {
+   "label": "Future Stars Purple MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Purple MLB Logofractor",
+   "odds": {
+    "hobby": 926
+   }
+  },
+  {
+   "label": "Future Stars Gold MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 1389
+   }
+  },
+  {
+   "label": "Future Stars Orange MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 2766
+   }
+  },
+  {
+   "label": "Future Stars Black MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 6858
+   }
+  },
+  {
+   "label": "Future Stars Red MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 13715
+   }
+  },
+  {
+   "label": "Future Stars Rose Gold MLB Logofractor",
+   "set": "Future Stars",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 67200
+   }
+  },
+  {
+   "label": "Perspectives MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 30
+   }
+  },
+  {
+   "label": "Perspectives Green MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Green MLB Logofractor",
+   "odds": {
+    "hobby": 702
+   }
+  },
+  {
+   "label": "Perspectives Purple MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Purple MLB Logofractor",
+   "odds": {
+    "hobby": 926
+   }
+  },
+  {
+   "label": "Perspectives Gold MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 1389
+   }
+  },
+  {
+   "label": "Perspectives Orange MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 2766
+   }
+  },
+  {
+   "label": "Perspectives Black MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 6858
+   }
+  },
+  {
+   "label": "Perspectives Red MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 13715
+   }
+  },
+  {
+   "label": "Perspectives Rose Gold MLB Logofractor",
+   "set": "Perspectives",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 67200
+   }
+  },
+  {
+   "label": "Wrecking Crew MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "MLB Logofractor",
+   "odds": {
+    "hobby": 12
+   }
+  },
+  {
+   "label": "Wrecking Crew Green MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Green MLB Logofractor",
+   "odds": {
+    "hobby": 282
+   }
+  },
+  {
+   "label": "Wrecking Crew Purple MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Purple MLB Logofractor",
+   "odds": {
+    "hobby": 371
+   }
+  },
+  {
+   "label": "Wrecking Crew Gold MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Gold MLB Logofractor",
+   "odds": {
+    "hobby": 557
+   }
+  },
+  {
+   "label": "Wrecking Crew Orange MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Orange MLB Logofractor",
+   "odds": {
+    "hobby": 1113
+   }
+  },
+  {
+   "label": "Wrecking Crew Black MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Black MLB Logofractor",
+   "odds": {
+    "hobby": 2766
+   }
+  },
+  {
+   "label": "Wrecking Crew Red MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Red MLB Logofractor",
+   "odds": {
+    "hobby": 5509
+   }
+  },
+  {
+   "label": "Wrecking Crew Rose Gold MLB Logofractor",
+   "set": "Wrecking Crew",
+   "parallel": "Rose Gold MLB Logofractor",
+   "odds": {
+    "hobby": 26880
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "MLB Refractor",
+   "odds": {
+    "hobby": 80
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Blue MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Blue MLB Refractor",
+   "odds": {
+    "hobby": 183
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Green MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Green MLB Refractor",
+   "odds": {
+    "hobby": 182
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Purple MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Purple MLB Refractor",
+   "odds": {
+    "hobby": 249
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Gold MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Gold MLB Refractor",
+   "odds": {
+    "hobby": 361
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs White MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "White MLB Refractor",
+   "odds": {
+    "hobby": 599
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Orange MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Orange MLB Refractor",
+   "odds": {
+    "hobby": 727
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Black MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Black MLB Refractor",
+   "odds": {
+    "hobby": 1847
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Red MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Red MLB Refractor",
+   "odds": {
+    "hobby": 3394
+   }
+  },
+  {
+   "label": "Topps Chrome Logofractor Autographs Rose Gold MLB Refractor",
+   "set": "Topps Chrome Logofractor Autographs",
+   "parallel": "Rose Gold MLB Refractor",
+   "odds": {
+    "hobby": 16800
+   }
+  }
+ ]
+}

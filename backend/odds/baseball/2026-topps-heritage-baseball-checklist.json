@@ -1,0 +1,3277 @@
+{
+ "version": 1,
+ "sport": "baseball",
+ "checklist_id": "2026-topps-heritage-baseball-checklist",
+ "product_label": "2026 Topps Heritage Baseball",
+ "source": "Topps — cotes officielles (PDF topps.com/pages/odds), séries rattachées et relues",
+ "updated_at": "2026-12-27",
+ "configs": [
+  {
+   "key": "fat_ea",
+   "label": "Fat Pack EA",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "fat_se",
+   "label": "Fat Pack SE",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hanger_cee",
+   "label": "Hanger CEE",
+   "channel": "retail",
+   "group": "hanger",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hanger_ea",
+   "label": "Hanger EA",
+   "channel": "retail",
+   "group": "hanger",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hanger_se",
+   "label": "Hanger SE",
+   "channel": "retail",
+   "group": "hanger",
+   "packs_per_box": 1
+  },
+  {
+   "key": "hobby",
+   "label": "Hobby",
+   "channel": "hobby",
+   "group": "hobby",
+   "packs_per_box": 20
+  },
+  {
+   "key": "mega_cee",
+   "label": "Mega CEE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 17
+  },
+  {
+   "key": "mega_ea",
+   "label": "Mega EA",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 17
+  },
+  {
+   "key": "mega_se",
+   "label": "Mega SE",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 17
+  },
+  {
+   "key": "value_cee",
+   "label": "Value CEE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 8
+  },
+  {
+   "key": "value_ea",
+   "label": "Value EA",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 8
+  },
+  {
+   "key": "value_se",
+   "label": "Value SE",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 8
+  }
+ ],
+ "rows": [
+  {
+   "label": "Base Deckle Edge",
+   "set": "Base Cards",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 102,
+    "fat_se": 102,
+    "hanger_cee": 49,
+    "hanger_ea": 49,
+    "hanger_se": 49,
+    "hobby": 59,
+    "mega_cee": 202,
+    "mega_ea": 202,
+    "mega_se": 202,
+    "value_cee": 217,
+    "value_ea": 216,
+    "value_se": 216
+   }
+  },
+  {
+   "label": "Base Color Of The Year",
+   "set": "Base Cards",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 265,
+    "fat_se": 265,
+    "hanger_cee": 123,
+    "hanger_ea": 127,
+    "hanger_se": 127,
+    "hobby": 152,
+    "mega_cee": 532,
+    "mega_ea": 524,
+    "mega_se": 523,
+    "value_cee": 557,
+    "value_ea": 560,
+    "value_se": 560
+   }
+  },
+  {
+   "label": "Base Dark Gray Bordered",
+   "set": "Base Cards",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base Flip Stock",
+   "set": "Base Cards",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1200
+   }
+  },
+  {
+   "label": "Base Black Bordered",
+   "set": "Base Cards",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "Base Dark Green Bordered",
+   "set": "Base Cards",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "Base Dark Yellow Bordered",
+   "set": "Base Cards",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "Base Light Purple Bordered",
+   "set": "Base Cards",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "Base Red Bordered",
+   "set": "Base Cards",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "League Leaders Deckle Edge",
+   "set": "League Leaders",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 103,
+    "fat_se": 102,
+    "hanger_cee": 50,
+    "hanger_ea": 49,
+    "hanger_se": 49,
+    "hobby": 59,
+    "mega_cee": 218,
+    "mega_ea": 202,
+    "mega_se": 201,
+    "value_cee": 205,
+    "value_ea": 217,
+    "value_se": 216
+   }
+  },
+  {
+   "label": "League Leaders Color Of The Year",
+   "set": "League Leaders",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 268,
+    "fat_se": 258,
+    "hanger_cee": 148,
+    "hanger_ea": 129,
+    "hanger_se": 127,
+    "hobby": 152,
+    "mega_cee": 544,
+    "mega_ea": 528,
+    "mega_se": 521,
+    "value_cee": 512,
+    "value_ea": 566,
+    "value_se": 559
+   }
+  },
+  {
+   "label": "League Leaders Dark Gray Bordered",
+   "set": "League Leaders",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "League Leaders Flip Stock",
+   "set": "League Leaders",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1191
+   }
+  },
+  {
+   "label": "League Leaders Black Bordered",
+   "set": "League Leaders",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "League Leaders Dark Green Bordered",
+   "set": "League Leaders",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "League Leaders Dark Yellow Bordered",
+   "set": "League Leaders",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "League Leaders Light Purple Bordered",
+   "set": "League Leaders",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "League Leaders Red Bordered",
+   "set": "League Leaders",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Record Breakers Deckle Edge",
+   "set": "Record Breakers",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 101,
+    "fat_se": 101,
+    "hanger_cee": 37,
+    "hanger_ea": 49,
+    "hanger_se": 50,
+    "hobby": 59,
+    "mega_cee": 182,
+    "mega_ea": 200,
+    "mega_se": 201,
+    "value_cee": 256,
+    "value_ea": 214,
+    "value_se": 215
+   }
+  },
+  {
+   "label": "Record Breakers Color Of The Year",
+   "set": "Record Breakers",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 251,
+    "fat_se": 271,
+    "hanger_cee": 74,
+    "hanger_ea": 124,
+    "hanger_se": 121,
+    "hobby": 151,
+    "mega_cee": 544,
+    "mega_ea": 512,
+    "mega_se": 521,
+    "value_cee": 512,
+    "value_ea": 566,
+    "value_se": 569
+   }
+  },
+  {
+   "label": "Record Breakers Dark Gray Bordered",
+   "set": "Record Breakers",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Record Breakers Flip Stock",
+   "set": "Record Breakers",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1222
+   }
+  },
+  {
+   "label": "Record Breakers Black Bordered",
+   "set": "Record Breakers",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "Record Breakers Dark Green Bordered",
+   "set": "Record Breakers",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Record Breakers Dark Yellow Bordered",
+   "set": "Record Breakers",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "Record Breakers Light Purple Bordered",
+   "set": "Record Breakers",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 1,
+    "hanger_ea": 2,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "Record Breakers Red Bordered",
+   "set": "Record Breakers",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "League Championship Series Deckle Edge",
+   "set": "AL Champions",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 101,
+    "fat_se": 104,
+    "hanger_cee": 37,
+    "hanger_ea": 48,
+    "hanger_se": 48,
+    "hobby": 59,
+    "mega_cee": 272,
+    "mega_ea": 205,
+    "mega_se": 201,
+    "value_cee": 256,
+    "value_ea": 219,
+    "value_se": 217
+   }
+  },
+  {
+   "label": "League Championship Series Color Of The Year",
+   "set": "AL Champions",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 251,
+    "fat_se": 271,
+    "hanger_ea": 134,
+    "hanger_se": 133,
+    "hobby": 151,
+    "mega_cee": 272,
+    "mega_ea": 512,
+    "mega_se": 536,
+    "value_ea": 535,
+    "value_se": 550
+   }
+  },
+  {
+   "label": "League Championship Series Dark Gray Bordered",
+   "set": "AL Champions",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "League Championship Series Flip Stock",
+   "set": "AL Champions",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1161
+   }
+  },
+  {
+   "label": "League Championship Series Black Bordered",
+   "set": "AL Champions",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 120
+   }
+  },
+  {
+   "label": "League Championship Series Dark Green Bordered",
+   "set": "AL Champions",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "League Championship Series Dark Yellow Bordered",
+   "set": "AL Champions",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 2
+   }
+  },
+  {
+   "label": "League Championship Series Light Purple Bordered",
+   "set": "AL Champions",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 1,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "League Championship Series Red Bordered",
+   "set": "AL Champions",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Base Short Prints",
+   "set": "Base Cards",
+   "parallel": "Short Prints",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 1,
+    "hanger_ea": 2,
+    "hanger_se": 1,
+    "hobby": 3,
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5,
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Base High-Numbered Short Prints Deckle Edge",
+   "set": "Base Cards",
+   "parallel": "High-Numbered Short Prints Deckle Edge",
+   "odds": {
+    "fat_ea": 102,
+    "fat_se": 102,
+    "hanger_cee": 49,
+    "hanger_ea": 49,
+    "hanger_se": 49,
+    "hobby": 59,
+    "mega_cee": 203,
+    "mega_ea": 202,
+    "mega_se": 202,
+    "value_cee": 217,
+    "value_ea": 216,
+    "value_se": 216
+   }
+  },
+  {
+   "label": "Base Short Prints Color Of The Year",
+   "set": "Base Cards",
+   "parallel": "Short Prints Color Of The Year",
+   "odds": {
+    "fat_ea": 265,
+    "fat_se": 264,
+    "hanger_cee": 128,
+    "hanger_ea": 126,
+    "hanger_se": 126,
+    "hobby": 152,
+    "mega_cee": 517,
+    "mega_ea": 524,
+    "mega_se": 523,
+    "value_cee": 573,
+    "value_ea": 559,
+    "value_se": 560
+   }
+  },
+  {
+   "label": "Base Short Prints Dark Gray Bordered",
+   "set": "Base Cards",
+   "parallel": "Short Prints Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base Short Prints Flip Stock",
+   "set": "Base Cards",
+   "parallel": "Short Prints Flip Stock",
+   "odds": {
+    "hobby": 1199
+   }
+  },
+  {
+   "label": "Base Short Prints Black Bordered",
+   "set": "Base Cards",
+   "parallel": "Short Prints Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "Base Short Prints Dark Green Bordered",
+   "set": "Base Cards",
+   "parallel": "Short Prints Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "Base Short Prints Dark Yellow Bordered",
+   "set": "Base Cards",
+   "parallel": "Short Prints Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 2
+   }
+  },
+  {
+   "label": "Base Short Prints Light Purple Bordered",
+   "set": "Base Cards",
+   "parallel": "Short Prints Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "Base Short Prints Red Bordered",
+   "set": "Base Cards",
+   "parallel": "Short Prints Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "World Series Highlights",
+   "set": "World Series Highlights",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 1,
+    "hanger_ea": 1,
+    "hanger_se": 2,
+    "hobby": 3,
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5,
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "World Series Highlights Deckle Edge",
+   "set": "World Series Highlights",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 101,
+    "fat_se": 102,
+    "hanger_cee": 56,
+    "hanger_ea": 49,
+    "hanger_se": 48,
+    "hobby": 59,
+    "mega_cee": 204,
+    "mega_ea": 205,
+    "mega_se": 201,
+    "value_cee": 192,
+    "value_ea": 213,
+    "value_se": 217
+   }
+  },
+  {
+   "label": "World Series Highlights Color Of The Year",
+   "set": "World Series Highlights",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 251,
+    "fat_se": 254,
+    "hanger_ea": 121,
+    "hanger_se": 125,
+    "hobby": 152,
+    "mega_cee": 408,
+    "mega_ea": 512,
+    "mega_se": 517,
+    "value_cee": 384,
+    "value_ea": 555,
+    "value_se": 562
+   }
+  },
+  {
+   "label": "World Series Highlights Dark Gray Bordered",
+   "set": "World Series Highlights",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "World Series Highlights Flip Stock",
+   "set": "World Series Highlights",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1161
+   }
+  },
+  {
+   "label": "World Series Highlights Black Bordered",
+   "set": "World Series Highlights",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "World Series Highlights Dark Green Bordered",
+   "set": "World Series Highlights",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "World Series Highlights Dark Yellow Bordered",
+   "set": "World Series Highlights",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "World Series Highlights Light Purple Bordered",
+   "set": "World Series Highlights",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "World Series Highlights Red Bordered",
+   "set": "World Series Highlights",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Turn Back The Clock",
+   "set": "Turn Back The Clock",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3,
+    "hanger_cee": 1,
+    "hanger_ea": 1,
+    "hanger_se": 1,
+    "hobby": 3,
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5,
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Turn Back The Clock Deckle Edge",
+   "set": "Turn Back The Clock",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 101,
+    "fat_se": 103,
+    "hanger_cee": 46,
+    "hanger_ea": 49,
+    "hanger_se": 49,
+    "hobby": 59,
+    "mega_cee": 227,
+    "mega_ea": 201,
+    "mega_se": 201,
+    "value_cee": 214,
+    "value_ea": 215,
+    "value_se": 215
+   }
+  },
+  {
+   "label": "Turn Back The Clock Color Of The Year",
+   "set": "Turn Back The Clock",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 251,
+    "fat_se": 260,
+    "hanger_cee": 92,
+    "hanger_ea": 126,
+    "hanger_se": 128,
+    "hobby": 152,
+    "mega_cee": 680,
+    "mega_ea": 512,
+    "mega_se": 524,
+    "value_cee": 640,
+    "value_ea": 547,
+    "value_se": 557
+   }
+  },
+  {
+   "label": "Turn Back The Clock Dark Gray Bordered",
+   "set": "Turn Back The Clock",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Turn Back The Clock Flip Stock",
+   "set": "Turn Back The Clock",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1209
+   }
+  },
+  {
+   "label": "Turn Back The Clock Black Bordered",
+   "set": "Turn Back The Clock",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "Turn Back The Clock Dark Green Bordered",
+   "set": "Turn Back The Clock",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Turn Back The Clock Dark Yellow Bordered",
+   "set": "Turn Back The Clock",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 2
+   }
+  },
+  {
+   "label": "Turn Back The Clock Light Purple Bordered",
+   "set": "Turn Back The Clock",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 1,
+    "hanger_ea": 1,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "Turn Back The Clock Red Bordered",
+   "set": "Turn Back The Clock",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Quad Rookies",
+   "set": "Quad Rookies",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 1,
+    "hanger_ea": 2,
+    "hanger_se": 1,
+    "hobby": 3,
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5,
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Quad Rookies Deckle Edge",
+   "set": "Quad Rookies",
+   "parallel": "Deckle Edge",
+   "odds": {
+    "fat_ea": 102,
+    "fat_se": 102,
+    "hanger_cee": 50,
+    "hanger_ea": 49,
+    "hanger_se": 49,
+    "hobby": 59,
+    "mega_cee": 198,
+    "mega_ea": 201,
+    "mega_se": 202,
+    "value_cee": 205,
+    "value_ea": 215,
+    "value_se": 216
+   }
+  },
+  {
+   "label": "Quad Rookies Color Of The Year",
+   "set": "Quad Rookies",
+   "parallel": "Color Of The Year",
+   "odds": {
+    "fat_ea": 268,
+    "fat_se": 264,
+    "hanger_cee": 148,
+    "hanger_ea": 126,
+    "hanger_se": 127,
+    "hobby": 151,
+    "mega_cee": 544,
+    "mega_ea": 520,
+    "mega_se": 525,
+    "value_cee": 512,
+    "value_ea": 558,
+    "value_se": 559
+   }
+  },
+  {
+   "label": "Quad Rookies Dark Gray Bordered",
+   "set": "Quad Rookies",
+   "parallel": "Dark Gray Bordered",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Quad Rookies Flip Stock",
+   "set": "Quad Rookies",
+   "parallel": "Flip Stock",
+   "odds": {
+    "hobby": 1206
+   }
+  },
+  {
+   "label": "Quad Rookies Black Bordered",
+   "set": "Quad Rookies",
+   "parallel": "Black Bordered",
+   "odds": {
+    "hobby": 121
+   }
+  },
+  {
+   "label": "Quad Rookies Dark Green Bordered",
+   "set": "Quad Rookies",
+   "parallel": "Dark Green Bordered",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "Quad Rookies Dark Yellow Bordered",
+   "set": "Quad Rookies",
+   "parallel": "Dark Yellow Bordered",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "Quad Rookies Light Purple Bordered",
+   "set": "Quad Rookies",
+   "parallel": "Light Purple Bordered",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "Quad Rookies Red Bordered",
+   "set": "Quad Rookies",
+   "parallel": "Red Bordered",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Base Chrome Variations",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Base Chrome Variations Refractor",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Refractor",
+   "odds": {
+    "fat_ea": 9,
+    "fat_se": 9,
+    "hanger_cee": 4,
+    "hanger_ea": 5,
+    "hanger_se": 4,
+    "hobby": 10,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 17,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 17
+   }
+  },
+  {
+   "label": "Base Chrome Variations Blue Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Blue Bordered",
+   "odds": {
+    "fat_ea": 136,
+    "fat_se": 136,
+    "hanger_cee": 66,
+    "hanger_ea": 65,
+    "hanger_se": 65,
+    "hobby": 78,
+    "mega_cee": 267,
+    "mega_ea": 269,
+    "mega_se": 269,
+    "value_cee": 290,
+    "value_ea": 287,
+    "value_se": 287
+   }
+  },
+  {
+   "label": "Base Chrome Variations Green Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Green Bordered",
+   "odds": {
+    "fat_ea": 109,
+    "fat_se": 109,
+    "hanger_cee": 62,
+    "hanger_ea": 62,
+    "hanger_se": 62,
+    "hobby": 273,
+    "mega_cee": 272,
+    "mega_ea": 271,
+    "mega_se": 271,
+    "value_cee": 273,
+    "value_ea": 272,
+    "value_se": 272
+   }
+  },
+  {
+   "label": "Base Chrome Variations Black Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Black Bordered",
+   "odds": {
+    "fat_ea": 140,
+    "fat_se": 140,
+    "hanger_cee": 80,
+    "hanger_ea": 80,
+    "hanger_se": 80,
+    "hobby": 350,
+    "mega_cee": 349,
+    "mega_ea": 349,
+    "mega_se": 349,
+    "value_cee": 346,
+    "value_ea": 349,
+    "value_se": 349
+   }
+  },
+  {
+   "label": "Base Chrome Variations Gold Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Gold Bordered",
+   "odds": {
+    "fat_ea": 215,
+    "fat_se": 215,
+    "hanger_cee": 123,
+    "hanger_ea": 123,
+    "hanger_se": 123,
+    "hobby": 539,
+    "mega_cee": 544,
+    "mega_ea": 537,
+    "mega_se": 537,
+    "value_cee": 534,
+    "value_ea": 537,
+    "value_se": 537
+   }
+  },
+  {
+   "label": "Base Chrome Variations Orange Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Orange Bordered",
+   "odds": {
+    "fat_ea": 431,
+    "fat_se": 428,
+    "hanger_cee": 264,
+    "hanger_ea": 245,
+    "hanger_se": 246,
+    "hobby": 1078,
+    "mega_cee": 1064,
+    "mega_ea": 1072,
+    "mega_se": 1074,
+    "value_cee": 1101,
+    "value_ea": 1074,
+    "value_se": 1074
+   }
+  },
+  {
+   "label": "Base Chrome Variations Red Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Red Bordered",
+   "odds": {
+    "fat_ea": 2178,
+    "fat_se": 2180,
+    "hanger_cee": 1583,
+    "hanger_ea": 1232,
+    "hanger_se": 1239,
+    "hobby": 5374,
+    "mega_cee": 5848,
+    "mega_ea": 5380,
+    "mega_se": 5380,
+    "value_cee": 6400,
+    "value_ea": 5441,
+    "value_se": 5370
+   }
+  },
+  {
+   "label": "Base Chrome Variations Superfractor",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Superfractor",
+   "odds": {
+    "fat_ea": 10769,
+    "fat_se": 11620,
+    "hanger_ea": 5745,
+    "hanger_se": 6624,
+    "hobby": 27727,
+    "mega_cee": 13600,
+    "mega_ea": 25554,
+    "mega_se": 27613,
+    "value_ea": 26712,
+    "value_se": 27472
+   }
+  },
+  {
+   "label": "Base Chrome Variations Light Blue Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base Chrome Variations Pink Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "Base Chrome Variations Aqua Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Aqua Sparkle",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "Base Chrome Variations Burgundy Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "Base Chrome Variations Silver Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Refractor",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Refractor",
+   "odds": {
+    "fat_ea": 8,
+    "fat_se": 8,
+    "hanger_cee": 4,
+    "hanger_ea": 4,
+    "hanger_se": 5,
+    "hobby": 10,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 18,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 17
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Blue Bordered",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Blue Bordered",
+   "odds": {
+    "fat_ea": 134,
+    "fat_se": 136,
+    "hanger_cee": 74,
+    "hanger_ea": 65,
+    "hanger_se": 65,
+    "hobby": 78,
+    "mega_cee": 272,
+    "mega_ea": 269,
+    "mega_se": 268,
+    "value_cee": 256,
+    "value_ea": 288,
+    "value_se": 287
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Green Bordered",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Green Bordered",
+   "odds": {
+    "fat_ea": 109,
+    "fat_se": 109,
+    "hanger_cee": 74,
+    "hanger_ea": 62,
+    "hanger_se": 62,
+    "hobby": 272,
+    "mega_cee": 272,
+    "mega_ea": 273,
+    "mega_se": 272,
+    "value_cee": 256,
+    "value_ea": 271,
+    "value_se": 271
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Black Bordered",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Black Bordered",
+   "odds": {
+    "fat_ea": 139,
+    "fat_se": 139,
+    "hanger_cee": 74,
+    "hanger_ea": 81,
+    "hanger_se": 81,
+    "hobby": 350,
+    "mega_cee": 363,
+    "mega_ea": 348,
+    "mega_se": 348,
+    "value_cee": 342,
+    "value_ea": 350,
+    "value_se": 348
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Gold Bordered",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Gold Bordered",
+   "odds": {
+    "fat_ea": 211,
+    "fat_se": 217,
+    "hanger_cee": 148,
+    "hanger_ea": 124,
+    "hanger_se": 121,
+    "hobby": 540,
+    "mega_cee": 544,
+    "mega_ea": 546,
+    "mega_se": 536,
+    "value_cee": 512,
+    "value_ea": 535,
+    "value_se": 541
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Orange Bordered",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Orange Bordered",
+   "odds": {
+    "fat_ea": 446,
+    "fat_se": 416,
+    "hanger_cee": 148,
+    "hanger_ea": 247,
+    "hanger_se": 241,
+    "hobby": 1080,
+    "mega_cee": 1088,
+    "mega_ea": 1091,
+    "mega_se": 1071,
+    "value_cee": 1024,
+    "value_ea": 1069,
+    "value_se": 1064
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Red Bordered",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Red Bordered",
+   "odds": {
+    "fat_ea": 2004,
+    "fat_se": 1802,
+    "hanger_ea": 1069,
+    "hanger_se": 1325,
+    "hobby": 5159,
+    "mega_ea": 5452,
+    "mega_se": 5505,
+    "value_ea": 4808,
+    "value_se": 5495
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Superfractor",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Superfractor",
+   "odds": {
+    "fat_se": 5405,
+    "hanger_ea": 3207,
+    "hobby": 23213,
+    "mega_ea": 16354,
+    "mega_se": 38529,
+    "value_ea": 19232,
+    "value_se": 32967
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Light Blue Sparkle",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Pink Sparkle",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Aqua Sparkle",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Aqua Sparkle",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Burgundy Sparkle",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "League Leaders Chrome Variations Silver Sparkle",
+   "set": "League Leaders Chrome Variation",
+   "parallel": "S Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Refractor",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Refractor",
+   "odds": {
+    "fat_ea": 9,
+    "fat_se": 8,
+    "hanger_cee": 5,
+    "hanger_ea": 4,
+    "hanger_se": 5,
+    "hobby": 11,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 18,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 17
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Blue Bordered",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Blue Bordered",
+   "odds": {
+    "fat_ea": 134,
+    "fat_se": 136,
+    "hanger_cee": 74,
+    "hanger_ea": 65,
+    "hanger_se": 64,
+    "hobby": 78,
+    "mega_cee": 272,
+    "mega_ea": 273,
+    "mega_se": 268,
+    "value_cee": 256,
+    "value_ea": 283,
+    "value_se": 290
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Green Bordered",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Green Bordered",
+   "odds": {
+    "fat_ea": 106,
+    "fat_se": 109,
+    "hanger_cee": 74,
+    "hanger_ea": 62,
+    "hanger_se": 64,
+    "hobby": 274,
+    "mega_cee": 272,
+    "mega_ea": 273,
+    "mega_se": 272,
+    "value_cee": 256,
+    "value_ea": 275,
+    "value_se": 271
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Black Bordered",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Black Bordered",
+   "odds": {
+    "fat_ea": 144,
+    "fat_se": 143,
+    "hanger_cee": 74,
+    "hanger_ea": 81,
+    "hanger_se": 78,
+    "hobby": 352,
+    "mega_cee": 272,
+    "mega_ea": 356,
+    "mega_se": 351,
+    "value_cee": 512,
+    "value_ea": 344,
+    "value_se": 351
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Gold Bordered",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Gold Bordered",
+   "odds": {
+    "fat_ea": 223,
+    "fat_se": 208,
+    "hanger_cee": 74,
+    "hanger_ea": 124,
+    "hanger_se": 121,
+    "hobby": 540,
+    "mega_cee": 544,
+    "mega_ea": 546,
+    "mega_se": 536,
+    "value_cee": 512,
+    "value_ea": 535,
+    "value_se": 532
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Orange Bordered",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Orange Bordered",
+   "odds": {
+    "fat_ea": 401,
+    "fat_se": 451,
+    "hanger_ea": 230,
+    "hanger_se": 265,
+    "hobby": 1056,
+    "mega_cee": 544,
+    "mega_ea": 1023,
+    "mega_se": 1071,
+    "value_ea": 1069,
+    "value_se": 1099
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Red Bordered",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Red Bordered",
+   "odds": {
+    "fat_ea": 2004,
+    "fat_se": 2703,
+    "hanger_ea": 1604,
+    "hanger_se": 1325,
+    "hobby": 5804,
+    "mega_ea": 4089,
+    "mega_se": 4817,
+    "value_ea": 4808,
+    "value_se": 5495
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Superfractor",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Superfractor",
+   "odds": {
+    "hobby": 23213,
+    "mega_se": 19265,
+    "value_se": 16484
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Light Blue Sparkle",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Pink Sparkle",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Aqua Sparkle",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Aqua Sparkle",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Burgundy Sparkle",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 1,
+    "hanger_ea": 2,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "Record Breakers Chrome Variations Silver Sparkle",
+   "set": "Record Breakers Chrome Variation",
+   "parallel": "S Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Refractor",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Refractor",
+   "odds": {
+    "fat_ea": 9,
+    "fat_se": 8,
+    "hanger_cee": 5,
+    "hanger_ea": 5,
+    "hanger_se": 4,
+    "hobby": 10,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 17,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 17
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Blue Bordered",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Blue Bordered",
+   "odds": {
+    "fat_ea": 144,
+    "fat_se": 136,
+    "hanger_cee": 37,
+    "hanger_ea": 67,
+    "hanger_se": 67,
+    "hobby": 78,
+    "mega_cee": 272,
+    "mega_ea": 273,
+    "mega_se": 268,
+    "value_cee": 256,
+    "value_ea": 283,
+    "value_se": 285
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Green Bordered",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Green Bordered",
+   "odds": {
+    "fat_ea": 112,
+    "fat_se": 113,
+    "hanger_cee": 37,
+    "hanger_ea": 62,
+    "hanger_se": 61,
+    "hobby": 270,
+    "mega_cee": 272,
+    "mega_ea": 273,
+    "mega_se": 268,
+    "value_cee": 256,
+    "value_ea": 268,
+    "value_se": 275
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Black Bordered",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Black Bordered",
+   "odds": {
+    "fat_ea": 144,
+    "fat_se": 136,
+    "hanger_ea": 81,
+    "hanger_se": 83,
+    "hobby": 352,
+    "mega_cee": 272,
+    "mega_ea": 341,
+    "mega_se": 345,
+    "value_cee": 256,
+    "value_ea": 344,
+    "value_se": 344
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Gold Bordered",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Gold Bordered",
+   "odds": {
+    "fat_ea": 201,
+    "fat_se": 226,
+    "hanger_ea": 115,
+    "hanger_se": 133,
+    "hobby": 528,
+    "mega_cee": 272,
+    "mega_ea": 512,
+    "mega_se": 536,
+    "value_ea": 535,
+    "value_se": 550
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Orange Bordered",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Orange Bordered",
+   "odds": {
+    "fat_ea": 501,
+    "fat_se": 451,
+    "hanger_ea": 268,
+    "hanger_se": 221,
+    "hobby": 1056,
+    "mega_ea": 1023,
+    "mega_se": 1071,
+    "value_ea": 1202,
+    "value_se": 1031
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Red Bordered",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Red Bordered",
+   "odds": {
+    "fat_se": 1352,
+    "hanger_ea": 802,
+    "hanger_se": 663,
+    "hobby": 5804,
+    "mega_ea": 4089,
+    "mega_se": 4817,
+    "value_ea": 4808,
+    "value_se": 4121
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Light Blue Sparkle",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Pink Sparkle",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Aqua Sparkle",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Aqua Sparkle",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 2
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Burgundy Sparkle",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 1,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "League Championship Series Chrome Variations Silver Sparkle",
+   "set": "AL Champions Chrome Variation",
+   "parallel": "Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Refractor",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Refractor",
+   "odds": {
+    "fat_ea": 9,
+    "fat_se": 8,
+    "hanger_cee": 4,
+    "hanger_ea": 5,
+    "hanger_se": 4,
+    "hobby": 11,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 17,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 16
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Blue Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Blue Bordered",
+   "odds": {
+    "fat_ea": 135,
+    "fat_se": 136,
+    "hanger_cee": 64,
+    "hanger_ea": 65,
+    "hanger_se": 65,
+    "hobby": 78,
+    "mega_cee": 266,
+    "mega_ea": 269,
+    "mega_se": 269,
+    "value_cee": 287,
+    "value_ea": 287,
+    "value_se": 287
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Green Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Green Bordered",
+   "odds": {
+    "fat_ea": 109,
+    "fat_se": 109,
+    "hanger_cee": 61,
+    "hanger_ea": 62,
+    "hanger_se": 62,
+    "hobby": 273,
+    "mega_cee": 272,
+    "mega_ea": 271,
+    "mega_se": 271,
+    "value_cee": 271,
+    "value_ea": 272,
+    "value_se": 271
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Black Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Black Bordered",
+   "odds": {
+    "fat_ea": 139,
+    "fat_se": 140,
+    "hanger_cee": 78,
+    "hanger_ea": 80,
+    "hanger_se": 80,
+    "hobby": 350,
+    "mega_cee": 345,
+    "mega_ea": 349,
+    "mega_se": 349,
+    "value_cee": 348,
+    "value_ea": 349,
+    "value_se": 349
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Gold Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Gold Bordered",
+   "odds": {
+    "fat_ea": 214,
+    "fat_se": 214,
+    "hanger_cee": 128,
+    "hanger_ea": 123,
+    "hanger_se": 123,
+    "hobby": 539,
+    "mega_cee": 544,
+    "mega_ea": 536,
+    "mega_se": 536,
+    "value_cee": 541,
+    "value_ea": 538,
+    "value_se": 537
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Orange Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Orange Bordered",
+   "odds": {
+    "fat_ea": 428,
+    "fat_se": 428,
+    "hanger_cee": 234,
+    "hanger_ea": 246,
+    "hanger_se": 245,
+    "hobby": 1079,
+    "mega_cee": 1034,
+    "mega_ea": 1072,
+    "mega_se": 1074,
+    "value_cee": 1081,
+    "value_ea": 1075,
+    "value_se": 1073
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Red Bordered",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Red Bordered",
+   "odds": {
+    "fat_ea": 2115,
+    "fat_se": 2140,
+    "hanger_cee": 1399,
+    "hanger_ea": 1219,
+    "hanger_se": 1199,
+    "hobby": 5379,
+    "mega_cee": 5168,
+    "mega_ea": 5358,
+    "mega_se": 5383,
+    "value_cee": 4864,
+    "value_ea": 5374,
+    "value_se": 5400
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Superfractor",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Superfractor",
+   "odds": {
+    "fat_ea": 9517,
+    "fat_se": 10269,
+    "hanger_ea": 6093,
+    "hanger_se": 6293,
+    "hobby": 27566,
+    "mega_ea": 25894,
+    "mega_se": 26145,
+    "value_ea": 26101,
+    "value_se": 26099
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Light Blue Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Pink Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Aqua Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Aqua Sparkle",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 2
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Burgundy Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "Base Short Prints Chrome Variations Silver Sparkle",
+   "set": "Base Cards Chrome Variation",
+   "parallel": "Short Prints Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Refractor",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Refractor",
+   "odds": {
+    "fat_ea": 8,
+    "fat_se": 9,
+    "hanger_cee": 4,
+    "hanger_ea": 4,
+    "hanger_se": 5,
+    "hobby": 10,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 17,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 16
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Blue Bordered",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Blue Bordered",
+   "odds": {
+    "fat_ea": 137,
+    "fat_se": 136,
+    "hanger_cee": 56,
+    "hanger_ea": 64,
+    "hanger_se": 67,
+    "hobby": 78,
+    "mega_cee": 204,
+    "mega_ea": 267,
+    "mega_se": 268,
+    "value_cee": 384,
+    "value_ea": 289,
+    "value_se": 288
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Green Bordered",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Green Bordered",
+   "odds": {
+    "fat_ea": 108,
+    "fat_se": 107,
+    "hanger_cee": 56,
+    "hanger_ea": 64,
+    "hanger_se": 63,
+    "hobby": 273,
+    "mega_cee": 204,
+    "mega_ea": 267,
+    "mega_se": 273,
+    "value_cee": 384,
+    "value_ea": 268,
+    "value_se": 269
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Black Bordered",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Black Bordered",
+   "odds": {
+    "fat_ea": 137,
+    "fat_se": 136,
+    "hanger_cee": 56,
+    "hanger_ea": 81,
+    "hanger_se": 83,
+    "hobby": 349,
+    "mega_cee": 408,
+    "mega_ea": 341,
+    "mega_se": 353,
+    "value_cee": 384,
+    "value_ea": 344,
+    "value_se": 354
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Gold Bordered",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Gold Bordered",
+   "odds": {
+    "fat_ea": 215,
+    "fat_se": 226,
+    "hanger_ea": 121,
+    "hanger_se": 125,
+    "hobby": 545,
+    "mega_cee": 408,
+    "mega_ea": 558,
+    "mega_se": 536,
+    "value_cee": 384,
+    "value_ea": 555,
+    "value_se": 538
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Orange Bordered",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Orange Bordered",
+   "odds": {
+    "fat_ea": 376,
+    "fat_se": 406,
+    "hanger_ea": 241,
+    "hanger_se": 249,
+    "hobby": 1089,
+    "mega_ea": 1023,
+    "mega_se": 1112,
+    "value_ea": 1031,
+    "value_se": 1031
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Red Bordered",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Red Bordered",
+   "odds": {
+    "fat_ea": 1503,
+    "fat_se": 2027,
+    "hanger_ea": 1203,
+    "hanger_se": 994,
+    "hobby": 5804,
+    "mega_ea": 6133,
+    "mega_se": 4817,
+    "value_ea": 7212,
+    "value_se": 6182
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Superfractor",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Superfractor",
+   "odds": {
+    "hobby": 17410,
+    "mega_se": 14449
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Light Blue Sparkle",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Pink Sparkle",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Aqua Sparkle",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Aqua Sparkle",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Burgundy Sparkle",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "World Series Highlights Chrome Variations Silver Sparkle",
+   "set": "World Series Highlights Chrome Variation",
+   "parallel": "S Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Refractor",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Refractor",
+   "odds": {
+    "fat_ea": 9,
+    "fat_se": 9,
+    "hanger_cee": 4,
+    "hanger_ea": 4,
+    "hanger_se": 4,
+    "hobby": 10,
+    "mega_cee": 17,
+    "mega_ea": 18,
+    "mega_se": 17,
+    "value_cee": 16,
+    "value_ea": 17,
+    "value_se": 16
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Blue Bordered",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Blue Bordered",
+   "odds": {
+    "fat_ea": 132,
+    "fat_se": 136,
+    "hanger_cee": 92,
+    "hanger_ea": 65,
+    "hanger_se": 64,
+    "hobby": 78,
+    "mega_cee": 227,
+    "mega_ea": 269,
+    "mega_se": 268,
+    "value_cee": 320,
+    "value_ea": 287,
+    "value_se": 287
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Green Bordered",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Green Bordered",
+   "odds": {
+    "fat_ea": 109,
+    "fat_se": 109,
+    "hanger_cee": 92,
+    "hanger_ea": 63,
+    "hanger_se": 62,
+    "hobby": 272,
+    "mega_cee": 227,
+    "mega_ea": 269,
+    "mega_se": 271,
+    "value_cee": 320,
+    "value_ea": 274,
+    "value_se": 272
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Black Bordered",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Black Bordered",
+   "odds": {
+    "fat_ea": 140,
+    "fat_se": 141,
+    "hanger_cee": 92,
+    "hanger_ea": 81,
+    "hanger_se": 79,
+    "hobby": 350,
+    "mega_cee": 340,
+    "mega_ea": 353,
+    "mega_se": 349,
+    "value_cee": 320,
+    "value_ea": 354,
+    "value_se": 350
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Gold Bordered",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Gold Bordered",
+   "odds": {
+    "fat_ea": 209,
+    "fat_se": 212,
+    "hanger_cee": 92,
+    "hanger_ea": 126,
+    "hanger_se": 119,
+    "hobby": 538,
+    "mega_cee": 680,
+    "mega_ea": 538,
+    "mega_se": 536,
+    "value_cee": 640,
+    "value_ea": 547,
+    "value_se": 543
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Orange Bordered",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Orange Bordered",
+   "odds": {
+    "fat_ea": 418,
+    "fat_se": 423,
+    "hanger_ea": 251,
+    "hanger_se": 237,
+    "hobby": 1075,
+    "mega_cee": 680,
+    "mega_ea": 1023,
+    "mega_se": 1095,
+    "value_cee": 640,
+    "value_ea": 1093,
+    "value_se": 1085
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Red Bordered",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Red Bordered",
+   "odds": {
+    "fat_ea": 2505,
+    "fat_se": 1689,
+    "hanger_ea": 1002,
+    "hanger_se": 1656,
+    "hobby": 5804,
+    "mega_ea": 5111,
+    "mega_se": 6021,
+    "value_ea": 6010,
+    "value_se": 5151
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Superfractor",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Superfractor",
+   "odds": {
+    "hobby": 29016,
+    "mega_se": 24081,
+    "value_se": 20604
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Light Blue Sparkle",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Pink Sparkle",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 4
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Aqua Sparkle",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Aqua Sparkle",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 2
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Burgundy Sparkle",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 1,
+    "hanger_ea": 1,
+    "hanger_se": 1
+   }
+  },
+  {
+   "label": "Turn Back The Clock Chrome Variations Silver Sparkle",
+   "set": "Turn Back The Clock Chrome Variation",
+   "parallel": "S Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S",
+   "odds": {
+    "fat_ea": 3,
+    "fat_se": 3,
+    "hanger_cee": 2,
+    "hanger_ea": 2,
+    "hanger_se": 2,
+    "hobby": 4,
+    "mega_cee": 7,
+    "mega_ea": 7,
+    "mega_se": 7,
+    "value_cee": 6,
+    "value_ea": 6,
+    "value_se": 6
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Refractor",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Refractor",
+   "odds": {
+    "fat_ea": 8,
+    "fat_se": 9,
+    "hanger_cee": 4,
+    "hanger_ea": 5,
+    "hanger_se": 4,
+    "hobby": 11,
+    "mega_cee": 17,
+    "mega_ea": 17,
+    "mega_se": 17,
+    "value_cee": 16,
+    "value_ea": 16,
+    "value_se": 16
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Blue Bordered",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Blue Bordered",
+   "odds": {
+    "fat_ea": 136,
+    "fat_se": 136,
+    "hanger_cee": 59,
+    "hanger_ea": 65,
+    "hanger_se": 65,
+    "hobby": 78,
+    "mega_cee": 272,
+    "mega_ea": 269,
+    "mega_se": 269,
+    "value_cee": 293,
+    "value_ea": 288,
+    "value_se": 287
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Green Bordered",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Green Bordered",
+   "odds": {
+    "fat_ea": 109,
+    "fat_se": 109,
+    "hanger_cee": 59,
+    "hanger_ea": 62,
+    "hanger_se": 62,
+    "hobby": 273,
+    "mega_cee": 272,
+    "mega_ea": 271,
+    "mega_se": 271,
+    "value_cee": 256,
+    "value_ea": 271,
+    "value_se": 272
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Black Bordered",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Black Bordered",
+   "odds": {
+    "fat_ea": 139,
+    "fat_se": 139,
+    "hanger_cee": 74,
+    "hanger_ea": 80,
+    "hanger_se": 80,
+    "hobby": 351,
+    "mega_cee": 363,
+    "mega_ea": 348,
+    "mega_se": 349,
+    "value_cee": 342,
+    "value_ea": 350,
+    "value_se": 349
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Gold Bordered",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Gold Bordered",
+   "odds": {
+    "fat_ea": 217,
+    "fat_se": 217,
+    "hanger_cee": 148,
+    "hanger_ea": 124,
+    "hanger_se": 124,
+    "hobby": 540,
+    "mega_cee": 544,
+    "mega_ea": 537,
+    "mega_se": 536,
+    "value_cee": 512,
+    "value_ea": 535,
+    "value_se": 537
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Orange Bordered",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Orange Bordered",
+   "odds": {
+    "fat_ea": 422,
+    "fat_se": 433,
+    "hanger_cee": 295,
+    "hanger_ea": 247,
+    "hanger_se": 241,
+    "hobby": 1080,
+    "mega_cee": 1088,
+    "mega_ea": 1091,
+    "mega_se": 1071,
+    "value_cee": 1024,
+    "value_ea": 1069,
+    "value_se": 1081
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Red Bordered",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Red Bordered",
+   "odds": {
+    "fat_ea": 2004,
+    "fat_se": 2162,
+    "hanger_ea": 1283,
+    "hanger_se": 1325,
+    "hobby": 5462,
+    "mega_ea": 5452,
+    "mega_se": 5505,
+    "value_ea": 5495,
+    "value_se": 5495
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Superfractor",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Superfractor",
+   "odds": {
+    "fat_ea": 8014,
+    "fat_se": 10809,
+    "hanger_ea": 6413,
+    "hanger_se": 5300,
+    "hobby": 30951,
+    "mega_ea": 32708,
+    "mega_se": 25686,
+    "value_ea": 38464,
+    "value_se": 32967
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Light Blue Sparkle",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Light Blue Sparkle",
+   "odds": {
+    "hobby": 3
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Pink Sparkle",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Pink Sparkle",
+   "odds": {
+    "value_cee": 4,
+    "value_ea": 4,
+    "value_se": 5
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Aqua Sparkle",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Aqua Sparkle",
+   "odds": {
+    "fat_ea": 2,
+    "fat_se": 3
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Burgundy Sparkle",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Burgundy Sparkle",
+   "odds": {
+    "hanger_cee": 2,
+    "hanger_ea": 1,
+    "hanger_se": 2
+   }
+  },
+  {
+   "label": "Quad Rookies Chrome Variations Silver Sparkle",
+   "set": "Quad Rookies Chrome Variation",
+   "parallel": "S Silver Sparkle",
+   "odds": {
+    "mega_cee": 5,
+    "mega_ea": 5,
+    "mega_se": 5
+   }
+  },
+  {
+   "label": "Base All-Star Logo Variations",
+   "set": "All Star Logo Variation",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 161,
+    "fat_se": 160,
+    "hanger_cee": 80,
+    "hanger_ea": 80,
+    "hanger_se": 80,
+    "hobby": 201,
+    "mega_cee": 340,
+    "mega_ea": 340,
+    "mega_se": 340,
+    "value_cee": 320,
+    "value_ea": 320,
+    "value_se": 320
+   }
+  },
+  {
+   "label": "Base Image Variations",
+   "set": "Image Variations",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 65,
+    "fat_se": 65,
+    "hanger_cee": 32,
+    "hanger_ea": 32,
+    "hanger_se": 32,
+    "hobby": 80,
+    "mega_cee": 136,
+    "mega_ea": 136,
+    "mega_se": 136,
+    "value_cee": 128,
+    "value_ea": 128,
+    "value_se": 128
+   }
+  },
+  {
+   "label": "Base Alternate Banner Variations",
+   "set": "Alternate Banner Variations",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 161,
+    "fat_se": 160,
+    "hanger_cee": 80,
+    "hanger_ea": 80,
+    "hanger_se": 80,
+    "hobby": 201,
+    "mega_cee": 340,
+    "mega_ea": 340,
+    "mega_se": 340,
+    "value_cee": 320,
+    "value_ea": 320,
+    "value_se": 320
+   }
+  },
+  {
+   "label": "Base Nickname Variations",
+   "set": "Nickname Variations",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 321,
+    "fat_se": 321,
+    "hanger_cee": 160,
+    "hanger_ea": 160,
+    "hanger_se": 160,
+    "hobby": 401,
+    "mega_cee": 680,
+    "mega_ea": 680,
+    "mega_se": 680,
+    "value_cee": 640,
+    "value_ea": 640,
+    "value_se": 640
+   }
+  },
+  {
+   "label": "Base Throwback Jersey Variations",
+   "set": "Throwback Jerseys Variation",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 22260,
+    "fat_se": 22518,
+    "hanger_cee": 7360,
+    "hanger_ea": 11452,
+    "hanger_se": 11040,
+    "hobby": 13341,
+    "mega_cee": 54400,
+    "mega_ea": 45428,
+    "mega_se": 45868,
+    "value_cee": 51200,
+    "value_ea": 48080,
+    "value_se": 49950
+   }
+  },
+  {
+   "label": "Base Black And White Image Variations",
+   "set": "Black And White Image Variation",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 5724,
+    "fat_se": 5750,
+    "hanger_cee": 2454,
+    "hanger_ea": 2765,
+    "hanger_se": 2760,
+    "hobby": 3326,
+    "mega_cee": 10880,
+    "mega_ea": 11517,
+    "mega_se": 11467,
+    "value_cee": 12800,
+    "value_ea": 12329,
+    "value_se": 12301
+   }
+  },
+  {
+   "label": "Ready, And Action!",
+   "set": "Ready And Action",
+   "parallel": "!",
+   "odds": {
+    "fat_ea": 11,
+    "fat_se": 11,
+    "hanger_cee": 6,
+    "hanger_ea": 6,
+    "hanger_se": 6,
+    "hobby": 18,
+    "mega_cee": 45,
+    "mega_ea": 45,
+    "mega_se": 45,
+    "value_cee": 21,
+    "value_ea": 21,
+    "value_se": 21
+   }
+  },
+  {
+   "label": "The Enterprise",
+   "set": "The Enterprise",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 9,
+    "fat_se": 9,
+    "hanger_cee": 5,
+    "hanger_ea": 5,
+    "hanger_se": 5,
+    "hobby": 15,
+    "mega_cee": 37,
+    "mega_ea": 37,
+    "mega_se": 37,
+    "value_cee": 18,
+    "value_ea": 18,
+    "value_se": 18
+   }
+  },
+  {
+   "label": "Raw Power",
+   "set": "Raw Power",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 27,
+    "fat_se": 26,
+    "hanger_cee": 14,
+    "hanger_ea": 14,
+    "hanger_se": 13,
+    "hobby": 44,
+    "mega_cee": 111,
+    "mega_ea": 111,
+    "mega_se": 111,
+    "value_cee": 52,
+    "value_ea": 53,
+    "value_se": 53
+   }
+  },
+  {
+   "label": "Real One Autographs",
+   "set": "Real One Autographs",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 628,
+    "fat_se": 627,
+    "hanger_cee": 241,
+    "hanger_ea": 240,
+    "hanger_se": 240,
+    "hobby": 225,
+    "mega_cee": 354,
+    "mega_ea": 354,
+    "mega_se": 354,
+    "value_cee": 765,
+    "value_ea": 760,
+    "value_se": 760
+   }
+  },
+  {
+   "label": "Real One Autographs Special Edition",
+   "set": "Real One Autographs",
+   "parallel": "Special Edition",
+   "odds": {
+    "fat_ea": 5009,
+    "fat_se": 5099,
+    "hanger_cee": 1840,
+    "hanger_ea": 2004,
+    "hanger_se": 2008,
+    "hobby": 1575,
+    "mega_cee": 3200,
+    "mega_ea": 3121,
+    "mega_se": 3128,
+    "value_cee": 4655,
+    "value_ea": 4473,
+    "value_se": 4480
+   }
+  },
+  {
+   "label": "Real One Dual Autographs",
+   "set": "Real One Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 24695
+   }
+  },
+  {
+   "label": "Real One Quad Autographs",
+   "set": "Real One Quad Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 154752
+   }
+  },
+  {
+   "label": "Expansion Autographs",
+   "set": "Expansion Autographs",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 6071,
+    "fat_se": 6142,
+    "hanger_cee": 3680,
+    "hanger_ea": 2969,
+    "hanger_se": 3011,
+    "hobby": 3075,
+    "mega_cee": 6800,
+    "mega_ea": 6989,
+    "mega_se": 6980,
+    "value_cee": 10240,
+    "value_ea": 10685,
+    "value_se": 10635
+   }
+  },
+  {
+   "label": "Expansion Autographs Special Edition",
+   "set": "Expansion Autographs",
+   "parallel": "Special Edition",
+   "odds": {
+    "fat_ea": 40068,
+    "fat_se": 38603,
+    "hanger_cee": 7360,
+    "hanger_ea": 12333,
+    "hanger_se": 12044,
+    "hobby": 6690,
+    "mega_cee": 18134,
+    "mega_ea": 18585,
+    "mega_se": 18704,
+    "value_cee": 51200,
+    "value_ea": 35615,
+    "value_se": 35071
+   }
+  },
+  {
+   "label": "Turn Back The Clock Autographs",
+   "set": "Turn Back The Clock Autographs",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 100170,
+    "fat_se": 90072,
+    "hanger_ea": 53440,
+    "hanger_se": 66240,
+    "hobby": 30951,
+    "mega_cee": 54400,
+    "mega_ea": 102213,
+    "mega_se": 101392,
+    "value_ea": 480800,
+    "value_se": 549440
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Variations",
+   "set": "Base Chrome Autograph Variations",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 22260,
+    "fat_se": 24566,
+    "hanger_cee": 7360,
+    "hanger_ea": 10020,
+    "hanger_se": 10191,
+    "hobby": 8203,
+    "mega_cee": 18134,
+    "mega_ea": 18585,
+    "mega_se": 18704,
+    "value_cee": 51200,
+    "value_ea": 53423,
+    "value_se": 53172
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Variations Gold Bordered",
+   "set": "Base Chrome Autograph Variations",
+   "parallel": "Gold Bordered",
+   "odds": {
+    "fat_ea": 50085,
+    "fat_se": 45036,
+    "hanger_ea": 32064,
+    "hanger_se": 33120,
+    "hobby": 30951,
+    "mega_cee": 54400,
+    "mega_ea": 68142,
+    "mega_se": 66429,
+    "value_ea": 240400,
+    "value_se": 274720
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Variations Orange Bordered",
+   "set": "Base Chrome Autograph Variations",
+   "parallel": "Orange Bordered",
+   "odds": {
+    "fat_ea": 50085,
+    "fat_se": 45036,
+    "hanger_ea": 14575,
+    "hanger_se": 14720,
+    "hobby": 14786,
+    "mega_cee": 54400,
+    "mega_ea": 37169,
+    "mega_se": 37047,
+    "value_cee": 51200,
+    "value_ea": 53423,
+    "value_se": 53172
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Variations Red Bordered",
+   "set": "Base Chrome Autograph Variations",
+   "parallel": "Red Bordered",
+   "odds": {
+    "fat_ea": 200340,
+    "fat_se": 135108,
+    "hanger_ea": 80160,
+    "hanger_se": 132480,
+    "hobby": 64480,
+    "mega_ea": 163540,
+    "mega_se": 160537,
+    "value_ea": 961600,
+    "value_se": 824160
+   }
+  },
+  {
+   "label": "Base Chrome Autograph Variations Superfractor",
+   "set": "Base Chrome Autograph Variations",
+   "parallel": "Superfractor",
+   "odds": {
+    "fat_se": 270216,
+    "hanger_ea": 160320,
+    "hanger_se": 132480,
+    "hobby": 386880,
+    "mega_ea": 817700,
+    "mega_se": 1926440,
+    "value_ea": 961600,
+    "value_se": 1648320
+   }
+  },
+  {
+   "label": "Clubhouse Collection Autograph Relics",
+   "set": "Clubhouse Collection Autograph Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 9540,
+    "fat_se": 9318,
+    "hanger_cee": 7360,
+    "hanger_ea": 12333,
+    "hanger_se": 12044,
+    "hobby": 6378,
+    "mega_ea": 116815,
+    "mega_se": 113320,
+    "value_ea": 106845,
+    "value_se": 103020
+   }
+  },
+  {
+   "label": "Clubhouse Collection Autograph Relics Patch",
+   "set": "Clubhouse Collection Autograph Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 122173
+   }
+  },
+  {
+   "label": "Clubhouse Collection Dual Autograph Relics",
+   "set": "Clubhouse Collection Dual Autograph Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 200340,
+    "fat_se": 270216,
+    "hanger_ea": 160320,
+    "hanger_se": 132480,
+    "hobby": 290160,
+    "mega_ea": 817700,
+    "mega_se": 963220,
+    "value_ea": 961600,
+    "value_se": 1648320
+   }
+  },
+  {
+   "label": "Clubhouse Collection Dual Autograph Relics Patch",
+   "set": "Clubhouse Collection Dual Autograph Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 1160640
+   }
+  },
+  {
+   "label": "Flashback Autographed Relics",
+   "set": "Flashbacks Autographed Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 200340,
+    "fat_se": 270216,
+    "hanger_ea": 80160,
+    "hanger_se": 132480,
+    "hobby": 70342,
+    "mega_ea": 204425,
+    "mega_se": 240805,
+    "value_ea": 320534,
+    "value_se": 412080
+   }
+  },
+  {
+   "label": "Flashback Autographed Relics Patch",
+   "set": "Flashbacks Autographed Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 464256
+   }
+  },
+  {
+   "label": "There Once Was A Man Autographed Relics",
+   "set": "There Once Was A Man Autographed Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 200340,
+    "fat_se": 270216,
+    "hanger_ea": 80160,
+    "hanger_se": 132480,
+    "hobby": 74880,
+    "mega_ea": 272567,
+    "mega_se": 275206,
+    "value_ea": 240400,
+    "value_se": 235475
+   }
+  },
+  {
+   "label": "There Once Was A Man Autographed Relics Patch",
+   "set": "There Once Was A Man Autographed Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 464256
+   }
+  },
+  {
+   "label": "Clubhouse Collection Relics",
+   "set": "Clubhouse Collection Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 78,
+    "fat_se": 78,
+    "hanger_cee": 32,
+    "hanger_ea": 32,
+    "hanger_se": 32,
+    "hobby": 29,
+    "mega_cee": 160,
+    "mega_ea": 160,
+    "mega_se": 160,
+    "value_cee": 69,
+    "value_ea": 69,
+    "value_se": 69
+   }
+  },
+  {
+   "label": "Clubhouse Collection Relics Red",
+   "set": "Clubhouse Collection Relics",
+   "parallel": "Red",
+   "odds": {
+    "fat_ea": 941,
+    "fat_se": 942,
+    "hanger_cee": 1227,
+    "hanger_ea": 1197,
+    "hanger_se": 1194,
+    "hobby": 476,
+    "mega_cee": 2176,
+    "mega_ea": 2158,
+    "mega_se": 2158,
+    "value_cee": 5120,
+    "value_ea": 5313,
+    "value_se": 5318
+   }
+  },
+  {
+   "label": "Clubhouse Collection Relics Patch",
+   "set": "Clubhouse Collection Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 23931
+   }
+  },
+  {
+   "label": "Real One Relics",
+   "set": "Real One Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 1345,
+    "fat_se": 1345,
+    "hanger_cee": 433,
+    "hanger_ea": 428,
+    "hanger_se": 428,
+    "hobby": 295,
+    "mega_cee": 938,
+    "mega_ea": 932,
+    "mega_se": 932,
+    "value_cee": 1348,
+    "value_ea": 1364,
+    "value_se": 1364
+   }
+  },
+  {
+   "label": "Real One Relics Red",
+   "set": "Real One Relics",
+   "parallel": "Red",
+   "odds": {
+    "fat_ea": 3780,
+    "fat_se": 3753,
+    "hanger_cee": 1840,
+    "hanger_ea": 1706,
+    "hanger_se": 1721,
+    "hobby": 1245,
+    "mega_cee": 2864,
+    "mega_ea": 2870,
+    "mega_se": 2867,
+    "value_cee": 3939,
+    "value_ea": 4092,
+    "value_se": 4091
+   }
+  },
+  {
+   "label": "Real One Relics Patch",
+   "set": "Real One Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 47374
+   }
+  },
+  {
+   "label": "Flashback Relics",
+   "set": "Flashback Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 13356,
+    "fat_se": 13511,
+    "hanger_cee": 7360,
+    "hanger_ea": 5172,
+    "hanger_se": 5096,
+    "hobby": 4268,
+    "mega_cee": 7772,
+    "mega_ea": 8097,
+    "mega_se": 8129,
+    "value_cee": 12800,
+    "value_ea": 11586,
+    "value_se": 11608
+   }
+  },
+  {
+   "label": "Flashback Relics Patch",
+   "set": "Flashback Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 145080
+   }
+  },
+  {
+   "label": "Clubhouse Collection Dual Player Relics",
+   "set": "Clubhouse Collection Dual Player Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 4660,
+    "fat_se": 4741,
+    "hanger_cee": 7360,
+    "hanger_ea": 5938,
+    "hanger_se": 6022,
+    "hobby": 4806,
+    "mega_cee": 9067,
+    "mega_ea": 8518,
+    "mega_se": 8487,
+    "value_cee": 17067,
+    "value_ea": 15264,
+    "value_se": 15123
+   }
+  },
+  {
+   "label": "Clubhouse Collection Dual Player Relics Patch",
+   "set": "Clubhouse Collection Dual Player Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 154752
+   }
+  },
+  {
+   "label": "Clubhouse Collection Quad Player Relics",
+   "set": "Clubhouse Collection Quad Player Relics",
+   "parallel": "",
+   "odds": {
+    "fat_ea": 100170,
+    "fat_se": 90072,
+    "hanger_ea": 80160,
+    "hanger_se": 132480,
+    "hobby": 92852,
+    "mega_ea": 408850,
+    "mega_se": 481610,
+    "value_ea": 240400,
+    "value_se": 274720
+   }
+  },
+  {
+   "label": "Clubhouse Collection Quad Player Relics Patch",
+   "set": "Clubhouse Collection Quad Player Relics",
+   "parallel": "Patch",
+   "odds": {
+    "hobby": 464256
+   }
+  },
+  {
+   "label": "1977 Topps Originals Buybacks",
+   "set": "1977 Topps Originals Buybacks",
+   "parallel": "",
+   "odds": {
+    "hobby": 42
+   }
+  },
+  {
+   "label": "1977 Topps Award Winners Buyback Autographs",
+   "set": "1977 Topps Award Winners Buyback Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 5091
+   }
+  }
+ ]
+}
