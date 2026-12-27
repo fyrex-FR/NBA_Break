@@ -40,6 +40,13 @@ IMAGES = ROOT / "frontend" / "public" / "boxes"
 DEFAULT_CACHE = Path.home() / ".cache" / "noclim" / "thehobbychecklist"
 DELAY_S = 1.0
 
+# Formats mal décrits par la source, vérifiés sur la fiche Topps : ici plutôt que
+# dans le JSON, que chaque import réécrit. (slug, format) -> champs corrigés.
+FORMAT_FIXES = {
+    # 1 paquet de 24 cartes, 108 par case (la source compte la case comme une boîte).
+    ("2025-26-topps-stadium-club", "Fat Packs"): {"packs_per_box": 1, "boxes_per_case": 108, "cards_per_box": 24},
+}
+
 MONTHS = {
     "janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6,
     "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11,
@@ -64,9 +71,10 @@ def fetch(url: str) -> str:
     return body
 
 
-def cached_page(slug: str, cache: Path, refresh: bool) -> str:
+def cached_page(slug: str, cache: Path, refresh: bool, lastmod: float = 0.0) -> str:
+    """Page en cache, retéléchargée si le site l'a modifiée depuis (`lastmod` du sitemap)."""
     path = cache / f"{slug}.html"
-    if path.exists() and not refresh:
+    if path.exists() and not refresh and path.stat().st_mtime >= lastmod:
         return path.read_text(encoding="utf-8")
     body = fetch(f"{BASE}/collections/{slug}")
     path.write_text(body, encoding="utf-8")
@@ -110,9 +118,14 @@ def localize_image(url: str | None, dest: Path) -> str | None:
     return f"/boxes/{name}"
 
 
-def collection_slugs() -> list[str]:
+def collection_slugs() -> dict[str, float]:
+    """Slug -> date de dernière modification (0 si le sitemap ne la donne pas)."""
     xml = fetch(f"{BASE}/sitemap.xml")
-    return sorted(set(re.findall(r"/collections/([a-z0-9-]+)</loc>", xml)))
+    found = re.findall(r"/collections/([a-z0-9-]+)</loc>(?:\s*<lastmod>([^<]+)</lastmod>)?", xml)
+    return {
+        slug: datetime.fromisoformat(mod.replace("Z", "+00:00")).timestamp() if mod else 0.0
+        for slug, mod in sorted(found)
+    }
 
 
 # ── Flux RSC (Next.js) ─────────────────────────────────────────────────────
@@ -388,6 +401,7 @@ def parse_collection(page: str, slug: str) -> dict | None:
             "case_from_shops": bool(f.get("caseFromShops")),
             "contents": art.get("contents") or [{"fr": c, "vo": c, "auto": bool(re.search(r"auto|signature", c, re.I))} for c in f.get("contents") or []],
             "image": art.get("image") or photos.get(name),
+            **FORMAT_FIXES.get((slug, name), {}),
         })
 
     return {"source_slug": slug, **page_meta(page, slug), "formats": formats, "presentation": presentation(page)}
@@ -449,14 +463,14 @@ def main() -> int:
     args.images.mkdir(parents=True, exist_ok=True)
     slugs = collection_slugs()
     if args.limit:
-        slugs = slugs[: args.limit]
+        slugs = dict(list(slugs.items())[: args.limit])
     ours = our_checklists()
 
     guides: dict[str, dict] = {}
     unmatched, failed = [], []
-    for i, slug in enumerate(slugs, 1):
+    for i, (slug, lastmod) in enumerate(slugs.items(), 1):
         try:
-            data = parse_collection(cached_page(slug, args.cache_dir, args.refresh), slug)
+            data = parse_collection(cached_page(slug, args.cache_dir, args.refresh, lastmod), slug)
         except Exception as e:  # une page cassée ne doit pas arrêter l'import
             failed.append(f"{slug} ({e})")
             continue

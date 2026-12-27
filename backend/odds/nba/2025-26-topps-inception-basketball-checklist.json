@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-inception-basketball-checklist",
  "product_label": "2025-26 Topps Inception Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -599,6 +599,41 @@
    "odds": {
     "hobby": 1341,
     "fdi": 1616
+   }
+  },
+  {
+   "label": "Dual Rookie Relic Autographs Blue /25",
+   "set": "Dual Rookie Autographed Relics",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 210,
+    "fdi": 135
+   }
+  },
+  {
+   "label": "Dual Rookie Relic Autographs Camo /10",
+   "set": "Dual Rookie Autographed Relics",
+   "parallel": "Camo",
+   "odds": {
+    "hobby": 522,
+    "fdi": 324
+   }
+  },
+  {
+   "label": "Dual Rookie Relic Autographs Sky Blue /5",
+   "set": "Dual Rookie Autographed Relics",
+   "parallel": "Sky Blue",
+   "odds": {
+    "hobby": 1055,
+    "fdi": 808
+   }
+  },
+  {
+   "label": "Dual Rookie Relic Autographs Inception /1",
+   "set": "Dual Rookie Autographed Relics",
+   "parallel": "Inception",
+   "odds": {
+    "hobby": 5510
    }
   },
   {

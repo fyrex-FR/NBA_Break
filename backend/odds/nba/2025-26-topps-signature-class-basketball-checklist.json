@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-signature-class-basketball-checklist",
  "product_label": "2025-26 Topps Signature Class Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -1535,6 +1535,72 @@
     "hobby_jumbo": 14424,
     "value_blaster": 2016960,
     "mega": 493000
+   }
+  },
+  {
+   "label": "Dual Autographs",
+   "set": "Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 2756,
+    "hobby_jumbo": 1361,
+    "mega": 48334,
+    "value_blaster": 100142
+   }
+  },
+  {
+   "label": "Dual Autographs Gold Refractor /10",
+   "set": "Dual Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 5474,
+    "hobby_jumbo": 2672,
+    "value_blaster": 184472,
+    "mega": 94808
+   }
+  },
+  {
+   "label": "Dual Autographs SuperFractor /1",
+   "set": "Dual Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 51312,
+    "hobby_jumbo": 24040,
+    "value_blaster": 2016960,
+    "mega": 800000
+   }
+  },
+  {
+   "label": "Triple Autographs",
+   "set": "Triple Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 4830,
+    "hobby_jumbo": 2404,
+    "mega": 85000,
+    "value_blaster": 233664
+   }
+  },
+  {
+   "label": "Triple Autographs Gold Refractor /10",
+   "set": "Triple Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "hobby": 9123,
+    "hobby_jumbo": 4508,
+    "value_blaster": 350496,
+    "mega": 154063
+   }
+  },
+  {
+   "label": "Triple Autographs SuperFractor /1",
+   "set": "Triple Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 82100,
+    "hobby_jumbo": 36060,
+    "value_blaster": 2016960,
+    "mega": 800000
    }
   },
   {

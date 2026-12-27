@@ -1,6 +1,6 @@
 {
  "_source": "thehobbychecklist.com — importé avec l'accord de l'éditeur",
- "_imported_at": "2026-11-17T14:34:40+00:00",
+ "_imported_at": "2026-12-27T22:04:56+00:00",
  "_script": "scripts/import_hobbychecklist_boxes.py",
  "nba": {
   "2022-23-panini-flawless-basketball-checklist": {
@@ -98,7 +98,7 @@
    "name": "2023-24 Panini Black Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-black-cover.webp",
    "formats": [
@@ -190,7 +190,7 @@
    "name": "2023-24 Panini Contenders Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-contenders-cover.webp",
    "formats": [
@@ -278,6 +278,7 @@
     "The Lottery Ticket, Rookie of the Year Contenders, Suite Shots and Superstar Die-Cuts inserts appear only on Hobby boxes.",
     "Look for rare License to Dominate and Permit to Dominate die-cut cards.",
     "The colorful Supernatural is a new option this year.",
+    "On the Retail front, exclusives include 2023 Draft Class Contenders, Historic Draft Class Contenders, Game Night Ticket and Rookie Stallions. Crown Jewels is a new Retail-only short print.",
     "Of course, Contenders is most associated with the popular Ticket cards. 2023-24 Panini Contenders Basketball offers the Rookie Ticket subsets with parallels. The short-printed Premium Edition Autographs line adds Gold (/10) and Gold Vinyl (1/1) parallels.",
     "Some of the top first-year names are also found on Rookie Ticket Variation cards.",
     "Seasoned stars get the call in Veteran Season Ticket and Veteran Clear Ticket.",
@@ -292,7 +293,7 @@
    "name": "2023-24 Panini Contenders Optic Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-contenders-optic-cover.webp",
    "formats": [
@@ -435,7 +436,7 @@
    "name": "2023-24 Panini Court Kings Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-court-kings-cover.webp",
    "formats": [
@@ -543,7 +544,7 @@
    "name": "2023-24 Panini Crown Royale EuroLeague Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-crown-royale-euroleague-cover.webp",
    "formats": [
@@ -606,7 +607,7 @@
    "name": "2023-24 Panini Donruss Elite Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-donruss-elite-cover.webp",
    "formats": [
@@ -716,7 +717,7 @@
    "name": "2023-24 Panini Donruss Optic Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-donruss-optic-cover.webp",
    "formats": [
@@ -932,7 +933,7 @@
    "name": "2023-24 Panini Flawless Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-flawless-cover.webp",
    "formats": [
@@ -1028,7 +1029,7 @@
    "name": "2023-24 Panini NBA Hoops Premium Stock Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-nba-hoops-premium-stock-cover.webp",
    "formats": [
@@ -1146,7 +1147,7 @@
    "name": "2023-24 Panini Immaculate Collection Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-immaculate-collection-cover.webp",
    "formats": [
@@ -1255,7 +1256,7 @@
    "name": "2023-24 Panini Impeccable Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-impeccable-cover.webp",
    "formats": [
@@ -1376,7 +1377,7 @@
    "name": "2023-24 Panini Mosaic Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-mosaic-cover.webp",
    "formats": [
@@ -1580,7 +1581,7 @@
    "name": "2023-24 Panini National Treasures Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-national-treasures-cover.webp",
    "formats": [
@@ -1701,6 +1702,8 @@
     "The Logoman edition is another favorite among the RPA set.",
     "New rookie content includes Rookie Jumbo Jersey Number Booklet Autographs and Rookie First Edition Signatures Booklet.",
     "Current and former stars are treated to new sets in 2023-24 Panini National Treasures Basketball, as well. This includes All-NBA Signatures.",
+    "More debuts arrive via Personalized Treasures, Treasured Talents Signatures and Viewpoint Signatures.",
+    "Memorabilia is another prominent element in 2023-24 Panini National Treasures Basketball. The Colossal Materials line includes quality swatches.",
     "Of course, the Colossal Logoman cards remain a key chase.",
     "Highly Treasured is another new insert in National Treasures this time around."
    ],
@@ -1711,7 +1714,7 @@
    "name": "2023-24 Panini Noir Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-noir-cover.webp",
    "formats": [
@@ -1806,7 +1809,7 @@
    "name": "2023-24 Panini Obsidian Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-obsidian-cover.webp",
    "formats": [
@@ -1916,7 +1919,7 @@
    "name": "2023-24 Panini One and One Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-one-and-one-cover.webp",
    "formats": [
@@ -1999,7 +2002,7 @@
    "name": "2023-24 Panini Origins Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-origins-cover.webp",
    "formats": [
@@ -2136,7 +2139,7 @@
    "name": "2023-24 Panini Phoenix Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-phoenix-cover.webp",
    "formats": [
@@ -2281,7 +2284,7 @@
    "name": "2023-24 Panini PhotoGenic Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-photogenic-cover.webp",
    "formats": [
@@ -2349,7 +2352,7 @@
    "name": "2023-24 Panini Prizm Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-prizm-cover.webp",
    "formats": [
@@ -2558,7 +2561,7 @@
    "name": "2023-24 Panini Prizm Deca Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-prizm-deca-cover.webp",
    "formats": [
@@ -2663,7 +2666,7 @@
    "name": "2023-24 Panini Prizm Monopoly Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-prizm-monopoly-cover.webp",
    "formats": [
@@ -2737,7 +2740,7 @@
    "name": "2023-24 Panini Recon Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-recon-cover.webp",
    "formats": [
@@ -2829,7 +2832,7 @@
    "name": "2023-24 Panini Revolution Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-revolution-cover.webp",
    "formats": [
@@ -2945,7 +2948,7 @@
    "name": "2023-24 Panini Select Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-select-cover.webp",
    "formats": [
@@ -3053,7 +3056,7 @@
    "name": "2023-24 Panini Spectra Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-spectra-cover.webp",
    "formats": [
@@ -3199,7 +3202,7 @@
    "name": "2023-24 Topps Chrome Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "21/12/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-chrome-cover.webp",
    "formats": [
@@ -3305,14 +3308,17 @@
    "presentation": [
     "En bref",
     "Back in action, 2023-24 Topps Chrome Basketball marks the brand's return after a long break. Hobby boxes contain two autographs. There are also Breaker's Delight boxes and several Retail formats.",
-    "Priced at $269.99, Topps.com Hobby box presales released on August 5 and sold out quickly. Increasing to $299.99 per box, the release day Hobby sales from Topps are made via EQL raffle.",
+    "Priced at $269.99, Topps.com Hobby box presales were released on August 5 and sold out quickly. Increasing to $299.99 per box, the release-day Hobby sales from Topps were made via an EQL raffle.",
     "A top collecting option of the 1990s and 2000s, Topps Chrome Basketball was last seen as an insert in the flagship 2009-10 Topps Basketball release. The last standalone product came the year before via 2008-09 Topps Chrome Basketball.",
     "Another choice is 2023-24 Topps Chrome Sapphire Basketball.",
+    "La checklist",
     "The 2023-24 Topps Chrome Basketball checklist is filled with talent from the past, present and future of the league, offering the first Topps Chrome cards of Anthony Edwards, Giannis Antetokounmpo, Jalen Brunson, Jayson Tatum, Joel Embiid, Kyrie Irving and Kawhi Leonard.",
     "While team and league logos aren't shown on the cards, the set has official NBPA (National Basketball Players Association) licensing. This allows for greater coverage of current players since Panini still holds the NBA card exclusive.",
     "Signers include LeBron James, Victor Wembanyama and many others.",
+    "Base et parallèles",
     "The base set for 2023-24 Topps Chrome Basketball features 190 cards with a robust Refractor rainbow.",
     "Retail formats have a few exclusives and the Geometric parallels are only found in Breaker's Delight boxes. The one-of-one SuperFractor edition is available in all formats.",
+    "Inserts",
     "As for the inserts, 2023-24 Topps Chrome Basketball supplies many designs that revisit the past.",
     "Among the most common choices, the insert lineup offers Coast to Coast (1:4 Hobby packs), Destiny (1:6 Hobby packs) and Finesse (1:5 Hobby packs).",
     "Dedicated to the current elite of the league, Season's Best (1:12 Hobby packs) is another returning line.",
@@ -3321,6 +3327,7 @@
     "Short prints add to the chase in 2023-24 Topps Chrome Basketball with Exposé (1:486 Hobby packs), Helix (1:486 Hobby packs), Let's Go (1:486 Hobby packs), Radiating Rookies (1:486 Hobby packs), Rock Stars (1:369 Hobby packs) and Superfly (1:372 Hobby packs).",
     "Topps revealed that the Exposé, Let’s Go and Rock Stars sets are each limited to under 100 copies.",
     "According to the odds issued by Topps, the 2003-04 LeBron James Time Machine Refractor card is one of the toughest pulls in the entire product at 1:11,862 Hobby packs.",
+    "Autos",
     "Closing things out, the 2023-24 Topps Chrome Basketball checklist works in a few signed sets.",
     "The Base Chrome Autographs series includes Victor Wembanyama and more top names.",
     "The pack odds especially list Gold Refractor parallels of LeBron James in the base Chrome Autograph set, averaging 1:29,061 Hobby packs. James also has 2003-04 Time Machine Red Refractor Autographs (1:116,242 Hobby packs).",
@@ -3334,7 +3341,7 @@
    "name": "2023-24 Topps Chrome Sapphire Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-chrome-sapphire-cover.webp",
    "formats": [
@@ -3383,7 +3390,7 @@
    "name": "2023-24 Topps Finest Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-finest-cover.webp",
    "formats": [
@@ -3435,7 +3442,7 @@
    "name": "2023-24 Topps Midnight Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-midnight-cover.webp",
    "formats": [
@@ -3489,7 +3496,7 @@
    "name": "2023-24 Topps Motif Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-motif-cover.webp",
    "formats": [
@@ -3549,7 +3556,7 @@
    "name": "2023-24 Topps Royalty Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-royalty-cover.webp",
    "formats": [
@@ -3609,7 +3616,7 @@
    "name": "2023-24 Topps 3 Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-3-cover.webp",
    "formats": [
@@ -3663,7 +3670,7 @@
    "name": "2024-25 Panini Court Kings Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-court-kings-cover.webp",
    "formats": [
@@ -3777,7 +3784,7 @@
    "name": "2024-25 Panini Donruss Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-donruss-cover.webp",
    "formats": [
@@ -3906,7 +3913,7 @@
    "name": "2024-25 Panini Donruss Optic Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-donruss-optic-cover.webp",
    "formats": [
@@ -4174,7 +4181,7 @@
    "name": "2024-25 Panini Immaculate Collection Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-immaculate-collection-cover.webp",
    "formats": [
@@ -4314,7 +4321,7 @@
    "name": "2024-25 Panini Mosaic Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-mosaic-cover.webp",
    "formats": [
@@ -4528,7 +4535,7 @@
    "name": "2024-25 Panini National Treasures Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-national-treasures-cover.webp",
    "formats": [
@@ -4669,7 +4676,7 @@
    "name": "2024-25 Panini NBA Hoops Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-nba-hoops-cover.webp",
    "formats": [
@@ -4756,7 +4763,7 @@
    "name": "2024-25 Panini Noir Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-noir-cover.webp",
    "formats": [
@@ -4895,7 +4902,7 @@
    "name": "2024-25 Panini Obsidian Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-obsidian-cover.webp",
    "formats": [
@@ -5044,7 +5051,7 @@
    "name": "2024-25 Panini One and One Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-one-and-one-cover.webp",
    "formats": [
@@ -5116,6 +5123,7 @@
     "As usual, NBA stars, legends and rookies fill out the limited base set for 2024-25 Panini One and One Basketball.",
     "Look for the new Orange (/49) version in the parallel lineup.",
     "Those hunting for inserts have several choices, including Downtown. The Downtown All-Star edition is new.",
+    "Fourth Dimension (/10) supplies another fresh insert to chase. Familiar sets get a metal update in Black Color Blast, Manga, Permit to Dominate and Prizmania.",
     "Leading the way, the 2024-25 Panini One and One Basketball checklist features many new autograph sets.",
     "Fans can check out the following debuts in One and One NBA:VO",
     "In addition, the Timeless Moments Autographs line is back to cover key performances with on-card autographs. There are also dual-signed versions.",
@@ -5129,7 +5137,7 @@
    "name": "2024-25 Panini Origins Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-origins-cover.webp",
    "formats": [
@@ -5262,7 +5270,8 @@
     "These autographed sets add a new Tessellated parallel to the mix.",
     "H2 boxes contain exclusive Turquoise parallels of select sets, such as Elevation Signatures Rookie Jersey Autographs, Rookie Autographs and Universal Autographs.",
     "In addition, there are new autographs to chase in 2024-25 Panini Origins Basketball via Blue Moon Signatures, Constellation Signatures, Dual Signatures and Provenance Autographs.",
-    "Are there any fans of book cards? Origins NBA features Rookie Auto Booklet Patch and Six Star Signatures."
+    "Are there any fans of book cards? Origins NBA features Rookie Auto Booklet Patch and Six Star Signatures.",
+    "Relics get in on the newness, as well, thanks to the Hobby-only Origination Memorabilia and Logoman (1/1) cards."
    ],
    "checklist_id": "2024-25-panini-origins-basketball-checklist"
   },
@@ -5271,7 +5280,7 @@
    "name": "2024-25 Panini PhotoGenic Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-photogenic-cover.webp",
    "formats": [
@@ -5385,7 +5394,7 @@
    "name": "2024-25 Panini Prizm Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-prizm-cover.webp",
    "formats": [
@@ -5710,7 +5719,7 @@
    "name": "2024-25 Panini Prizm Black Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-prizm-black-cover.webp",
    "formats": [
@@ -5818,7 +5827,7 @@
    "name": "2024-25 Panini Prizm Deca Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-prizm-deca-cover.webp",
    "formats": [
@@ -5922,7 +5931,7 @@
    "name": "2024-25 Panini Prizm Monopoly Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-prizm-monopoly-cover.webp",
    "formats": [
@@ -6003,7 +6012,7 @@
    "name": "2024-25 Panini Revolution Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-revolution-cover.webp",
    "formats": [
@@ -6159,7 +6168,7 @@
    "name": "2024-25 Panini Select Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-select-cover.webp",
    "formats": [
@@ -6425,7 +6434,7 @@
    "name": "2024-25 Panini Silhouette Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-silhouette-cover.webp",
    "formats": [
@@ -6540,7 +6549,7 @@
    "name": "2024-25 Panini Totally Certified Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-totally-certified-cover.webp",
    "formats": [
@@ -6701,7 +6710,7 @@
    "name": "2024-25 Topps Chrome Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "21/12/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-chrome-cover.webp",
    "formats": [
@@ -6784,19 +6793,23 @@
     "2024-25 Topps Chrome Basketball arrives for a second straight season of hoops action. Look for multiple formats, such as Hobby boxes with two autographs.",
     "Topps.com presales began on May 13, 2025, including Hobby boxes ($149.99), Mega boxes ($59.99) and Value Blasters ($29.99). Hobby boxes increased to $159.99 on release day.",
     "Like in '23-24, the cards have NBPA (National Basketball Players Association) licensing, but can't show official team or league logos.",
-    "This is expected to be the final standard Topps Chrome release without full NBA licensing, as Topps' NBA trading card exclusive starts on October 1, 2025.",
-    "2024-25 Topps Chrome Sapphire Basketball arrives in July 2025.",
+    "This was the final standard Topps Chrome release without full NBA licensing, as Topps' NBA trading card exclusive started on October 1, 2025.",
+    "2024-25 Topps Chrome Sapphire Basketball arrived in July 2025.",
+    "La checklist",
     "The 2024-25 Topps Chrome Basketball checklist spreads the coverage to the NBA's past, present and future.",
     "Collectors can find rare inserts and autographs of LeBron James and more.",
+    "Base et parallèles",
     "The base set for 2024-25 Topps Chrome Basketball is home to 200 cards and many Refractor parallels.",
     "Featuring Zaccharie Risacher and Alexandre Sarr, the top two picks from the 2024 draft, the base lineup offers 49 rookies.",
     "2024-25 Topps Chrome Basketball Base Parallels List & OddsVO",
+    "Inserts",
     "2024-25 Topps Chrome Basketball also amps up the insert selection to showcase many designs.",
     "Among the debuts, fans can collect new lines in Instinct (1:4 Hobby), Lock It Up (1:12 Hobby) and Test Drive (1:6 Hobby).",
     "New Retail-only inserts include Ball of Duty (1:17 Value Blaster; 1:11 Mega), Countdown Complete (1:17 Value Blaster; 1:11 Mega), Fresh Start (1:29 Value Blaster; 1:17 Mega) and Show and Tell (1:29 Value Blaster; 1:17 Mega).",
     "There are also some returning sets, like Destiny (1:5 Hobby), Film Study (1:22 Value Blaster; 1:13 Mega) and YouthQuake (1:8 Hobby).",
     "Super short print (SSP) chases include 451 (1:367 Hobby; 1:58 Breaker), Advisory (1:644 Value Blaster; 1:281 Mega), Dippers (1:637 Value Blaster; 1:280 Mega), Helix (1:367 Hobby; 1:58 Breaker), Let's Go (1:470 Hobby; 1:65 Breaker), Radiating Rookies (1:771 Hobby; 1:49 Breaker), Rock Stars (1:353 Hobby; 1:49 Breaker) and Ultraviolet All-Stars (1:470 Hobby; 1:65 Breaker).",
     "Each Hobby box case should contain two SSP inserts, on average.",
+    "Autos",
     "Shifting to the signatures, the 2024-25 Topps Chrome Basketball checklist offers several autographed sets.",
     "Look for throwback styles in 1973 Topps Autographs (1:49 Hobby). Collectors may also recognize the Chromographs (1:194 Value Blaster; 1:164 Mega) series from the 2000s.",
     "The signed cards keep coming in Future Stars Autographs (1:445 Value Blaster; 1:358 Mega), Next Stop Signatures (1:48 Hobby), Sky-Light Signatures (1:53 Hobby) and Topps Chrome Autographs (1:47 Hobby).",
@@ -6809,7 +6822,7 @@
    "name": "2024-25 Topps Finest Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-finest-cover.webp",
    "formats": [
@@ -6916,7 +6929,7 @@
    "name": "2024-25 Topps Inception Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-inception-cover.webp",
    "formats": [
@@ -6969,7 +6982,7 @@
    "name": "2025-26 Panini Court Kings Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-court-kings-cover.webp",
    "formats": [
@@ -7045,7 +7058,7 @@
    "name": "2025-26 Panini Donruss Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-donruss-cover.webp",
    "formats": [
@@ -7171,7 +7184,7 @@
    "name": "2025-26 Panini Noir Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-noir-cover.webp",
    "formats": [
@@ -7275,7 +7288,7 @@
    "name": "2025-26 Panini Origins Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-origins-cover.webp",
    "formats": [
@@ -7349,7 +7362,7 @@
    "name": "2025-26 Panini Prizm Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-prizm-cover.webp",
    "formats": [
@@ -7533,7 +7546,7 @@
    "name": "2025-26 Panini Select Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-select-cover.webp",
    "formats": [
@@ -7725,7 +7738,7 @@
    "name": "2025-26 Panini Signature Series Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-signature-series-cover.webp",
    "formats": [
@@ -7793,7 +7806,7 @@
    "name": "2025-26 Topps Flagship Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-flagship-cover.webp",
    "formats": [
@@ -7989,7 +8002,7 @@
    "name": "2025-26 Topps Bowman Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-bowman-cover.webp",
    "formats": [
@@ -8219,7 +8232,7 @@
    "name": "2025-26 Topps Chrome Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "21/12/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-chrome-cover.webp",
    "formats": [
@@ -8498,9 +8511,6 @@
     "Ce Chrome NBA suit la sortie de Topps Basketball 2025-26 (la série principale). Il existe aussi Topps Chrome Update Series Basketball 2025-26.",
     "La checklist",
     "La checklist Topps Chrome 2025-26 promet des autos des meilleurs rookies comme Ace Bailey, Cooper Flagg et Dylan Harper, ainsi que des superstars LeBron James, Stephen Curry et Victor Wembanyama.",
-    "Programme MVP",
-    "Le programme de rachat Topps Chrome MVP fait ses débuts en NBA avec Topps Chrome 2025-26. Déjà connu des collectionneurs en MLB, il offre un avoir en boutique pour les cartes de base et les parallèles du MVP NBA 2025-26, Shai Gilgeous-Alexander. Cela ne concerne que la carte n°141.",
-    "Chaque carte a une valeur d'avoir fixe, de 20 $ pour la carte de base à 200 $ pour les parallèles de base numérotées à moins de 100 exemplaires.",
     "Base et parallèles",
     "Rookies, vétérans et légendes complètent la base de 299 cartes de Topps Chrome 2025-26.",
     "Parmi les parallèles limitées : la FrozenFractor, numérotée « à l'envers » sur cinq exemplaires, et la SuperFractor 1/1.",
@@ -8515,7 +8525,10 @@
     "Les talents de première année se trouvent notamment dans Future Stars Autographs.",
     "Next Stop Signatures est un autre endroit où trouver des autos de la classe de rookies.",
     "Topps Certified Autograph Issue propose des rookies dans les boîtes Hobby et des vétérans dans les boîtes Retail.",
-    "Topps a aussi annoncé des redemptions Gold NBA Logoman Relics (/4), avec le patch spécial porté par les lauréats des trophées 2024-25 : Evan Mobley (meilleur défenseur), Shai Gilgeous-Alexander (MVP) et Stephon Castle (rookie de l'année). Il existe aussi une version avec auto signé sur la carte (1/1)."
+    "Topps a aussi annoncé des redemptions Gold NBA Logoman Relics (/4), avec le patch spécial porté par les lauréats des trophées 2024-25 : Evan Mobley (meilleur défenseur), Shai Gilgeous-Alexander (MVP) et Stephon Castle (rookie de l'année). Il existe aussi une version avec auto signé sur la carte (1/1).",
+    "Programme MVP",
+    "Le programme de rachat Topps Chrome MVP fait ses débuts en NBA avec Topps Chrome 2025-26. Déjà connu des collectionneurs en MLB, il offre un avoir en boutique pour les cartes de base et les parallèles du MVP NBA 2025-26, Shai Gilgeous-Alexander. Cela ne concerne que la carte n°141.",
+    "Chaque carte a une valeur d'avoir fixe, de 20 $ pour la carte de base à 200 $ pour les parallèles de base numérotées à moins de 100 exemplaires."
    ],
    "checklist_id": "2025-26-topps-chrome-basketball-checklist"
   },
@@ -8524,7 +8537,7 @@
    "name": "2025-26 Topps Chrome Black Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-chrome-black-cover.webp",
    "formats": [
@@ -8612,7 +8625,7 @@
    "name": "2025-26 Topps Chrome Update Sapphire Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-chrome-update-sapphire-cover.webp",
    "formats": [
@@ -8671,7 +8684,7 @@
    "name": "2025-26 Topps Chrome Update Series Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-chrome-update-series-cover.webp",
    "formats": [
@@ -8839,7 +8852,7 @@
    "name": "2025-26 Topps Chrome Cactus Jack Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-chrome-cactus-jack-cover.webp",
    "formats": [
@@ -8892,7 +8905,7 @@
    "name": "2025-26 Topps Cosmic Chrome Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-cosmic-chrome-cover.webp",
    "formats": [
@@ -9037,7 +9050,7 @@
    "name": "2025-26 Topps Definitive Collection Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-definitive-collection-cover.webp",
    "formats": [
@@ -9113,7 +9126,7 @@
    "name": "2025-26 Topps Finest Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-finest-cover.webp",
    "formats": [
@@ -9232,12 +9245,65 @@
    ],
    "checklist_id": "2025-26-topps-finest-basketball-checklist"
   },
+  "2025-26-topps-five-star-basketball-checklist": {
+   "source_slug": "2025-26-topps-five-star",
+   "name": "2025-26 Topps Five Star Basketball",
+   "season": "2025-26",
+   "brand": "Topps",
+   "checklist_updated": "07/12/2026",
+   "odds_published": true,
+   "cover_image": "/boxes/2025-26-topps-five-star-cover.webp",
+   "formats": [
+    {
+     "name": "Hobby",
+     "aliases": [
+      "Hobby"
+     ],
+     "description": "La boîte des collectionneurs, vendue en boutique spécialisée : c'est là qu'il y a les autos.",
+     "release_date": null,
+     "cards_per_pack": 6,
+     "packs_per_box": 1,
+     "boxes_per_case": 3,
+     "cards_per_box": 6,
+     "price_usd": null,
+     "autos_per_box": 5,
+     "autos_per_case": 15,
+     "case_from_shops": false,
+     "contents": [
+      {
+       "fr": "5 autos",
+       "vo": "5 Autographs",
+       "auto": true
+      }
+     ],
+     "image": null
+    }
+   ],
+   "presentation": [
+    "En bref",
+    "Appearing late in the collecting season, 2025-26 Topps Five Star Basketball makes its official NBA debut. Each Hobby box contains five autographs.",
+    "The product offers another run at the 2025 draft class that features Cooper Flagg, Dylan Harper, Kon Knueppel and Ace Bailey.",
+    "Many of the designs are similar or identical to 2026 Topps Five Star Baseball.",
+    "The premium release comes with an initial price of $1,999.99 per box via an EQL raffle.",
+    "La checklist",
+    "Building off the premium MLB brand, the 2025-26 Topps Five Star Basketball checklist focuses on the NBA's top stars and rookies, including on-card autographs.",
+    "Base et parallèles",
+    "Each box includes one Base Set card, with the main Gold edition capped at 50 copies.",
+    "There are also several low-numbered parallels:VO",
+    "Autos",
+    "In addition, many hard-signed cards are on the menu in 2025-26 Topps Five Star Basketball. Look for key names in Five Star Autographs and Five Star Rookie Autographs with one-of-one FoilFractor parallels.",
+    "Top talent appears in Five Star Phenoms, adding limited parallels like Red (/5). This is reminiscent of the Five Tool Phenoms baseball edition.",
+    "Ink color changes remain a fixture of the brand, such as limited Silver Signatures and Golden Graphs cards.",
+    "2025-26 Topps Five Star Basketball also showcases game-used swatches in Quintuple Relic Autographs and Quintuple Rookie Relic Autographs."
+   ],
+   "checklist_id": "2025-26-topps-five-star-basketball-checklist"
+  },
   "2025-26-topps-holiday-basketball-checklist": {
    "source_slug": "2025-26-topps-holiday",
    "name": "2025-26 Topps Holiday Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-holiday-cover.webp",
    "formats": [
@@ -9352,7 +9418,7 @@
    "name": "2025-26 Topps Inception Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-inception-cover.webp",
    "formats": [
@@ -9438,7 +9504,7 @@
    "name": "2025-26 Topps Midnight Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-midnight-cover.webp",
    "formats": [
@@ -9501,7 +9567,7 @@
    "name": "2025-26 Topps Motif Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-motif-cover.webp",
    "formats": [
@@ -9583,7 +9649,7 @@
    "name": "2025-26 Topps NBA Hoops Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-nba-hoops-cover.webp",
    "formats": [
@@ -9747,7 +9813,7 @@
    "name": "2025-26 Topps Pristine Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-pristine-cover.webp",
    "formats": [
@@ -9845,7 +9911,7 @@
    "name": "2025-26 Topps Signature Class Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-signature-class-cover.webp",
    "formats": [
@@ -9982,8 +10048,8 @@
    "name": "2025-26 Topps Stadium Club Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
-   "odds_published": false,
+   "checklist_updated": "07/12/2026",
+   "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-stadium-club-cover.webp",
    "formats": [
     {
@@ -9992,7 +10058,7 @@
       "Hobby"
      ],
      "description": "La boîte des collectionneurs, vendue en boutique spécialisée : c'est là qu'il y a les autos.",
-     "release_date": null,
+     "release_date": "2026-11-25",
      "cards_per_pack": 8,
      "packs_per_box": 16,
      "boxes_per_case": 12,
@@ -10018,7 +10084,7 @@
       "Only"
      ],
      "description": "Dans une boîte, en moyenne",
-     "release_date": null,
+     "release_date": "2026-12-03",
      "cards_per_pack": 5,
      "packs_per_box": 3,
      "boxes_per_case": 6,
@@ -10110,13 +10176,31 @@
       }
      ],
      "image": null
+    },
+    {
+     "name": "Super",
+     "aliases": [
+      "Super"
+     ],
+     "description": null,
+     "release_date": null,
+     "cards_per_pack": null,
+     "packs_per_box": null,
+     "boxes_per_case": null,
+     "cards_per_box": null,
+     "price_usd": null,
+     "autos_per_box": null,
+     "autos_per_case": null,
+     "case_from_shops": false,
+     "contents": [],
+     "image": null
     }
    ],
    "presentation": [
     "En bref",
     "Expanding Topps' current NBA portfolio, 2025-26 Topps Stadium Club Basketball returns to collectors after nearly two decades on the shelf. The image-driven brand was last issued for the 2007-08 season.",
     "Given that the 2026-27 NBA season began on October 20, 2026, this is a late entry for the '25-26 collecting year.",
-    "Topps presales came on October 27, 2026, priced at $199.99 per Hobby box. They also offered Megas ($59.99) and Value Blasters ($29.99).",
+    "Topps presales came on October 27, 2026, priced at $199.99 per Hobby box. They also offered Megas ($59.99) and Value Blasters ($29.99). Hobby boxes increased to $209.99 on release day.",
     "La checklist",
     "Keeping its legacy intact, full-bleed photos and on-card autographs help drive the 2025-26 Topps Stadium Club Basketball checklist.",
     "The strong rookie class features Ace Bailey, Cooper Flagg, Dylan Harper, Kon Knueppel, VJ Edgecombe and more.",
@@ -10141,7 +10225,7 @@
    "name": "2025-26 Topps 3 Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-3-cover.webp",
    "formats": [
@@ -10224,12 +10308,123 @@
    ],
    "checklist_id": "2025-26-topps-three-basketball-checklist"
   },
+  "2025-26-topps-x-bob-ross-the-joy-of-basketball-checklist": {
+   "source_slug": "2025-26-topps-x-bob-ross-the-joy-of-basketball",
+   "name": "2025-26 Topps X Bob Ross The Joy of Basketball Basketball",
+   "season": "2025-26",
+   "brand": "Topps",
+   "checklist_updated": "25/11/2026",
+   "odds_published": true,
+   "cover_image": "/boxes/2025-26-topps-x-bob-ross-the-joy-of-basketball-cover.webp",
+   "formats": [
+    {
+     "name": "Collector's",
+     "aliases": [
+      "Collector's"
+     ],
+     "description": "Dans une boîte, en moyenne",
+     "release_date": null,
+     "cards_per_pack": 8,
+     "packs_per_box": 8,
+     "boxes_per_case": null,
+     "cards_per_box": 64,
+     "price_usd": 799.99,
+     "autos_per_box": 1,
+     "autos_per_case": null,
+     "case_from_shops": false,
+     "contents": [
+      {
+       "fr": "1 auto",
+       "vo": "1 Autograph",
+       "auto": true
+      },
+      {
+       "fr": "4 parallèles numérotées",
+       "vo": "4 #'d Parallels",
+       "auto": false
+      },
+      {
+       "fr": "2 inserts",
+       "vo": "2 Inserts",
+       "auto": false
+      },
+      {
+       "fr": "1 variation SP/SSP",
+       "vo": "1 SP/SSP Variation",
+       "auto": false
+      }
+     ],
+     "image": null
+    },
+    {
+     "name": "Happy Little",
+     "aliases": [
+      "Happy Little",
+      "Happy",
+      "Little"
+     ],
+     "description": "Dans une boîte, en moyenne",
+     "release_date": null,
+     "cards_per_pack": 8,
+     "packs_per_box": 1,
+     "boxes_per_case": null,
+     "cards_per_box": 8,
+     "price_usd": 119.99,
+     "autos_per_box": null,
+     "autos_per_case": null,
+     "case_from_shops": false,
+     "contents": [
+      {
+       "fr": "*Inserts - 1:2 packs*",
+       "vo": "*Inserts - 1:2 packs*",
+       "auto": false
+      },
+      {
+       "fr": "*Exclusive Easel Parallel - 1:4 packs*",
+       "vo": "*Exclusive Easel Parallel - 1:4 packs*",
+       "auto": false
+      },
+      {
+       "fr": "*#'d Parallel - 1:3 packs*",
+       "vo": "*#'d Parallel - 1:3 packs*",
+       "auto": false
+      },
+      {
+       "fr": "*Autographs - 1:15 packs*",
+       "vo": "*Autographs - 1:15 packs*",
+       "auto": true
+      }
+     ],
+     "image": null
+    }
+   ],
+   "presentation": [
+    "En bref",
+    "2025-26 Topps X Bob Ross The Joy of Basketball introduces the first NBA cards in collaboration with the Bob Ross estate.",
+    "Initially sold via an EQL raffle, formats include Hobby-like Collector's boxes ($799.99) with one autograph, and Happy Little boxes ($119.99) with one pack. Shipping is expected in 5-7 business days.",
+    "The overall approach is similar to 2025 Topps X Bob Ross The Joy of Baseball.",
+    "La checklist",
+    "Relying on the late artist's signature style, 2025-26 Topps X Bob Ross The Joy of Basketball captures past and present NBA talent in a variety of artistic scenes.",
+    "Inserts",
+    "Many designs feature classic Bob Ross scenery in the background, and the base set comes in multiple parallels.",
+    "Exclusive to Happy Little boxes, the Easel parallel mimics a Bob Ross masterpiece after the final touches.",
+    "There are also numbered parallels that swap the border color, like the one-of-one Midnight Black.",
+    "Base short prints add playful additions, including the first appearance of Peapod the Happy Squirrel (aka \"Pocket Squirrel\"). Look for other changes in the Beauty Is Everywhere SPs. Both of these are exclusive to Hobby Collector boxes.",
+    "Among the inserts, choices include Art of the Dribble, Budding Talent and Over the Mountains.",
+    "Some cards even honor the legend himself. This flagship-style Bob Ross SSP insert is a super short print only found in Hobby Collector boxes.",
+    "Autos",
+    "In addition, the 2025-26 Topps X Bob Ross The Joy of Basketball checklist leaves room for autographs, each numbered to 75 or less.",
+    "Look for top rookies alongside seasoned NBA superstars.",
+    "The rarest parallels add even more to chase."
+   ],
+   "checklist_id": "2025-26-topps-x-bob-ross-the-joy-of-basketball-checklist"
+  },
   "2026-27-topps-flagship-basketball-checklist": {
    "source_slug": "2026-27-topps-flagship",
    "name": "2026-27 Topps Flagship Basketball",
    "season": "2026-27",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "21/12/2026",
    "odds_published": true,
    "cover_image": "/boxes/2026-27-topps-flagship-cover.webp",
    "formats": [
@@ -10478,6 +10673,7 @@
     "The 2026-27 Topps Flagship Basketball checklist continues with many inserts, including several creative entries.",
     "The all-new Poster Factory supplies an explosive dunk complete with a broken-glass background.",
     "Another debut, Levitation heads to outer space with more high flyers on display.",
+    "Topps also offers its annual look back via the 1981-82 Topps Basketball series, which honors the design's 45th anniversary.",
     "Keeping the wood theme intact, Hardwood Stars returns for another run.",
     "Bounce helps kick off the super short print (SSP) lineup, featuring a \"basketball-inspired design and texture built to stand out.\"VO",
     "Other SSPs include All Kings, with a new Gold (1/1) parallel, and Quest for the Crown.",
@@ -10495,8 +10691,8 @@
    "name": "2026-27 Topps NBA Hoops Basketball",
    "season": "2026-27",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
-   "odds_published": false,
+   "checklist_updated": "21/12/2026",
+   "odds_published": true,
    "cover_image": "/boxes/2026-27-topps-nba-hoops-cover.webp",
    "formats": [
     {
@@ -10535,6 +10731,32 @@
      "boxes_per_case": 20,
      "cards_per_box": 72,
      "price_usd": 59.99,
+     "autos_per_box": null,
+     "autos_per_case": null,
+     "case_from_shops": false,
+     "contents": [
+      {
+       "fr": "72 cartes Total",
+       "vo": "72 Total Cards",
+       "auto": false
+      }
+     ],
+     "image": null
+    },
+    {
+     "name": "Fanatics Mega",
+     "aliases": [
+      "Fanatics Mega",
+      "Fanatics",
+      "Mega"
+     ],
+     "description": "Boîte Retail (grande surface ou en ligne), avec des parallèles exclusives.",
+     "release_date": null,
+     "cards_per_pack": 6,
+     "packs_per_box": 12,
+     "boxes_per_case": 20,
+     "cards_per_box": 72,
+     "price_usd": null,
      "autos_per_box": null,
      "autos_per_case": null,
      "case_from_shops": false,
@@ -10620,7 +10842,7 @@
    "name": "2023-24 Panini Donruss EuroLeague Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-donruss-euroleague-cover.webp",
    "formats": [
@@ -10689,7 +10911,7 @@
    "name": "2023-24 Panini Haunted Hoops Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-haunted-hoops-cover.webp",
    "formats": [
@@ -10732,7 +10954,7 @@
    "name": "2023-24 Panini Prizm EuroLeague Basketball",
    "season": "2023-24",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2023-24-panini-prizm-euroleague-cover.webp",
    "formats": [
@@ -10795,7 +11017,7 @@
    "name": "2023-24 Topps Bowman University Best Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-bowman-university-best-cover.webp",
    "formats": [
@@ -10891,7 +11113,7 @@
    "name": "2023-24 Topps Chrome NBL Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-chrome-nbl-cover.webp",
    "formats": [
@@ -10941,7 +11163,7 @@
    "name": "2023-24 Topps Chrome OTE Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-chrome-ote-cover.webp",
    "formats": [
@@ -11010,7 +11232,7 @@
    "name": "2023-24 Topps G League Basketball",
    "season": "2023-24",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2023-24-topps-g-league-cover.webp",
    "formats": [
@@ -11071,7 +11293,7 @@
    "name": "2024-25 Panini Crown Royale EuroLeague Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-crown-royale-euroleague-cover.webp",
    "formats": [
@@ -11133,7 +11355,7 @@
    "name": "2024-25 Panini Donruss EuroLeague Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-donruss-euroleague-cover.webp",
    "formats": [
@@ -11200,7 +11422,7 @@
    "name": "2024-25 Panini Eminence Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-eminence-cover.webp",
    "formats": [
@@ -11250,7 +11472,7 @@
    "name": "2024-25 Panini Flawless Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-flawless-cover.webp",
    "formats": [
@@ -11345,7 +11567,7 @@
    "name": "2024-25 Panini Haunted Hoops Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-haunted-hoops-cover.webp",
    "formats": [
@@ -11386,7 +11608,7 @@
    "name": "2024-25 Panini Prizm Draft Picks Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-prizm-draft-picks-cover.webp",
    "formats": [
@@ -11497,7 +11719,7 @@
    "name": "2024-25 Panini Prizm EuroLeague Basketball",
    "season": "2024-25",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-panini-prizm-euroleague-cover.webp",
    "formats": [
@@ -11601,7 +11823,7 @@
    "name": "2024-25 Topps Bowman University Best Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-bowman-university-best-cover.webp",
    "formats": [
@@ -11727,7 +11949,7 @@
    "name": "2024-25 Topps Bowman University Chrome Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-bowman-university-chrome-cover.webp",
    "formats": [
@@ -11872,7 +12094,7 @@
    "name": "2024-25 Topps Bowman University Chrome Sapphire Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-bowman-university-chrome-sapphire-cover.webp",
    "formats": [
@@ -11917,7 +12139,7 @@
    "name": "2024-25 Topps Chrome NBL Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-chrome-nbl-cover.webp",
    "formats": [
@@ -12039,7 +12261,7 @@
    "name": "2024-25 Topps Chrome Sapphire Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2024-25-topps-chrome-sapphire-cover.webp",
    "formats": [
@@ -12087,7 +12309,7 @@
    "name": "2024-25 Topps G League Basketball",
    "season": "2024-25",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2024-25-topps-g-league-cover.webp",
    "formats": [
@@ -12153,7 +12375,7 @@
    "name": "2025-26 Panini Contenders EuroLeague Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-contenders-euroleague-cover.webp",
    "formats": [
@@ -12251,7 +12473,7 @@
    "name": "2025-26 Panini Origins EuroLeague Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-origins-euroleague-cover.webp",
    "formats": [
@@ -12350,7 +12572,7 @@
    "name": "2025-26 Panini Select EuroLeague Basketball",
    "season": "2025-26",
    "brand": "Panini",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-panini-select-euroleague-cover.webp",
    "formats": [
@@ -12507,7 +12729,7 @@
    "name": "2025-26 Topps Bowman Mega Box Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-bowman-mega-box-cover.webp",
    "formats": [
@@ -12572,7 +12794,7 @@
    "name": "2025-26 Topps Bowman Sapphire Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": false,
    "cover_image": "/boxes/2025-26-topps-bowman-sapphire-cover.webp",
    "formats": [
@@ -12626,7 +12848,7 @@
    "name": "2025-26 Topps Bowman University Best Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-bowman-university-best-cover.webp",
    "formats": [
@@ -12711,7 +12933,7 @@
    "name": "2025-26 Topps NBL Basketball",
    "season": "2025-26",
    "brand": "Topps",
-   "checklist_updated": "12/11/2026",
+   "checklist_updated": "25/11/2026",
    "odds_published": true,
    "cover_image": "/boxes/2025-26-topps-nbl-cover.webp",
    "formats": [
@@ -12756,6 +12978,93 @@
     "As for the main box hits, 2025-26 Topps NBL Basketball adds a few options, including NBL Autographs.",
     "NBL legends are honored in All-Time Greats Autographs.",
     "Noted as game-used, memorabilia is another possibility, including NBL Relics."
+   ],
+   "checklist_id": null
+  },
+  "thc:2025-26-topps-royalty": {
+   "source_slug": "2025-26-topps-royalty",
+   "name": "2025-26 Topps Royalty Basketball",
+   "season": "2025-26",
+   "brand": "Topps",
+   "checklist_updated": "21/12/2026",
+   "odds_published": false,
+   "cover_image": "/boxes/2025-26-topps-royalty-cover.webp",
+   "formats": [
+    {
+     "name": "Hobby",
+     "aliases": [
+      "Hobby"
+     ],
+     "description": "La boîte des collectionneurs, vendue en boutique spécialisée : c'est là qu'il y a les autos.",
+     "release_date": "2027-01-19",
+     "cards_per_pack": 8,
+     "packs_per_box": 1,
+     "boxes_per_case": null,
+     "cards_per_box": 8,
+     "price_usd": null,
+     "autos_per_box": 4,
+     "autos_per_case": null,
+     "case_from_shops": false,
+     "contents": [
+      {
+       "fr": "4 autos",
+       "vo": "4 Autographs",
+       "auto": true
+      },
+      {
+       "fr": "2 memorabilia",
+       "vo": "2 Relics",
+       "auto": false
+      }
+     ],
+     "image": "/boxes/2025-26-topps-royalty-royalty-fdi-first-day-issue-hobby.webp"
+    },
+    {
+     "name": "FDI",
+     "aliases": [
+      "FDI"
+     ],
+     "description": "Dans une boîte, en moyenne",
+     "release_date": "2027-01-15",
+     "cards_per_pack": 8,
+     "packs_per_box": 1,
+     "boxes_per_case": null,
+     "cards_per_box": 8,
+     "price_usd": null,
+     "autos_per_box": 4,
+     "autos_per_case": null,
+     "case_from_shops": false,
+     "contents": [
+      {
+       "fr": "1 FDI Rookie Patch Auto (/12)",
+       "vo": "1 FDI Rookie Patch Auto (/12)",
+       "auto": false
+      },
+      {
+       "fr": "3 autos en plus",
+       "vo": "3 Additional Autographs",
+       "auto": true
+      },
+      {
+       "fr": "2 memorabilia",
+       "vo": "2 Relics",
+       "auto": false
+      }
+     ],
+     "image": null
+    }
+   ],
+   "presentation": [
+    "En bref",
+    "Another late-season option for collectors, 2025-26 Topps Royalty Basketball arrives months into the 2026-27 NBA season.",
+    "Topps continues to rely on the 2025 NBA Draft class that features Ace Bailey, Cooper Flagg, Dylan Harper, Kon Knueppel and more.",
+    "The First Day Issues (FDI) boxes opened the presales on December 17, 2026, via \"Dutch Auction\" pricing that started at $12,500 and sold out at $11,500. Every box has one exclusive FDI Rookie Patch Autograph (/12).",
+    "While Royalty debuted on the court for the 2023-24 season, this 2025-26 release marks the first NBA-licensed edition. Packing two autographs and two relics, the unlicensed '23-24 boxes initially sold for $499.99 on release day.",
+    "La checklist",
+    "Maintaining the familiar high-end style seen across many sports, the 2025-26 Topps Royalty Basketball checklist covers top veterans and rookies.",
+    "The marbleized base set adds rare parallels with subtle color changes, like Gold (/10), Green (/5) and Platinum (1/1).",
+    "Fans can find signatures from the celebrated draft class in Rookie Autographs and more.",
+    "The rarest parallel is the one-of-one Platinum version."
    ],
    "checklist_id": null
   }

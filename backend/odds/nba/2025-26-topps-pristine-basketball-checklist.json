@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-pristine-basketball-checklist",
  "product_label": "2025-26 Topps Pristine Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "instant_packs",
@@ -406,6 +406,26 @@
     "hobby": 2184,
     "fdi": 2241,
     "instant_packs": 5977
+   }
+  },
+  {
+   "label": "Pristine Pair Dual Autographs Pristine Red /5",
+   "set": "Pristine Pair Dual Autographs",
+   "parallel": "Pristine Red",
+   "odds": {
+    "hobby": 2547,
+    "fdi": 2615,
+    "instant_packs": 6973
+   }
+  },
+  {
+   "label": "Pristine Pair Dual Autographs Pristine Black /1",
+   "set": "Pristine Pair Dual Autographs",
+   "parallel": "Pristine Black",
+   "odds": {
+    "hobby": 11888,
+    "fdi": 12203,
+    "instant_packs": 32542
    }
   },
   {

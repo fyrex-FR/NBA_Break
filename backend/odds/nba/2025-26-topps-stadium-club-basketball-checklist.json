@@ -3,88 +3,366 @@
  "sport": "nba",
  "checklist_id": "2025-26-topps-stadium-club-basketball-checklist",
  "product_label": "2025-26 Topps Stadium Club Basketball",
- "source": "Disponibilité par format (fiche Topps, Cardsmiths, Giant Sports Cards) — cotes officielles non publiées",
- "availability_only": true,
- "updated_at": "2026-11-20",
+ "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
    "label": "Hobby",
    "channel": "hobby",
    "group": "hobby",
-   "packs_per_box": 16
+   "packs_per_box": 16,
+   "boxes_per_case": 12
   },
   {
    "key": "members_only",
    "label": "Members Only",
    "channel": "special",
    "group": "members_only",
-   "packs_per_box": 3
+   "packs_per_box": 3,
+   "boxes_per_case": 6
+  },
+  {
+   "key": "mega",
+   "label": "Mega",
+   "channel": "retail",
+   "group": "mega",
+   "packs_per_box": 10,
+   "boxes_per_case": 20
+  },
+  {
+   "key": "value_blaster",
+   "label": "Value Blaster",
+   "channel": "retail",
+   "group": "value",
+   "packs_per_box": 6,
+   "boxes_per_case": 40
+  },
+  {
+   "key": "fat_packs",
+   "label": "Fat Packs",
+   "channel": "retail",
+   "group": "fat_pack",
+   "packs_per_box": 1,
+   "boxes_per_case": 108
+  },
+  {
+   "key": "super",
+   "label": "Super",
+   "channel": "special",
+   "group": "super"
   }
  ],
  "rows": [
   {
-   "label": "Base",
+   "label": "Base Light Blue",
    "set": "Base",
-   "parallel": "",
+   "parallel": "Light Blue",
    "odds": {
-    "hobby": null
+    "mega": 1
    }
   },
   {
-   "label": "Stadium Club Collection Base Card",
-   "set": "Stadium Club Collection Base Card",
-   "parallel": "",
+   "label": "Base Lime Green",
+   "set": "Base",
+   "parallel": "Lime Green",
    "odds": {
-    "hobby": null
+    "value_blaster": 1
    }
   },
   {
-   "label": "Rookie Shot",
-   "set": "Rookie Shot",
-   "parallel": "",
+   "label": "Base Pink",
+   "set": "Base",
+   "parallel": "Pink",
    "odds": {
-    "hobby": null
+    "fat_packs": 1
    }
   },
   {
-   "label": "Stadium Club Collection Chrome Base Card",
-   "set": "Stadium Club Collection Chrome Base Card",
-   "parallel": "",
+   "label": "Base Night Vision",
+   "set": "Base",
+   "parallel": "Night Vision",
    "odds": {
-    "hobby": null
+    "hobby": 1
    }
   },
   {
-   "label": "Rookie Takeover",
-   "set": "Rookie Takeover",
-   "parallel": "",
+   "label": "Base Bronze",
+   "set": "Base",
+   "parallel": "Bronze",
    "odds": {
-    "hobby": null
+    "hobby": 8
    }
   },
   {
-   "label": "Oversized Stadium Club Basketball Card",
-   "set": "Oversized Stadium Club Basketball Card",
-   "parallel": "",
+   "label": "Base Turquoise",
+   "set": "Base",
+   "parallel": "Turquoise",
    "odds": {
-    "hobby": null
+    "hobby": 16,
+    "value_blaster": 960,
+    "mega": 976,
+    "fat_packs": 363
    }
   },
   {
-   "label": "Base Members Only",
+   "label": "Base Gray /250",
+   "set": "Base",
+   "parallel": "Gray",
+   "odds": {
+    "hobby": 44,
+    "value_blaster": 1737,
+    "mega": 1150,
+    "fat_packs": 415
+   }
+  },
+  {
+   "label": "Base Yellow /199",
+   "set": "Base",
+   "parallel": "Yellow",
+   "odds": {
+    "hobby": 55,
+    "value_blaster": 2184,
+    "mega": 1445,
+    "fat_packs": 521
+   }
+  },
+  {
+   "label": "Base Blue /150",
+   "set": "Base",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 73,
+    "value_blaster": 2897,
+    "mega": 1916,
+    "fat_packs": 692
+   }
+  },
+  {
+   "label": "Base Green /99",
+   "set": "Base",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 111,
+    "value_blaster": 4390,
+    "mega": 2906,
+    "fat_packs": 1046
+   }
+  },
+  {
+   "label": "Base Purple /75",
+   "set": "Base",
+   "parallel": "Purple",
+   "odds": {
+    "hobby": 147,
+    "value_blaster": 5790,
+    "mega": 3837,
+    "fat_packs": 1383
+   }
+  },
+  {
+   "label": "Base Gold /50",
+   "set": "Base",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 220,
+    "value_blaster": 8690,
+    "mega": 5752,
+    "fat_packs": 2077
+   }
+  },
+  {
+   "label": "Base Orange /25",
+   "set": "Base",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 440,
+    "value_blaster": 17350,
+    "mega": 11524,
+    "fat_packs": 4140
+   }
+  },
+  {
+   "label": "Base Black /10",
+   "set": "Base",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 1100,
+    "value_blaster": 43374,
+    "mega": 28710,
+    "fat_packs": 10351
+   }
+  },
+  {
+   "label": "Base Club Reserve /10",
+   "set": "Base",
+   "parallel": "Club Reserve",
+   "odds": {
+    "hobby": 1100,
+    "value_blaster": 43374,
+    "mega": 28710,
+    "fat_packs": 10351
+   }
+  },
+  {
+   "label": "Base Gold Rainbow /1",
+   "set": "Base",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 11025,
+    "value_blaster": 419280,
+    "mega": 302764,
+    "fat_packs": 100062
+   }
+  },
+  {
+   "label": "Base Members Only Chrome",
    "set": "Base Members Only",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "members_only": 1
    }
   },
   {
-   "label": "Base Members Only II",
-   "set": "Base Members Only II",
+   "label": "Base Members Only Chrome Pink Refractor",
+   "set": "Base Members Only",
+   "parallel": "Pink Refractor",
+   "odds": {
+    "members_only": 3
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Light Blue Refractor",
+   "set": "Base Members Only",
+   "parallel": "Light Blue Refractor",
+   "odds": {
+    "members_only": 4
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Lime Green Refractor",
+   "set": "Base Members Only",
+   "parallel": "Lime Green Refractor",
+   "odds": {
+    "members_only": 6
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Lavender Refractor",
+   "set": "Base Members Only",
+   "parallel": "Lavender Refractor",
+   "odds": {
+    "members_only": 8
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Indigo Refractor",
+   "set": "Base Members Only",
+   "parallel": "Indigo Refractor",
+   "odds": {
+    "members_only": 12
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Donuts Refractor",
+   "set": "Base Members Only",
+   "parallel": "Donuts Refractor",
+   "odds": {
+    "members_only": 24
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Blue Refractor /150",
+   "set": "Base Members Only",
+   "parallel": "Blue Refractor",
+   "odds": {
+    "members_only": 3
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Green Refractor /99",
+   "set": "Base Members Only",
+   "parallel": "Green Refractor",
+   "odds": {
+    "members_only": 4
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Purple Refractor /75",
+   "set": "Base Members Only",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "members_only": 6
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Gold Refractor /50",
+   "set": "Base Members Only",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "members_only": 9
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Pulsar Refractor /30",
+   "set": "Base Members Only",
+   "parallel": "Pulsar Refractor",
+   "odds": {
+    "members_only": 15
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Orange Refractor /25",
+   "set": "Base Members Only",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "members_only": 18
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Black Refractor /10",
+   "set": "Base Members Only",
+   "parallel": "Black Refractor",
+   "odds": {
+    "members_only": 44
+   }
+  },
+  {
+   "label": "Base Members Only Chrome Red Refractor /5",
+   "set": "Base Members Only",
+   "parallel": "Red Refractor",
+   "odds": {
+    "members_only": 89
+   }
+  },
+  {
+   "label": "Base Members Only Chrome SuperFractor /1",
+   "set": "Base Members Only",
+   "parallel": "SuperFractor",
+   "odds": {
+    "members_only": 445
+   }
+  },
+  {
+   "label": "Base Design Variations",
+   "set": "Base Cards Design Variation",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "hobby": 575,
+    "mega": 1569,
+    "value_blaster": 1943,
+    "fat_packs": 1042
+   }
+  },
+  {
+   "label": "Base Image Variations",
+   "set": "Base Cards Image Variation",
+   "parallel": "",
+   "odds": {
+    "hobby": 575,
+    "mega": 1569,
+    "value_blaster": 1943,
+    "fat_packs": 1042
    }
   },
   {
@@ -92,215 +370,95 @@
    "set": "Base Members Only Rookie Photo Variation",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "members_only": 178
    }
   },
   {
-   "label": "Base Cards Image Variation",
-   "set": "Base Cards Image Variation",
+   "label": "Base Autographs",
+   "set": "Base Autographs",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "hobby": 27,
+    "mega": 74,
+    "value_blaster": 224,
+    "fat_packs": 333
    }
   },
   {
-   "label": "Base Cards Design Variation",
-   "set": "Base Cards Design Variation",
-   "parallel": "",
+   "label": "Base Autographs Yellow /199",
+   "set": "Base Autographs",
+   "parallel": "Yellow",
    "odds": {
-    "hobby": null
+    "hobby": 127,
+    "value_blaster": 1325,
+    "mega": 597,
+    "fat_packs": 1170
    }
   },
   {
-   "label": "Beam Team",
-   "set": "Beam Team",
-   "parallel": "",
+   "label": "Base Autographs Blue /150",
+   "set": "Base Autographs",
+   "parallel": "Blue",
    "odds": {
-    "hobby": null
+    "hobby": 200,
+    "value_blaster": 1893,
+    "mega": 871,
+    "fat_packs": 1118
    }
   },
   {
-   "label": "Pure Focus",
-   "set": "Pure Focus",
-   "parallel": "",
+   "label": "Base Autographs Turquoise /99",
+   "set": "Base Autographs",
+   "parallel": "Turquoise",
    "odds": {
-    "hobby": null
+    "hobby": 301,
+    "value_blaster": 3691,
+    "mega": 1418,
+    "fat_packs": 2533
    }
   },
   {
-   "label": "Framed Greatness",
-   "set": "Framed Greatness",
-   "parallel": "",
+   "label": "Base Autographs Gold /50",
+   "set": "Base Autographs",
+   "parallel": "Gold",
    "odds": {
-    "hobby": null
+    "hobby": 642,
+    "value_blaster": 4104,
+    "mega": 2497,
+    "fat_packs": 3706
    }
   },
   {
-   "label": "Concentration",
-   "set": "Concentration",
-   "parallel": "",
+   "label": "Base Autographs Orange /25",
+   "set": "Base Autographs",
+   "parallel": "Orange",
    "odds": {
-    "hobby": null
+    "hobby": 1453,
+    "value_blaster": 5370,
+    "mega": 4331,
+    "fat_packs": 2886
    }
   },
   {
-   "label": "Coming Into Focus",
-   "set": "Coming Into Focus",
-   "parallel": "",
+   "label": "Base Autographs Black /10",
+   "set": "Base Autographs",
+   "parallel": "Black",
    "odds": {
-    "hobby": null
+    "hobby": 2955,
+    "value_blaster": 10353,
+    "mega": 8368,
+    "fat_packs": 5559
    }
   },
   {
-   "label": "In Case Of Emergency",
-   "set": "In Case Of Emergency",
-   "parallel": "",
+   "label": "Base Autographs Gold Rainbow /1",
+   "set": "Base Autographs",
+   "parallel": "Gold Rainbow",
    "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Triumvirates",
-   "set": "Triumvirates",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Triumvirates Nickname",
-   "set": "Triumvirates Nickname",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Stadium Squad",
-   "set": "Stadium Squad",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Lets Go",
-   "set": "Lets Go",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "The Main Stage",
-   "set": "The Main Stage",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Net Effect",
-   "set": "Net Effect",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "The Follow Through",
-   "set": "The Follow Through",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Members Only Cuts",
-   "set": "Members Only Cuts",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Base Cards I Autograph Variation",
-   "set": "Base Cards I Autograph Variation",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Base Cards II Autograph Variation",
-   "set": "Base Cards II Autograph Variation",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Fresh Frames Autographs",
-   "set": "Fresh Frames Autographs",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Legends Of The Lens Autographs",
-   "set": "Legends Of The Lens Autographs",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Ink Exposure",
-   "set": "Ink Exposure",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Abstract Autographs",
-   "set": "Abstract Autographs",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Cosigners",
-   "set": "Cosigners",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Lonestar Autographs",
-   "set": "Lonestar Autographs",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Rookie Photoshoot Polaroid Signatures",
-   "set": "Rookie Photoshoot Polaroid Signatures",
-   "parallel": "",
-   "odds": {
-    "hobby": null
-   }
-  },
-  {
-   "label": "Rookie Takeover Autograph Parallel",
-   "set": "Rookie Takeover Autograph Parallel",
-   "parallel": "",
-   "odds": {
-    "hobby": null
+    "hobby": 29151,
+    "value_blaster": 102681,
+    "mega": 83260,
+    "fat_packs": 54579
    }
   },
   {
@@ -308,15 +466,451 @@
    "set": "Base Members Only Photo Variation Autographs",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "members_only": 6
    }
   },
   {
-   "label": "Stadium Club Collection Chrome Base Card Autographs",
-   "set": "Stadium Club Collection Chrome Base Card Autographs",
+   "label": "Base Members Only Photo Variation Autographs Green Refractor /99",
+   "set": "Base Members Only Photo Variation Autographs",
+   "parallel": "Green Refractor",
+   "odds": {
+    "members_only": 34
+   }
+  },
+  {
+   "label": "Base Members Only Photo Variation Autographs Purple Refractor /75",
+   "set": "Base Members Only Photo Variation Autographs",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "members_only": 37
+   }
+  },
+  {
+   "label": "Base Members Only Photo Variation Autographs Gold Refractor /50",
+   "set": "Base Members Only Photo Variation Autographs",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "members_only": 42
+   }
+  },
+  {
+   "label": "Base Members Only Photo Variation Autographs Orange Refractor /25",
+   "set": "Base Members Only Photo Variation Autographs",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "members_only": 87
+   }
+  },
+  {
+   "label": "Base Members Only Photo Variation Autographs Black Refractor /10",
+   "set": "Base Members Only Photo Variation Autographs",
+   "parallel": "Black Refractor",
+   "odds": {
+    "members_only": 180
+   }
+  },
+  {
+   "label": "Base Members Only Photo Variation Autographs SuperFractor /1",
+   "set": "Base Members Only Photo Variation Autographs",
+   "parallel": "SuperFractor",
+   "odds": {
+    "members_only": 1789
+   }
+  },
+  {
+   "label": "Abstract Autographs",
+   "set": "Abstract Autographs",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "hobby": 1079,
+    "mega": 3053,
+    "value_blaster": 3783,
+    "fat_packs": 2028
+   }
+  },
+  {
+   "label": "Abstract Autographs Turquoise /99",
+   "set": "Abstract Autographs",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 2337,
+    "value_blaster": 8194,
+    "mega": 6608,
+    "fat_packs": 4415
+   }
+  },
+  {
+   "label": "Abstract Autographs Gold /50",
+   "set": "Abstract Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4623,
+    "value_blaster": 16230,
+    "mega": 13112,
+    "fat_packs": 8701
+   }
+  },
+  {
+   "label": "Abstract Autographs Orange /25",
+   "set": "Abstract Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 8912,
+    "value_blaster": 31251,
+    "mega": 25230,
+    "fat_packs": 16677
+   }
+  },
+  {
+   "label": "Abstract Autographs Black /10",
+   "set": "Abstract Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 22337,
+    "value_blaster": 78615,
+    "mega": 62838,
+    "fat_packs": 42884
+   }
+  },
+  {
+   "label": "Abstract Autographs Gold Rainbow /1",
+   "set": "Abstract Autographs",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 838560,
+    "mega": 666080,
+    "fat_packs": 600372
+   }
+  },
+  {
+   "label": "Co-Signers",
+   "set": "Cosigners",
+   "parallel": "",
+   "odds": {
+    "hobby": 4037,
+    "mega": 11445,
+    "value_blaster": 14173,
+    "fat_packs": 7600
+   }
+  },
+  {
+   "label": "Co-Signers Turquoise /99",
+   "set": "Cosigners",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 11543,
+    "value_blaster": 40575,
+    "mega": 32651,
+    "fat_packs": 22236
+   }
+  },
+  {
+   "label": "Co-Signers Gold /50",
+   "set": "Cosigners",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 14214,
+    "value_blaster": 49815,
+    "mega": 40125,
+    "fat_packs": 27290
+   }
+  },
+  {
+   "label": "Co-Signers Orange /25",
+   "set": "Cosigners",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 11241,
+    "value_blaster": 39617,
+    "mega": 32023,
+    "fat_packs": 21442
+   }
+  },
+  {
+   "label": "Co-Signers Black /10",
+   "set": "Cosigners",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 22932,
+    "value_blaster": 79863,
+    "mega": 64046,
+    "fat_packs": 42884
+   }
+  },
+  {
+   "label": "Co-Signers Gold Rainbow /1",
+   "set": "Cosigners",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 838560,
+    "mega": 666080,
+    "fat_packs": 600372
+   }
+  },
+  {
+   "label": "Fresh Frames Autographs",
+   "set": "Fresh Frames Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 3475,
+    "mega": 9824,
+    "value_blaster": 12182,
+    "fat_packs": 6526
+   }
+  },
+  {
+   "label": "Fresh Frames Autographs Turquoise /99",
+   "set": "Fresh Frames Autographs",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 18900,
+    "value_blaster": 66202,
+    "mega": 53716,
+    "fat_packs": 37523
+   }
+  },
+  {
+   "label": "Fresh Frames Autographs Gold /50",
+   "set": "Fresh Frames Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 13870,
+    "value_blaster": 48848,
+    "mega": 39648,
+    "fat_packs": 26103
+   }
+  },
+  {
+   "label": "Fresh Frames Autographs Orange /25",
+   "set": "Fresh Frames Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 15925,
+    "value_blaster": 55904,
+    "mega": 45005,
+    "fat_packs": 30019
+   }
+  },
+  {
+   "label": "Fresh Frames Autographs Black /10",
+   "set": "Fresh Frames Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 32452,
+    "value_blaster": 114349,
+    "mega": 92511,
+    "fat_packs": 66708
+   }
+  },
+  {
+   "label": "Fresh Frames Autographs Gold Rainbow /1",
+   "set": "Fresh Frames Autographs",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 286656,
+    "value_blaster": 1006272,
+    "mega": 832600,
+    "fat_packs": 600372
+   }
+  },
+  {
+   "label": "Ink Exposure",
+   "set": "Ink Exposure",
+   "parallel": "",
+   "odds": {
+    "hobby": 1217,
+    "mega": 3444,
+    "value_blaster": 4267,
+    "fat_packs": 2291
+   }
+  },
+  {
+   "label": "Ink Exposure Turquoise /99",
+   "set": "Ink Exposure",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 2671,
+    "value_blaster": 9352,
+    "mega": 7552,
+    "fat_packs": 5045
+   }
+  },
+  {
+   "label": "Ink Exposure Gold /50",
+   "set": "Ink Exposure",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 5044,
+    "value_blaster": 17716,
+    "mega": 14294,
+    "fat_packs": 9530
+   }
+  },
+  {
+   "label": "Ink Exposure Orange /25",
+   "set": "Ink Exposure",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 10117,
+    "value_blaster": 35432,
+    "mega": 28710,
+    "fat_packs": 19367
+   }
+  },
+  {
+   "label": "Ink Exposure Black /10",
+   "set": "Ink Exposure",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 25293,
+    "value_blaster": 89846,
+    "mega": 72400,
+    "fat_packs": 50031
+   }
+  },
+  {
+   "label": "Ink Exposure Gold Rainbow /1",
+   "set": "Ink Exposure",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 286656,
+    "value_blaster": 1006272,
+    "mega": 832600,
+    "fat_packs": 600372
+   }
+  },
+  {
+   "label": "Legends of the Lens Autographs",
+   "set": "Legends Of The Lens Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 1708,
+    "mega": 4834,
+    "value_blaster": 5990,
+    "fat_packs": 3211
+   }
+  },
+  {
+   "label": "Legends of the Lens Autographs Turquoise /99",
+   "set": "Legends Of The Lens Autographs",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 3739,
+    "value_blaster": 13103,
+    "mega": 10573,
+    "fat_packs": 7063
+   }
+  },
+  {
+   "label": "Legends of the Lens Autographs Gold /50",
+   "set": "Legends Of The Lens Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 6165,
+    "value_blaster": 21687,
+    "mega": 17437,
+    "fat_packs": 11772
+   }
+  },
+  {
+   "label": "Legends of the Lens Autographs Orange /25",
+   "set": "Legends Of The Lens Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 10617,
+    "value_blaster": 37269,
+    "mega": 30004,
+    "fat_packs": 20012
+   }
+  },
+  {
+   "label": "Legends of the Lens Autographs Black /10",
+   "set": "Legends Of The Lens Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 24224,
+    "value_blaster": 85277,
+    "mega": 69383,
+    "fat_packs": 46182
+   }
+  },
+  {
+   "label": "Legends of the Lens Autographs Gold Rainbow /1",
+   "set": "Legends Of The Lens Autographs",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 1006272,
+    "mega": 832600,
+    "fat_packs": 600372
+   }
+  },
+  {
+   "label": "Lone Star Signatures",
+   "set": "Lonestar Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 2996,
+    "mega": 8474,
+    "value_blaster": 10504,
+    "fat_packs": 5664
+   }
+  },
+  {
+   "label": "Lone Star Signatures Turquoise /99",
+   "set": "Lonestar Autographs",
+   "parallel": "Turquoise",
+   "odds": {
+    "hobby": 6277,
+    "value_blaster": 22067,
+    "mega": 17810,
+    "fat_packs": 12007
+   }
+  },
+  {
+   "label": "Lone Star Signatures Gold /50",
+   "set": "Lonestar Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 9347,
+    "value_blaster": 32885,
+    "mega": 26432,
+    "fat_packs": 17658
+   }
+  },
+  {
+   "label": "Lone Star Signatures Orange /25",
+   "set": "Lonestar Autographs",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9717,
+    "value_blaster": 33996,
+    "mega": 27524,
+    "fat_packs": 18193
+   }
+  },
+  {
+   "label": "Lone Star Signatures Black /10",
+   "set": "Lonestar Autographs",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 24224,
+    "value_blaster": 85277,
+    "mega": 69383,
+    "fat_packs": 46182
+   }
+  },
+  {
+   "label": "Lone Star Signatures Gold Rainbow /1",
+   "set": "Lonestar Autographs",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 838560,
+    "mega": 666080,
+    "fat_packs": 600372
    }
   },
   {
@@ -324,19 +918,1137 @@
    "set": "Members Only Marks",
    "parallel": "",
    "odds": {
-    "hobby": null
+    "members_only": 4
+   }
+  },
+  {
+   "label": "Members Only Marks Green Refractor /99",
+   "set": "Members Only Marks",
+   "parallel": "Green Refractor",
+   "odds": {
+    "members_only": 21
+   }
+  },
+  {
+   "label": "Members Only Marks Purple Refractor /75",
+   "set": "Members Only Marks",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "members_only": 27
+   }
+  },
+  {
+   "label": "Members Only Marks Gold Refractor /50",
+   "set": "Members Only Marks",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "members_only": 39
+   }
+  },
+  {
+   "label": "Members Only Marks Orange Refractor /25",
+   "set": "Members Only Marks",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "members_only": 76
+   }
+  },
+  {
+   "label": "Members Only Marks Black Refractor /10",
+   "set": "Members Only Marks",
+   "parallel": "Black Refractor",
+   "odds": {
+    "members_only": 179
+   }
+  },
+  {
+   "label": "Members Only Marks SuperFractor /1",
+   "set": "Members Only Marks",
+   "parallel": "SuperFractor",
+   "odds": {
+    "members_only": 1789
+   }
+  },
+  {
+   "label": "Rookie Photoshoot Polaroid Signatures",
+   "set": "Rookie Photoshoot Polaroid Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 107496,
+    "mega": 416300,
+    "value_blaster": 503136,
+    "fat_packs": 300186
+   }
+  },
+  {
+   "label": "Beam Team",
+   "set": "Beam Team",
+   "parallel": "",
+   "odds": {
+    "hobby": 192,
+    "mega": 800,
+    "value_blaster": 960,
+    "fat_packs": 648
+   }
+  },
+  {
+   "label": "Coming Into Focus",
+   "set": "Coming Into Focus",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "mega": 4,
+    "value_blaster": 4,
+    "fat_packs": 2
+   }
+  },
+  {
+   "label": "Coming Into Focus Blue /150",
+   "set": "Coming Into Focus",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1533,
+    "value_blaster": 5187,
+    "mega": 4200,
+    "fat_packs": 2780
+   }
+  },
+  {
+   "label": "Coming Into Focus Green /99",
+   "set": "Coming Into Focus",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2324,
+    "value_blaster": 7862,
+    "mega": 6344,
+    "fat_packs": 4228
+   }
+  },
+  {
+   "label": "Coming Into Focus Gold /50",
+   "set": "Coming Into Focus",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4599,
+    "value_blaster": 15577,
+    "mega": 12520,
+    "fat_packs": 8339
+   }
+  },
+  {
+   "label": "Coming Into Focus Orange /25",
+   "set": "Coming Into Focus",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9198,
+    "value_blaster": 31251,
+    "mega": 25041,
+    "fat_packs": 16677
+   }
+  },
+  {
+   "label": "Coming Into Focus Black /10",
+   "set": "Coming Into Focus",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23242,
+    "value_blaster": 78615,
+    "mega": 62838,
+    "fat_packs": 42884
+   }
+  },
+  {
+   "label": "Coming Into Focus Red /5",
+   "set": "Coming Into Focus",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 46485,
+    "value_blaster": 157230,
+    "mega": 123348,
+    "fat_packs": 85767
+   }
+  },
+  {
+   "label": "Coming Into Focus Gold Rainbow /1",
+   "set": "Coming Into Focus",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 781640,
+    "mega": 626720,
+    "fat_packs": 438372
+   }
+  },
+  {
+   "label": "Concentration",
+   "set": "Concentration",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "mega": 4,
+    "value_blaster": 4,
+    "fat_packs": 2
+   }
+  },
+  {
+   "label": "Concentration Blue /150",
+   "set": "Concentration",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1533,
+    "value_blaster": 5187,
+    "mega": 4200,
+    "fat_packs": 2780
+   }
+  },
+  {
+   "label": "Concentration Green /99",
+   "set": "Concentration",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2324,
+    "value_blaster": 7862,
+    "mega": 6344,
+    "fat_packs": 4228
+   }
+  },
+  {
+   "label": "Concentration Gold /50",
+   "set": "Concentration",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4599,
+    "value_blaster": 15577,
+    "mega": 12520,
+    "fat_packs": 8339
+   }
+  },
+  {
+   "label": "Concentration Orange /25",
+   "set": "Concentration",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9198,
+    "value_blaster": 31251,
+    "mega": 25041,
+    "fat_packs": 16677
+   }
+  },
+  {
+   "label": "Concentration Black /10",
+   "set": "Concentration",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23242,
+    "value_blaster": 78615,
+    "mega": 62838,
+    "fat_packs": 42884
+   }
+  },
+  {
+   "label": "Concentration Red /5",
+   "set": "Concentration",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 46485,
+    "value_blaster": 157230,
+    "mega": 123348,
+    "fat_packs": 85767
+   }
+  },
+  {
+   "label": "Concentration Gold Rainbow /1",
+   "set": "Concentration",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 781640,
+    "mega": 626720,
+    "fat_packs": 438372
+   }
+  },
+  {
+   "label": "Framed Greatness",
+   "set": "Framed Greatness",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "mega": 4,
+    "value_blaster": 4,
+    "fat_packs": 2
+   }
+  },
+  {
+   "label": "Framed Greatness Blue /150",
+   "set": "Framed Greatness",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1533,
+    "value_blaster": 5187,
+    "mega": 4200,
+    "fat_packs": 2780
+   }
+  },
+  {
+   "label": "Framed Greatness Green /99",
+   "set": "Framed Greatness",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2324,
+    "value_blaster": 7862,
+    "mega": 6344,
+    "fat_packs": 4228
+   }
+  },
+  {
+   "label": "Framed Greatness Gold /50",
+   "set": "Framed Greatness",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4599,
+    "value_blaster": 15577,
+    "mega": 12520,
+    "fat_packs": 8339
+   }
+  },
+  {
+   "label": "Framed Greatness Orange /25",
+   "set": "Framed Greatness",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9198,
+    "value_blaster": 31251,
+    "mega": 25041,
+    "fat_packs": 16677
+   }
+  },
+  {
+   "label": "Framed Greatness Black /10",
+   "set": "Framed Greatness",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23242,
+    "value_blaster": 78615,
+    "mega": 62838,
+    "fat_packs": 42884
+   }
+  },
+  {
+   "label": "Framed Greatness Red /5",
+   "set": "Framed Greatness",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 46485,
+    "value_blaster": 157230,
+    "mega": 123348,
+    "fat_packs": 85767
+   }
+  },
+  {
+   "label": "Framed Greatness Gold Rainbow /1",
+   "set": "Framed Greatness",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 781640,
+    "mega": 626720,
+    "fat_packs": 438372
+   }
+  },
+  {
+   "label": "In Case of Emergency",
+   "set": "In Case Of Emergency",
+   "parallel": "",
+   "odds": {
+    "hobby": 6,
+    "mega": 4,
+    "value_blaster": 4,
+    "fat_packs": 2
+   }
+  },
+  {
+   "label": "In Case of Emergency Blue /150",
+   "set": "In Case Of Emergency",
+   "parallel": "Blue",
+   "odds": {
+    "hobby": 1533,
+    "value_blaster": 5187,
+    "mega": 4200,
+    "fat_packs": 2780
+   }
+  },
+  {
+   "label": "In Case of Emergency Green /99",
+   "set": "In Case Of Emergency",
+   "parallel": "Green",
+   "odds": {
+    "hobby": 2324,
+    "value_blaster": 7862,
+    "mega": 6344,
+    "fat_packs": 4228
+   }
+  },
+  {
+   "label": "In Case of Emergency Gold /50",
+   "set": "In Case Of Emergency",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 4599,
+    "value_blaster": 15577,
+    "mega": 12520,
+    "fat_packs": 8339
+   }
+  },
+  {
+   "label": "In Case of Emergency Orange /25",
+   "set": "In Case Of Emergency",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 9198,
+    "value_blaster": 31251,
+    "mega": 25041,
+    "fat_packs": 16677
+   }
+  },
+  {
+   "label": "In Case of Emergency Black /10",
+   "set": "In Case Of Emergency",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 23242,
+    "value_blaster": 78615,
+    "mega": 62838,
+    "fat_packs": 42884
+   }
+  },
+  {
+   "label": "In Case of Emergency Red /5",
+   "set": "In Case Of Emergency",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 46485,
+    "value_blaster": 157230,
+    "mega": 123348,
+    "fat_packs": 85767
+   }
+  },
+  {
+   "label": "In Case of Emergency Gold Rainbow /1",
+   "set": "In Case Of Emergency",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "hobby": 245705,
+    "value_blaster": 781640,
+    "mega": 626720,
+    "fat_packs": 438372
+   }
+  },
+  {
+   "label": "Let's Go",
+   "set": "Lets Go",
+   "parallel": "",
+   "odds": {
+    "hobby": 26874,
+    "members_only": 2770,
+    "mega": 72400,
+    "value_blaster": 85277,
+    "fat_packs": 50031
+   }
+  },
+  {
+   "label": "Let's Go Red Refractor /5",
+   "set": "Lets Go",
+   "parallel": "Red Refractor",
+   "odds": {
+    "hobby": 286656,
+    "value_blaster": 937968,
+    "mega": 783400,
+    "fat_packs": 438372,
+    "members_only": 28620
+   }
+  },
+  {
+   "label": "Let's Go SuperFractor /1",
+   "set": "Lets Go",
+   "parallel": "SuperFractor",
+   "odds": {
+    "hobby": 1719936,
+    "value_blaster": 4439053
+   }
+  },
+  {
+   "label": "Members Only Cuts",
+   "set": "Members Only Cuts",
+   "parallel": "",
+   "odds": {
+    "members_only": 89
+   }
+  },
+  {
+   "label": "Net Effect",
+   "set": "Net Effect",
+   "parallel": "",
+   "odds": {
+    "members_only": 2
+   }
+  },
+  {
+   "label": "Net Effect Green Refractor /99",
+   "set": "Net Effect",
+   "parallel": "Green Refractor",
+   "odds": {
+    "members_only": 22
+   }
+  },
+  {
+   "label": "Net Effect Purple Refractor /75",
+   "set": "Net Effect",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "members_only": 30
+   }
+  },
+  {
+   "label": "Net Effect Gold Refractor /50",
+   "set": "Net Effect",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "members_only": 44
+   }
+  },
+  {
+   "label": "Net Effect Pulsar Refractor /30",
+   "set": "Net Effect",
+   "parallel": "Pulsar Refractor",
+   "odds": {
+    "members_only": 74
+   }
+  },
+  {
+   "label": "Net Effect Orange Refractor /25",
+   "set": "Net Effect",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "members_only": 89
+   }
+  },
+  {
+   "label": "Net Effect Black Refractor /10",
+   "set": "Net Effect",
+   "parallel": "Black Refractor",
+   "odds": {
+    "members_only": 222
+   }
+  },
+  {
+   "label": "Net Effect Red Refractor /5",
+   "set": "Net Effect",
+   "parallel": "Red Refractor",
+   "odds": {
+    "members_only": 445
+   }
+  },
+  {
+   "label": "Net Effect SuperFractor /1",
+   "set": "Net Effect",
+   "parallel": "SuperFractor",
+   "odds": {
+    "members_only": 2259
+   }
+  },
+  {
+   "label": "Oversized Stadium Club Orange /25",
+   "set": "Oversized Stadium Club Basketball Card",
+   "parallel": "Orange",
+   "odds": {
+    "super": 1681
+   }
+  },
+  {
+   "label": "Oversized Stadium Club Black /10",
+   "set": "Oversized Stadium Club Basketball Card",
+   "parallel": "Black",
+   "odds": {
+    "super": 4212
+   }
+  },
+  {
+   "label": "Oversized Stadium Club Red /5",
+   "set": "Oversized Stadium Club Basketball Card",
+   "parallel": "Red",
+   "odds": {
+    "super": 8319
+   }
+  },
+  {
+   "label": "Oversized Stadium Club Gold Rainbow /1",
+   "set": "Oversized Stadium Club Basketball Card",
+   "parallel": "Gold Rainbow",
+   "odds": {
+    "super": 41593
+   }
+  },
+  {
+   "label": "Pure Focus",
+   "set": "Pure Focus",
+   "parallel": "",
+   "odds": {
+    "hobby": 1920,
+    "mega": 7987,
+    "value_blaster": 9584,
+    "fat_packs": 6456
+   }
+  },
+  {
+   "label": "Rookie Shot Green /99",
+   "set": "Rookie Shot",
+   "parallel": "Green",
+   "odds": {
+    "super": 679
+   }
+  },
+  {
+   "label": "Rookie Shot Purple /75",
+   "set": "Rookie Shot",
+   "parallel": "Purple",
+   "odds": {
+    "super": 897
+   }
+  },
+  {
+   "label": "Rookie Shot Gold /50",
+   "set": "Rookie Shot",
+   "parallel": "Gold",
+   "odds": {
+    "super": 1347
+   }
+  },
+  {
+   "label": "Rookie Shot Orange /25",
+   "set": "Rookie Shot",
+   "parallel": "Orange",
+   "odds": {
+    "super": 2683
+   }
+  },
+  {
+   "label": "Rookie Shot Black /10",
+   "set": "Rookie Shot",
+   "parallel": "Black",
+   "odds": {
+    "super": 6791
+   }
+  },
+  {
+   "label": "Rookie Shot Red /5",
+   "set": "Rookie Shot",
+   "parallel": "Red",
+   "odds": {
+    "super": 13310
+   }
+  },
+  {
+   "label": "Rookie Shot Platinum /1",
+   "set": "Rookie Shot",
+   "parallel": "Platinum",
+   "odds": {
+    "super": 66549
+   }
+  },
+  {
+   "label": "Rookie Takeover Green Refractor /99",
+   "set": "Rookie Takeover",
+   "parallel": "Green Refractor",
+   "odds": {
+    "super": 679
+   }
+  },
+  {
+   "label": "Rookie Takeover Purple Refractor /75",
+   "set": "Rookie Takeover",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "super": 897
+   }
+  },
+  {
+   "label": "Rookie Takeover Gold Refractor /50",
+   "set": "Rookie Takeover",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "super": 1347
+   }
+  },
+  {
+   "label": "Rookie Takeover Orange Refractor /25",
+   "set": "Rookie Takeover",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "super": 2683
+   }
+  },
+  {
+   "label": "Rookie Takeover Black Refractor /10",
+   "set": "Rookie Takeover",
+   "parallel": "Black Refractor",
+   "odds": {
+    "super": 6791
+   }
+  },
+  {
+   "label": "Rookie Takeover Red Refractor /5",
+   "set": "Rookie Takeover",
+   "parallel": "Red Refractor",
+   "odds": {
+    "super": 13310
+   }
+  },
+  {
+   "label": "Rookie Takeover SuperFractor /1",
+   "set": "Rookie Takeover",
+   "parallel": "SuperFractor",
+   "odds": {
+    "super": 66549
+   }
+  },
+  {
+   "label": "Stadium Squad",
+   "set": "Stadium Squad",
+   "parallel": "",
+   "odds": {
+    "hobby": 138,
+    "mega": 4600,
+    "value_blaster": 6959,
+    "fat_packs": 2077
+   }
+  },
+  {
+   "label": "Stadium Squad Gold /50",
+   "set": "Stadium Squad",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2765,
+    "value_blaster": 139760,
+    "mega": 92511,
+    "fat_packs": 40025
+   }
+  },
+  {
+   "label": "Stadium Squad Orange /25",
+   "set": "Stadium Squad",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 5548,
+    "value_blaster": 279520,
+    "mega": 185022,
+    "fat_packs": 85767
+   }
+  },
+  {
+   "label": "Stadium Squad Black /10",
+   "set": "Stadium Squad",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 13870,
+    "value_blaster": 781640,
+    "mega": 447657,
+    "fat_packs": 200124
+   }
+  },
+  {
+   "label": "Stadium Squad Platinum Blue /1",
+   "set": "Stadium Squad",
+   "parallel": "Platinum Blue",
+   "odds": {
+    "hobby": 143328,
+    "value_blaster": 3033840,
+    "mega": 2133600
+   }
+  },
+  {
+   "label": "The Follow Through",
+   "set": "The Follow Through",
+   "parallel": "",
+   "odds": {
+    "members_only": 5
+   }
+  },
+  {
+   "label": "The Follow Through Green Refractor /99",
+   "set": "The Follow Through",
+   "parallel": "Green Refractor",
+   "odds": {
+    "members_only": 45
+   }
+  },
+  {
+   "label": "The Follow Through Purple Refractor /75",
+   "set": "The Follow Through",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "members_only": 59
+   }
+  },
+  {
+   "label": "The Follow Through Gold Refractor /50",
+   "set": "The Follow Through",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "members_only": 89
+   }
+  },
+  {
+   "label": "The Follow Through Pulsar Refractor /30",
+   "set": "The Follow Through",
+   "parallel": "Pulsar Refractor",
+   "odds": {
+    "members_only": 148
+   }
+  },
+  {
+   "label": "The Follow Through Orange Refractor /25",
+   "set": "The Follow Through",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "members_only": 178
+   }
+  },
+  {
+   "label": "The Follow Through Black Refractor /10",
+   "set": "The Follow Through",
+   "parallel": "Black Refractor",
+   "odds": {
+    "members_only": 445
+   }
+  },
+  {
+   "label": "The Follow Through Red Refractor /5",
+   "set": "The Follow Through",
+   "parallel": "Red Refractor",
+   "odds": {
+    "members_only": 894
+   }
+  },
+  {
+   "label": "The Follow Through SuperFractor /1",
+   "set": "The Follow Through",
+   "parallel": "SuperFractor",
+   "odds": {
+    "members_only": 4519
+   }
+  },
+  {
+   "label": "The Main Stage",
+   "set": "The Main Stage",
+   "parallel": "",
+   "odds": {
+    "members_only": 2
+   }
+  },
+  {
+   "label": "The Main Stage Green Refractor /99",
+   "set": "The Main Stage",
+   "parallel": "Green Refractor",
+   "odds": {
+    "members_only": 22
+   }
+  },
+  {
+   "label": "The Main Stage Purple Refractor /75",
+   "set": "The Main Stage",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "members_only": 30
+   }
+  },
+  {
+   "label": "The Main Stage Gold Refractor /50",
+   "set": "The Main Stage",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "members_only": 44
+   }
+  },
+  {
+   "label": "The Main Stage Pulsar Refractor /30",
+   "set": "The Main Stage",
+   "parallel": "Pulsar Refractor",
+   "odds": {
+    "members_only": 74
+   }
+  },
+  {
+   "label": "The Main Stage Orange Refractor /25",
+   "set": "The Main Stage",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "members_only": 89
+   }
+  },
+  {
+   "label": "The Main Stage Black Refractor /10",
+   "set": "The Main Stage",
+   "parallel": "Black Refractor",
+   "odds": {
+    "members_only": 222
+   }
+  },
+  {
+   "label": "The Main Stage Red Refractor /5",
+   "set": "The Main Stage",
+   "parallel": "Red Refractor",
+   "odds": {
+    "members_only": 445
+   }
+  },
+  {
+   "label": "The Main Stage SuperFractor /1",
+   "set": "The Main Stage",
+   "parallel": "SuperFractor",
+   "odds": {
+    "members_only": 2259
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Green /99",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Green",
+   "odds": {
+    "super": 75
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Purple /75",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Purple",
+   "odds": {
+    "super": 100
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Gold /50",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Gold",
+   "odds": {
+    "super": 149
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Orange /25",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Orange",
+   "odds": {
+    "super": 299
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Black /10",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Black",
+   "odds": {
+    "super": 746
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Red /5",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Red",
+   "odds": {
+    "super": 1492
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Platinum /1",
+   "set": "Stadium Club Collection Base Card",
+   "parallel": "Platinum",
+   "odds": {
+    "super": 7562
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome Green Refractor /99",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "Green Refractor",
+   "odds": {
+    "super": 75
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome Purple Refractor /75",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "Purple Refractor",
+   "odds": {
+    "super": 100
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome Gold Refractor /50",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "Gold Refractor",
+   "odds": {
+    "super": 149
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome Orange Refractor /25",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "Orange Refractor",
+   "odds": {
+    "super": 299
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome Black Refractor /10",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "Black Refractor",
+   "odds": {
+    "super": 746
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome Red Refractor /5",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "Red Refractor",
+   "odds": {
+    "super": 1492
+   }
+  },
+  {
+   "label": "The Stadium Club Collection Chrome SuperFractor /1",
+   "set": "Stadium Club Collection Chrome Base Card",
+   "parallel": "SuperFractor",
+   "odds": {
+    "super": 7562
+   }
+  },
+  {
+   "label": "Triumvirates",
+   "set": "Triumvirates",
+   "parallel": "",
+   "odds": {
+    "hobby": 35,
+    "mega": 1150,
+    "value_blaster": 1737,
+    "fat_packs": 518
+   }
+  },
+  {
+   "label": "Triumvirates Gold /50",
+   "set": "Triumvirates",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1383,
+    "value_blaster": 68923,
+    "mega": 46256,
+    "fat_packs": 20702
+   }
+  },
+  {
+   "label": "Triumvirates Orange /25",
+   "set": "Triumvirates",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 2765,
+    "value_blaster": 139760,
+    "mega": 92511,
+    "fat_packs": 40025
+   }
+  },
+  {
+   "label": "Triumvirates Black /10",
+   "set": "Triumvirates",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 6907,
+    "value_blaster": 335424,
+    "mega": 237886,
+    "fat_packs": 100062
+   }
+  },
+  {
+   "label": "Triumvirates Platinum Blue /1",
+   "set": "Triumvirates",
+   "parallel": "Platinum Blue",
+   "odds": {
+    "hobby": 71664,
+    "value_blaster": 3033840,
+    "mega": 2133600
+   }
+  },
+  {
+   "label": "Triumvirates Nickname",
+   "set": "Triumvirates Nickname",
+   "parallel": "",
+   "odds": {
+    "hobby": 138,
+    "mega": 4600,
+    "value_blaster": 6959,
+    "fat_packs": 2077
+   }
+  },
+  {
+   "label": "Triumvirates Nickname Gold /50",
+   "set": "Triumvirates Nickname",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 2765,
+    "value_blaster": 139760,
+    "mega": 92511,
+    "fat_packs": 40025
+   }
+  },
+  {
+   "label": "Triumvirates Nickname Orange /25",
+   "set": "Triumvirates Nickname",
+   "parallel": "Orange",
+   "odds": {
+    "hobby": 5548,
+    "value_blaster": 279520,
+    "mega": 185022,
+    "fat_packs": 85767
+   }
+  },
+  {
+   "label": "Triumvirates Nickname Black /10",
+   "set": "Triumvirates Nickname",
+   "parallel": "Black",
+   "odds": {
+    "hobby": 13870,
+    "value_blaster": 781640,
+    "mega": 447657,
+    "fat_packs": 200124
+   }
+  },
+  {
+   "label": "Triumvirates Nickname Platinum Blue /1",
+   "set": "Triumvirates Nickname",
+   "parallel": "Platinum Blue",
+   "odds": {
+    "hobby": 143328,
+    "value_blaster": 3033840,
+    "mega": 2133600
    }
   }
  ],
  "exclusives": {
   "Base Members Only": "Members Only",
-  "Base Members Only II": "Members Only",
+  "Base Members Only Rookie Photo Variation": "Members Only",
   "Base Members Only Photo Variation Autographs": "Members Only",
   "Members Only Marks": "Members Only",
-  "The Main Stage": "Members Only",
-  "Net Effect": "Members Only",
-  "The Follow Through": "Members Only",
+  "Rookie Takeover Autograph Parallel": "Super",
+  "Stadium Club Collection Chrome Base Card Autographs": "Super",
   "Members Only Cuts": "Members Only",
-  "Base Members Only Rookie Photo Variation": "Members Only"
+  "Net Effect": "Members Only",
+  "Oversized Stadium Club Basketball Card": "Super",
+  "Rookie Shot": "Super",
+  "Rookie Takeover": "Super",
+  "The Follow Through": "Members Only",
+  "The Main Stage": "Members Only",
+  "Stadium Club Collection Base Card": "Super",
+  "Stadium Club Collection Chrome Base Card": "Super"
+ },
+ "rarity": {
+  "Beam Team": "ssp",
+  "Pure Focus": "ssp"
  }
 }

@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-basketball-checklist",
  "product_label": "2025-26 Topps Flagship Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -45,10 +45,34 @@
    "group": "fanatics"
   },
   {
+   "key": "fat",
+   "label": "Fat",
+   "channel": "special",
+   "group": "fat"
+  },
+  {
+   "key": "display",
+   "label": "Display",
+   "channel": "special",
+   "group": "display"
+  },
+  {
+   "key": "hanger",
+   "label": "Hanger",
+   "channel": "retail",
+   "group": "hanger"
+  },
+  {
    "key": "black_friday_target_blaster",
    "label": "Black Friday Target Blaster",
    "channel": "retail",
    "group": "blaster"
+  },
+  {
+   "key": "super_box",
+   "label": "Super Box",
+   "channel": "special",
+   "group": "super_box"
   }
  ],
  "rows": [
@@ -85,6 +109,22 @@
    }
   },
   {
+   "label": "Base Golden Mirror Image",
+   "set": "Base",
+   "parallel": "Golden Mirror Image",
+   "odds": {
+    "hobby": 398,
+    "hobby_jumbo": 101,
+    "value_blaster": 923,
+    "mega": 879,
+    "fat": 468,
+    "display": 920,
+    "hanger": 297,
+    "black_friday_target_blaster": 823,
+    "super_box": 875
+   }
+  },
+  {
    "label": "Base Player Number Variations",
    "set": "Base - Player Number Variation",
    "parallel": "",
@@ -112,6 +152,17 @@
     "hobby_jumbo": 685,
     "mega": 6027,
     "value_blaster": 6374
+   }
+  },
+  {
+   "label": "1980-81 Topps Basketball Triple Autographs",
+   "set": "1980-81 Topps Basketball Triple Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 172200,
+    "hobby_jumbo": 42694,
+    "mega": 375702,
+    "value_blaster": 397320
    }
   },
   {
@@ -192,6 +243,17 @@
     "hobby_jumbo": 690,
     "mega": 6067,
     "value_blaster": 6416
+   }
+  },
+  {
+   "label": "Rookie Photo Shoot Dual Autographs",
+   "set": "Rookie Photo Shoot Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 344400,
+    "hobby_jumbo": 85387,
+    "mega": 751403,
+    "value_blaster": 794640
    }
   },
   {

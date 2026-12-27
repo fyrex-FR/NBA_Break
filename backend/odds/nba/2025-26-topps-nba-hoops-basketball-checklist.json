@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-nba-hoops-basketball-checklist",
  "product_label": "2025-26 Topps NBA Hoops Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -596,6 +596,114 @@
     "value_blaster": 180220,
     "fanatics_value_blaster": 120320,
     "hanger": 53870
+   }
+  },
+  {
+   "label": "Hoops Rookie Duals Autographs",
+   "set": "Hoops Rookie Duals",
+   "parallel": "",
+   "odds": {
+    "hobby": 1994,
+    "jumbo": 474
+   }
+  },
+  {
+   "label": "Hoops Rookie Duals Autographs Pixel Burst Black /10",
+   "set": "Hoops Rookie Duals",
+   "parallel": "Pixel Burst Black",
+   "odds": {
+    "hobby": 9903,
+    "jumbo": 2381
+   }
+  },
+  {
+   "label": "Hoops Rookie Duals Autographs Pixel Burst Red /5",
+   "set": "Hoops Rookie Duals",
+   "parallel": "Pixel Burst Red",
+   "odds": {
+    "hobby": 19650,
+    "jumbo": 4800
+   }
+  },
+  {
+   "label": "Hoops Rookie Duals Autographs Pixel Burst Platinum /1",
+   "set": "Hoops Rookie Duals",
+   "parallel": "Pixel Burst Platinum",
+   "odds": {
+    "hobby": 96739,
+    "jumbo": 24400
+   }
+  },
+  {
+   "label": "Hoops Rookie Triples Autographs",
+   "set": "Hoops Rookie Triples",
+   "parallel": "",
+   "odds": {
+    "hobby": 9903,
+    "jumbo": 2381
+   }
+  },
+  {
+   "label": "Hoops Rookie Triples Autographs Pixel Burst Black /10",
+   "set": "Hoops Rookie Triples",
+   "parallel": "Pixel Burst Black",
+   "odds": {
+    "hobby": 24659,
+    "jumbo": 5976
+   }
+  },
+  {
+   "label": "Hoops Rookie Triples Autographs Pixel Burst Red /5",
+   "set": "Hoops Rookie Triples",
+   "parallel": "Pixel Burst Red",
+   "odds": {
+    "hobby": 48370,
+    "jumbo": 12731
+   }
+  },
+  {
+   "label": "Hoops Rookie Triples Autographs Pixel Burst Platinum /1",
+   "set": "Hoops Rookie Triples",
+   "parallel": "Pixel Burst Platinum",
+   "odds": {
+    "hobby": 251520,
+    "jumbo": 58560
+   }
+  },
+  {
+   "label": "Hoops Rookie Veteran Duals Autographs",
+   "set": "Hoops Rookie/Veteran Duals",
+   "parallel": "",
+   "odds": {
+    "hobby": 19650,
+    "jumbo": 4800
+   }
+  },
+  {
+   "label": "Hoops Rookie Veteran Duals Autographs Pixel Burst Black /10",
+   "set": "Hoops Rookie/Veteran Duals",
+   "parallel": "Pixel Burst Black",
+   "odds": {
+    "hobby": 48370,
+    "jumbo": 12200
+   }
+  },
+  {
+   "label": "Hoops Rookie Veteran Duals Autographs Pixel Burst Red /5",
+   "set": "Hoops Rookie/Veteran Duals",
+   "parallel": "Pixel Burst Red",
+   "odds": {
+    "hobby": 96739,
+    "jumbo": 24400
+   }
+  },
+  {
+   "label": "Hoops Rookie Veteran Duals Autographs Pixel Burst Platinum /1",
+   "set": "Hoops Rookie/Veteran Duals",
+   "parallel": "Pixel Burst Platinum",
+   "odds": {
+    "hobby": 419200,
+    "jumbo": 146400
    }
   },
   {
@@ -1728,7 +1836,10 @@
   "Hoops Hyper Signatures": "Retail",
   "Hoops Rookie Signatures": "Hobby/Jumbo",
   "Hoops Rookie First Signs": "Retail",
+  "Hoops Rookie Duals": "Hobby/Jumbo",
+  "Hoops Rookie Triples": "Hobby/Jumbo",
   "Hoops Signs": "Hobby/Jumbo",
+  "Autographed Memorabilia Redemption": "Fanatics Value Blaster",
   "Block By Block": "Retail",
   "Boom Shaka Laka": "Retail",
   "Bounce House": "Hobby/Jumbo",

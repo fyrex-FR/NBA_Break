@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-motif-basketball-checklist",
  "product_label": "2025-26 Topps Motif Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -489,6 +489,60 @@
    "odds": {
     "hobby": 384,
     "fdi": 256
+   }
+  },
+  {
+   "label": "Legends of the Court Dual Signatures",
+   "set": "Legends Of The Court Dual Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 71,
+    "fdi": 71
+   }
+  },
+  {
+   "label": "Legends of the Court Dual Signatures Pyrrol Scarlet /5",
+   "set": "Legends Of The Court Dual Signatures",
+   "parallel": "Pyrrol Scarlet",
+   "odds": {
+    "hobby": 167,
+    "fdi": 111
+   }
+  },
+  {
+   "label": "Legends of the Court Dual Signatures Platinum /1",
+   "set": "Legends Of The Court Dual Signatures",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 949,
+    "fdi": 633
+   }
+  },
+  {
+   "label": "Legends of the Court Triple Signatures",
+   "set": "Legends Of The Court Triple Signatures",
+   "parallel": "",
+   "odds": {
+    "hobby": 127,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Legends of the Court Triple Signatures Pyrrol Scarlet /5",
+   "set": "Legends Of The Court Triple Signatures",
+   "parallel": "Pyrrol Scarlet",
+   "odds": {
+    "hobby": 343,
+    "fdi": 229
+   }
+  },
+  {
+   "label": "Legends of the Court Triple Signatures Platinum /1",
+   "set": "Legends Of The Court Triple Signatures",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 2303,
+    "fdi": 1536
    }
   },
   {

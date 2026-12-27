@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-three-basketball-checklist",
  "product_label": "2025-26 Topps 3 Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -1031,6 +1031,33 @@
    "odds": {
     "hobby": 554,
     "1st_day_issue": 554
+   }
+  },
+  {
+   "label": "Triple Relics Autographs Gold /10",
+   "set": "Triple Relic Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 140,
+    "1st_day_issue": 140
+   }
+  },
+  {
+   "label": "Triple Relics Autographs Red /5",
+   "set": "Triple Relic Autographs",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 281,
+    "1st_day_issue": 281
+   }
+  },
+  {
+   "label": "Triple Relics Autographs Platinum /1",
+   "set": "Triple Relic Autographs",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 1302,
+    "1st_day_issue": 1302
    }
   },
   {

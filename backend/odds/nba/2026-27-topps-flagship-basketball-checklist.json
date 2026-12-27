@@ -4,7 +4,7 @@
  "checklist_id": "2026-27-topps-flagship-basketball-checklist",
  "product_label": "2026-27 Topps Flagship Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -59,18 +59,6 @@
    "group": "fanatics"
   },
   {
-   "key": "china",
-   "label": "China",
-   "channel": "special",
-   "group": "china"
-  },
-  {
-   "key": "silver_pack",
-   "label": "Silver Pack",
-   "channel": "special",
-   "group": "silver_pack"
-  },
-  {
    "key": "asg_mega",
    "label": "ASG Mega",
    "channel": "retail",
@@ -81,6 +69,18 @@
    "label": "BF Blaster",
    "channel": "retail",
    "group": "blaster"
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "channel": "special",
+   "group": "china"
+  },
+  {
+   "key": "silver_pack",
+   "label": "Silver Pack",
+   "channel": "special",
+   "group": "silver_pack"
   }
  ],
  "rows": [
@@ -243,7 +243,7 @@
    }
   },
   {
-   "label": "Base Blue Sandglitter /500",
+   "label": "Base Blue Sandglitter",
    "set": "Base",
    "parallel": "Blue Sandglitter",
    "odds": {
@@ -551,6 +551,122 @@
    "parallel": "Topps Foil Pattern",
    "odds": {
     "fanatics_blaster": 1
+   }
+  },
+  {
+   "label": "Base Golden Mirror",
+   "set": "Base",
+   "parallel": "Golden Mirror",
+   "odds": {
+    "hobby": 557,
+    "mega": 3034,
+    "value_blaster": 2360,
+    "hanger": 1770,
+    "fat_pack": 3540
+   }
+  },
+  {
+   "label": "Base All-Star Game",
+   "set": "Base",
+   "parallel": "All-Star Game",
+   "odds": {
+    "asg_mega": 2
+   }
+  },
+  {
+   "label": "Base All-Star Game Green /99",
+   "set": "Base",
+   "parallel": "All-Star Game Green",
+   "odds": {
+    "asg_mega": 45
+   }
+  },
+  {
+   "label": "Base All-Star Game Gold /50",
+   "set": "Base",
+   "parallel": "All-Star Game Gold",
+   "odds": {
+    "asg_mega": 90
+   }
+  },
+  {
+   "label": "Base All-Star Game Orange 25",
+   "set": "Base",
+   "parallel": "All-Star Game Orange 25",
+   "odds": {
+    "asg_mega": 179
+   }
+  },
+  {
+   "label": "Base All-Star Game Black /10",
+   "set": "Base",
+   "parallel": "All-Star Game Black",
+   "odds": {
+    "asg_mega": 448
+   }
+  },
+  {
+   "label": "Base All-Star Game Red /5",
+   "set": "Base",
+   "parallel": "All-Star Game Red",
+   "odds": {
+    "asg_mega": 897
+   }
+  },
+  {
+   "label": "Base All-Star Game Platinum /1",
+   "set": "Base",
+   "parallel": "All-Star Game Platinum",
+   "odds": {
+    "asg_mega": 4516
+   }
+  },
+  {
+   "label": "Base Blackout",
+   "set": "Base",
+   "parallel": "Blackout",
+   "odds": {
+    "bf_blaster": 1
+   }
+  },
+  {
+   "label": "Base Blackout Surge",
+   "set": "Base",
+   "parallel": "Blackout Surge",
+   "odds": {
+    "bf_blaster": 121
+   }
+  },
+  {
+   "label": "Base Blackout Flash Drop /50",
+   "set": "Base",
+   "parallel": "Blackout Flash Drop",
+   "odds": {
+    "bf_blaster": 239
+   }
+  },
+  {
+   "label": "Base Blackout Cart Load /25",
+   "set": "Base",
+   "parallel": "Blackout Cart Load",
+   "odds": {
+    "bf_blaster": 478
+   }
+  },
+  {
+   "label": "Base Blackout Cyber Circuit /5",
+   "set": "Base",
+   "parallel": "Blackout Cyber Circuit",
+   "odds": {
+    "bf_blaster": 2393
+   }
+  },
+  {
+   "label": "Base Blackout Doorbuster /1",
+   "set": "Base",
+   "parallel": "Blackout Doorbuster",
+   "odds": {
+    "bf_blaster": 12047
    }
   },
   {
@@ -1578,6 +1694,31 @@
     "value_blaster": 1177206,
     "hanger": 981267,
     "fat_pack": 490503
+   }
+  },
+  {
+   "label": "Rookie Photo Shoot Dual Autographs Red /5",
+   "set": "Rookie Photo Shoot Dual Autograph",
+   "parallel": "Red",
+   "odds": {
+    "hobby": 325610,
+    "jumbo": 78697,
+    "mega": 976831,
+    "value_blaster": 976831,
+    "hanger": 814243,
+    "fat_pack": 407013
+   }
+  },
+  {
+   "label": "Rookie Photo Shoot Dual Autographs Platinum /1",
+   "set": "Rookie Photo Shoot Dual Autograph",
+   "parallel": "Platinum",
+   "odds": {
+    "hobby": 1700409,
+    "jumbo": 410974,
+    "mega": 5101227,
+    "value_blaster": 5101227,
+    "fat_pack": 2125511
    }
   },
   {
@@ -3011,7 +3152,7 @@
    }
   },
   {
-   "label": "Limited Stock Flash Drop",
+   "label": "Limited Stock Flash Drop /50",
    "set": "Limited Stock",
    "parallel": "Flash Drop",
    "odds": {
@@ -3019,7 +3160,7 @@
    }
   },
   {
-   "label": "Limited Stock Cart Load",
+   "label": "Limited Stock Cart Load /25",
    "set": "Limited Stock",
    "parallel": "Cart Load",
    "odds": {
@@ -3027,7 +3168,7 @@
    }
   },
   {
-   "label": "Limited Stock Cyber Circuit",
+   "label": "Limited Stock Cyber Circuit /5",
    "set": "Limited Stock",
    "parallel": "Cyber Circuit",
    "odds": {
@@ -3035,7 +3176,7 @@
    }
   },
   {
-   "label": "Limited Stock Doorbuster",
+   "label": "Limited Stock Doorbuster /1",
    "set": "Limited Stock",
    "parallel": "Doorbuster",
    "odds": {
@@ -3518,7 +3659,7 @@
    }
   },
   {
-   "label": "Scan and Slam Flash Drop",
+   "label": "Scan and Slam Flash Drop /50",
    "set": "Scan And Slam",
    "parallel": "Flash Drop",
    "odds": {
@@ -3526,7 +3667,7 @@
    }
   },
   {
-   "label": "Scan and Slam Cart Load",
+   "label": "Scan and Slam Cart Load /25",
    "set": "Scan And Slam",
    "parallel": "Cart Load",
    "odds": {
@@ -3534,7 +3675,7 @@
    }
   },
   {
-   "label": "Scan and Slam Cyber Circuit",
+   "label": "Scan and Slam Cyber Circuit /5",
    "set": "Scan And Slam",
    "parallel": "Cyber Circuit",
    "odds": {
@@ -3542,7 +3683,7 @@
    }
   },
   {
-   "label": "Scan and Slam Doorbuster",
+   "label": "Scan and Slam Doorbuster /1",
    "set": "Scan And Slam",
    "parallel": "Doorbuster",
    "odds": {

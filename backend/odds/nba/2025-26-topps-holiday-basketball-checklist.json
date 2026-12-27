@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-holiday-basketball-checklist",
  "product_label": "2025-26 Topps Holiday Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "holiday_mega",
@@ -159,6 +159,14 @@
    }
   },
   {
+   "label": "Dual Player Relics",
+   "set": "Dual Player Relics",
+   "parallel": "",
+   "odds": {
+    "holiday_mega": 392
+   }
+  },
+  {
    "label": "Holiday Relics",
    "set": "Holiday Relics",
    "parallel": "",
@@ -216,7 +224,6 @@
   }
  ],
  "rarity": {
-  "Base": "ssp",
   "Base - SSP Variations": "ssp",
   "Base - SSP Back Variations": "ssp",
   "Frostbite Finishers": "ssp",

@@ -4,7 +4,7 @@
  "checklist_id": "2025-26-topps-definitive-basketball-checklist",
  "product_label": "2025-26 Topps Definitive Collection Basketball",
  "source": "The Hobby Checklist (cotes Topps officielles), import avec accord de l'éditeur",
- "updated_at": "2026-11-17",
+ "updated_at": "2026-12-27",
  "configs": [
   {
    "key": "hobby",
@@ -632,6 +632,74 @@
    "odds": {
     "hobby": 159,
     "fdi": 162
+   }
+  },
+  {
+   "label": "Dual Autographs",
+   "set": "Dual Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 63,
+    "fdi": 63
+   }
+  },
+  {
+   "label": "Dual Autographs Gold /1",
+   "set": "Dual Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 633
+   }
+  },
+  {
+   "label": "Dual Rookie Autographs",
+   "set": "Dual Rookie Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 42,
+    "fdi": 42
+   }
+  },
+  {
+   "label": "Dual Rookie Autographs Gold /1",
+   "set": "Dual Rookie Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 402
+   }
+  },
+  {
+   "label": "Triple Autographs",
+   "set": "Triple Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 127,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Triple Autographs Gold /1",
+   "set": "Triple Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1266
+   }
+  },
+  {
+   "label": "Triple Rookie Autographs",
+   "set": "Triple Rookie Autographs",
+   "parallel": "",
+   "odds": {
+    "hobby": 127,
+    "fdi": 127
+   }
+  },
+  {
+   "label": "Triple Rookie Autographs Gold /1",
+   "set": "Triple Rookie Autographs",
+   "parallel": "Gold",
+   "odds": {
+    "hobby": 1266
    }
   },
   {

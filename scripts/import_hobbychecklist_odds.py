@@ -222,6 +222,12 @@ SET_ALIASES = {
     "2026-27-topps-flagship-basketball-checklist": {
         "1981-82 Topps Chrome Autographs Mojo": "1981 82 Topps Chrome Basketball Veteran Autographs",
     },
+    "2025-26-topps-stadium-club-basketball-checklist": {
+        "Lone Star Signatures": "Lonestar Autographs",
+        # Garde son nom : sinon rattachée à « Base », dont elle fausserait les cotes. Nos deux
+        # séries (Base Cards I / II Autograph Variation) s'y relient par le mapping odds.
+        "Base Autographs": "Base Autographs",
+    },
 }
 
 _SYN = {"autographs": "auto", "autograph": "auto", "autographed": "auto", "rookies": "rookie",
@@ -406,7 +412,9 @@ def r2_sheets(sport: str = "nba") -> set[str]:
     generated = set()
     for p in (OUT_DIR.parent / sport).glob("*.json"):
         try:
-            if str(json.loads(p.read_text(encoding="utf-8")).get("source", "")).startswith(GENERATED_SOURCES):
+            sheet = json.loads(p.read_text(encoding="utf-8"))
+            # Une feuille « disponibilité » (sans cote) attend justement les vraies cotes.
+            if sheet.get("availability_only") or str(sheet.get("source", "")).startswith(GENERATED_SOURCES):
                 generated.add(p.stem)
         except (OSError, json.JSONDecodeError):
             pass
@@ -453,7 +461,8 @@ def main() -> int:
         if not sheet or len(sheet["rows"]) < MIN_ROWS:
             # Une feuille trop maigre fausserait la simulation (séries sans cote = poids nul).
             skipped.append(f"{cid} ({len(sheet['rows']) if sheet else 0} lignes, sous le minimum de {MIN_ROWS})")
-            if out.exists():
+            # La feuille « disponibilité » reste tant que de vraies cotes ne la remplacent pas.
+            if out.exists() and not json.loads(out.read_text(encoding="utf-8")).get("availability_only"):
                 out.unlink()
             continue
         n_skip = sheet.pop("_skipped_non_ratio")
